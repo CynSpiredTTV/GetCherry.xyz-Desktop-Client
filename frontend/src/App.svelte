@@ -1,0 +1,40 @@
+<script lang="ts">
+  import { onMount } from 'svelte';
+  import { app, say, start } from './lib/state.svelte';
+  import Sidebar from './components/Sidebar.svelte';
+  import SignIn from './screens/SignIn.svelte';
+  import Today from './screens/Today.svelte';
+  import Progress from './screens/Progress.svelte';
+  import Scenarios from './screens/Scenarios.svelte';
+  import History from './screens/History.svelte';
+  import Import from './screens/Import.svelte';
+  import Settings from './screens/Settings.svelte';
+
+  onMount(start);
+  const screens = { today: Today, progress: Progress, scenarios: Scenarios, history: History, import: Import, settings: Settings };
+  const Screen = $derived(screens[app.route]);
+</script>
+
+{#if app.ui}
+  {#if !app.ui.signedIn}
+    <SignIn />
+  {:else}
+    <div style="display:flex;height:100%">
+      <Sidebar />
+      <main style="flex:1;min-width:0;overflow-y:auto">
+        <Screen />
+      </main>
+    </div>
+  {/if}
+{/if}
+
+{#if app.message}
+  <div class="toast" role="alert">
+    <span>{app.message}</span>
+    <button class="btn small" onclick={() => say('')}>Close</button>
+  </div>
+{/if}
+
+<style>
+  .toast { position: fixed; right: 16px; bottom: 16px; max-width: 420px; display: flex; gap: 12px; align-items: center; padding: 12px 14px; background: var(--raise); border: 1px solid var(--line-2); border-radius: var(--r); box-shadow: 0 8px 30px #0008; }
+</style>
