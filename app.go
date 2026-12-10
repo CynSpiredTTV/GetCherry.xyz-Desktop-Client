@@ -9,6 +9,7 @@ import (
 	"cherry-desktop/internal/config"
 	"cherry-desktop/internal/core"
 	"cherry-desktop/internal/logx"
+	"cherry-desktop/internal/update"
 
 	"github.com/wailsapp/wails/v2/pkg/options"
 	"github.com/wailsapp/wails/v2/pkg/runtime"
@@ -211,7 +212,10 @@ func (a *App) OpenSite(path string) string {
 }
 
 // Download opens the page with the newer version.
-func (a *App) Download() string { return a.OpenSite("/settings") }
+func (a *App) Download() string {
+	runtime.BrowserOpenURL(a.ctx, update.Page)
+	return ""
+}
 
 // Copy puts text on the clipboard.
 func (a *App) Copy(text string) string {

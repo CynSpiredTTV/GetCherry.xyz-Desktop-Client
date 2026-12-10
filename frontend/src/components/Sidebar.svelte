@@ -1,6 +1,7 @@
 <script lang="ts">
   import { api } from '../lib/api';
   import { act, app, go, type Route } from '../lib/state.svelte';
+  import UpdateNote from './UpdateNote.svelte';
 
   const items: [Route, string][] = [
     ['today', 'Today'], ['progress', 'Progress'], ['scenarios', 'Scenarios'],
@@ -27,6 +28,8 @@
     </button>
   {/each}
 
+  <div class="bottom">
+  <UpdateNote />
   <div class="status">
     <div class="row" style="align-items:flex-start">
       <span class="dot {ui.status.tone}" style="margin-top:5px"></span>
@@ -45,6 +48,7 @@
     <div class="label">@{ui.user.username}{ui.bench.label ? ` · Viscose ${ui.bench.label}` : ''}</div>
     <button class="btn small" onclick={() => act(api.OpenSite('/tracker'))}>Open website</button>
   </div>
+  </div>
 </nav>
 
 <style>
@@ -54,5 +58,6 @@
   .item[aria-current='page'] { background: var(--raise); color: var(--ink); font-weight: 500; }
   .count { background: var(--cherry); color: #fff; border-radius: 999px; padding: 0 8px; font-size: 12px; }
   .dev { margin: 0 8px 8px; background: var(--bad); color: var(--bg-2); border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; text-align: center; }
-  .status { margin-top: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px; border: 1px solid var(--line); border-radius: var(--r); }
+  .bottom { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
+  .status { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px; border: 1px solid var(--line); border-radius: var(--r); }
 </style>

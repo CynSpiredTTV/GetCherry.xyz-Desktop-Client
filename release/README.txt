@@ -1,4 +1,4 @@
-Cherry Desktop 0.1.0 (unsigned beta)
+Cherry Desktop 0.1.1 (unsigned beta)
 
 What it does
   Your Cherry training on the desktop: sends the runs you play, shows today's plan, your history and progress,
@@ -12,6 +12,10 @@ Getting started
   1. Unzip anywhere and start CherryDesktop.exe.
   2. Click Connect, then approve the code in your browser (you can sign up on the same page).
   3. Check the KovaaK's stats folder under Settings if it wasn't found.
+
+Updates
+  A note in the bottom left tells you when a newer version is out. Unzip it over this one; your sign-in and
+  settings stay. Nothing is downloaded or installed for you.
 
 Windows SmartScreen
   This beta is not code signed, so Windows may say "Windows protected your PC".

@@ -605,6 +605,7 @@ export namespace core {
 	    import: Importing;
 	    imported: number;
 	    auto?: AutoView;
+	    newVersion: string;
 	
 	    static createFrom(source: any = {}) {
 	        return new UI(source);
@@ -633,6 +634,7 @@ export namespace core {
 	        this.import = this.convertValues(source["import"], Importing);
 	        this.imported = source["imported"];
 	        this.auto = this.convertValues(source["auto"], AutoView);
+	        this.newVersion = source["newVersion"];
 	    }
 	
 		convertValues(a: any, classs: any, asMap: boolean = false): any {

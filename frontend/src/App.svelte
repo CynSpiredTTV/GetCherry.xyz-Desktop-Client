@@ -2,6 +2,7 @@
   import { onMount } from 'svelte';
   import { app, say, start } from './lib/state.svelte';
   import Sidebar from './components/Sidebar.svelte';
+  import UpdateNote from './components/UpdateNote.svelte';
   import SignIn from './screens/SignIn.svelte';
   import Today from './screens/Today.svelte';
   import Progress from './screens/Progress.svelte';
@@ -18,6 +19,7 @@
 {#if app.ui}
   {#if !app.ui.signedIn}
     <SignIn />
+    <div class="corner"><UpdateNote /></div>
   {:else}
     <div style="display:flex;height:100%">
       <Sidebar />
@@ -36,5 +38,6 @@
 {/if}
 
 <style>
+  .corner { position: fixed; left: 12px; bottom: 12px; max-width: 220px; }
   .toast { position: fixed; right: 16px; bottom: 16px; max-width: 420px; display: flex; gap: 12px; align-items: center; padding: 12px 14px; background: var(--raise); border: 1px solid var(--line-2); border-radius: var(--r); box-shadow: 0 8px 30px #0008; }
 </style>

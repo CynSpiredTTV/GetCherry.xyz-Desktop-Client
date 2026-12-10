@@ -37,6 +37,8 @@ type UI struct {
 	Import    Importing `json:"import"`
 	Imported  int       `json:"imported"` // runs on Cherry that came from an import
 	Auto      *AutoView `json:"auto"`
+
+	NewVersion string `json:"newVersion"` // a newer release to download, or ""
 }
 
 // User is who is signed in.
@@ -302,8 +304,11 @@ func (c *Core) rows() (session, waiting []Row) {
 
 func (c *Core) view() UI {
 	ui := UI{
-		SignedIn:  c.client != nil && !c.keyBad,
-		Version:   c.o.Version,
+		SignedIn: c.client != nil && !c.keyBad,
+		Version:  c.o.Version,
+
+		NewVersion: c.newVersion,
+
 		Server:    c.cfg.Server,
 		DevServer: c.cfg.Server != config.DefaultServer,
 		User:      User{Username: c.user, DisplayName: c.display},

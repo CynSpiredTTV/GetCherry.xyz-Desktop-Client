@@ -36,10 +36,13 @@ type Options struct {
 	Log       *logx.Logger
 	Launch    func(link string) error // opens a steam:// link
 	AutoDelay time.Duration           // from a score reaching Cherry to Play Auto opening the next one
-	OnUI      func(UI)
-	Now       func() time.Time
-	Location  *time.Location
-	Watch     watch.Options
+
+	UpdateURL   string // the file naming the newest version; "" never looks
+	UpdateEvery time.Duration
+	OnUI        func(UI)
+	Now         func() time.Time
+	Location    *time.Location
+	Watch       watch.Options
 
 	NoSync       bool          // tests of the run flow alone
 	SyncRetry    time.Duration // first wait after the live connection drops
@@ -67,6 +70,7 @@ func (o *Options) defaults() {
 	set(&o.AfterSend, time.Second)
 	set(&o.SyncRetry, 5*time.Second)
 	set(&o.AutoDelay, 3*time.Second)
+	set(&o.UpdateEvery, 6*time.Hour)
 	if o.Launch == nil {
 		o.Launch = steam.Open
 	}
@@ -157,6 +161,7 @@ type Core struct {
 	keyBad       bool
 	banned       string
 	update       string // minimum version, when this one is too old
+	newVersion   string // a newer release than this one, when there is one
 	rateUntil    time.Time
 	wrongAddress bool
 	offline      bool
@@ -315,6 +320,10 @@ func (c *Core) Start() {
 	c.wg.Add(2)
 	go c.loop(c.tick)
 	go c.sendLoop()
+	if c.o.UpdateURL != "" {
+		c.wg.Add(1)
+		go c.watchUpdates()
+	}
 	c.emit()
 }
 

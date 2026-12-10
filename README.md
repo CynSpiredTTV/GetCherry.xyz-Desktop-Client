@@ -15,7 +15,7 @@
 
 <p align="center"><sub>Screenshots use a made-up account and made-up scores.</sub></p>
 
-> **Beta (0.1.0).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
+> **Beta (0.1.1).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
 
 Use the app, the website, or both. They share the same account and stay in step. (If all you want is your runs sent, there is also the much smaller **Cherry app**.)
 
@@ -123,7 +123,7 @@ KovaaK's writes a small file every time you finish a run. The app spots it and f
 
 You need a free [Cherry](https://getcherry.xyz) account (you can make one while connecting) and KovaaK's on Steam.
 
-1. Get `CherryDesktop-0.1.0.zip` from the [Releases page](../../releases) and unpack it anywhere.
+1. Get `CherryDesktop-0.1.1.zip` from the [Releases page](../../releases) and unpack it anywhere.
 2. Run `CherryDesktop.exe` and click **Connect**.
 3. Approve the code in your browser. Nothing to type or paste into the app.
 4. Check the stats folder under **Settings** if it wasn't found, then go play.
@@ -132,6 +132,8 @@ You need a free [Cherry](https://getcherry.xyz) account (you can make one while 
   <img src="docs/sign-in.png" width="560" alt="Connecting: a code to approve in the browser, and the list of what the app asks for">
 </p>
 
+**Updates:** when a newer version is out, a small note in the bottom left says so and takes you to the Releases page. Nothing is downloaded or installed for you: unzip the new version over the old one, and your sign-in and settings stay.
+
 Needs Windows 10 (1903 or newer) or Windows 11, 64-bit. If Microsoft's WebView2 runtime is missing (rare), the app offers to download and install it.
 
 **Windows SmartScreen** will likely say "Windows protected your PC", because the exe is not code signed. Click **More info**, then **Run anyway**.
@@ -139,7 +141,7 @@ Needs Windows 10 (1903 or newer) or Windows 11, 64-bit. If Microsoft's WebView2 
 To check your download, compare this with the line for the zip in `SHA256SUMS.txt` on the same release:
 
 ```powershell
-Get-FileHash .\CherryDesktop-0.1.0.zip -Algorithm SHA256
+Get-FileHash .\CherryDesktop-0.1.1.zip -Algorithm SHA256
 ```
 
 ## Why trust me?
@@ -156,13 +158,14 @@ Here is what you, or your robot auditor, should find:
 |---|---|
 | Read KovaaK's stats folder | Write or delete anything there |
 | Talk to the server you set, over HTTPS (plain HTTP only for local development) | Send telemetry or analytics, or update itself |
+| Read [`version.txt`](version.txt) from this repository, at start and every few hours, to spot a newer version (GitHub sees your IP address, as with any visit) | Send anything about you or your account with that request, or download anything |
 | Keep its key in Windows Credential Manager | Put the key in a file or the log, or ask for your password |
 | Keep a copy of your runs, notes, plan and profile in `%APPDATA%\CherryDesktop` (plain files, removed when you sign out) | Send your per-task sensitivity notes anywhere |
 | Hand Steam a `steam://` link when you press Play, for benchmark scenarios only | Touch the game: no memory reading, no injection, no fake input |
 | Register one shortcut with `RegisterHotKey`, in shortcut mode only | Hook your keyboard or see other keystrokes |
 | Read the registry to find Steam | Ask for admin rights |
 | Put text on your clipboard when you press a **Copy** button | Read your clipboard on its own |
-| Open pages of your server in your browser, and the log folder in Explorer | Run PowerShell (the toast library contains a fallback that would, which the app never calls) |
+| Open pages of your server, or this repository's Releases page, in your browser, and the log folder in Explorer | Run PowerShell (the toast library contains a fallback that would, which the app never calls) |
 
 The window itself is boxed in by a Content-Security-Policy (see `frontend/index.html`): it can't load or contact anything outside the app, so all network traffic goes through the Go code.
 
@@ -201,7 +204,7 @@ go install github.com/wailsapp/wails/v2/cmd/wails@latest
 You need Go 1.26 or newer and Node 22.13 or newer. Then download this repository (**Code > Download ZIP**, or clone it), open PowerShell in its folder and run:
 
 ```powershell
-wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.0" -webview2 download -o CherryDesktop.exe
+wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.1" -webview2 download -o CherryDesktop.exe
 ```
 
 Your very own `CherryDesktop.exe` is in `build\bin`. Its checksum will not necessarily match the released one.
@@ -222,6 +225,7 @@ Go and [Wails](https://wails.io), with Svelte and TypeScript for the window.
 | `internal/api`, `internal/store`, `internal/queue` | The server API, the local copy, the offline queue |
 | `internal/kovaak`, `internal/steam`, `internal/watch` | Stats files, finding the folder and opening scenarios, spotting new runs |
 | `internal/config`, `internal/secret`, `internal/logx` | Settings, key storage, logging |
+| `internal/update` | The newer-version check |
 | `internal/notify`, `internal/hotkey`, `internal/autostart` | Sounds and toasts, shortcut, start with Windows |
 | `frontend/src` | The window. `shared` is the plan engine the website uses |
 

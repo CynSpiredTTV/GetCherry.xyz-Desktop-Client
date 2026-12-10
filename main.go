@@ -13,6 +13,7 @@ import (
 	"cherry-desktop/internal/logx"
 	"cherry-desktop/internal/notify"
 	"cherry-desktop/internal/secret"
+	"cherry-desktop/internal/update"
 
 	"github.com/wailsapp/wails/v2"
 	"github.com/wailsapp/wails/v2/pkg/options"
@@ -23,8 +24,8 @@ import (
 //go:embed all:frontend/dist
 var assets embed.FS
 
-// version must stay a var: the release build sets it with -ldflags "-X main.version=0.1.0".
-var version = "0.1.0"
+// version must stay a var: the release build sets it with -ldflags "-X main.version=0.1.1".
+var version = "0.1.1"
 
 func main() {
 	flag := func(name string) bool {
@@ -53,6 +54,8 @@ func main() {
 		launch = func(link string) error { logger.Info("would open %s", link); return nil }
 	}
 	app.core = core.New(core.Options{
+		UpdateURL: update.File,
+
 		Launch:  launch,
 		DataDir: dataDir,
 		Version: version,

@@ -18,6 +18,7 @@ export interface UI {
   import: { running: boolean; total: number; done: number; imported: number; duplicate: number; skipped: number; message: string };
   imported: number;
   auto: { scenario: string; loading: boolean } | null;
+  newVersion: string;
 }
 export interface Scenario { id: string; name: string; category: string; subcategory: string; thresholds: number[]; sort: number }
 export interface Bench { label: string; ranks: string[]; colors: string[]; playlistCode: string; scenarios: Scenario[] }
