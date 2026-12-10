@@ -24,8 +24,8 @@ import (
 //go:embed all:frontend/dist
 var assets embed.FS
 
-// version must stay a var: the release build sets it with -ldflags "-X main.version=0.1.1".
-var version = "0.1.1"
+// version must stay a var: the release build sets it with -ldflags "-X main.version=0.1.2".
+var version = "0.1.2"
 
 func main() {
 	flag := func(name string) bool {

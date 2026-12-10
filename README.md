@@ -15,12 +15,13 @@
 
 <p align="center"><sub>Screenshots use a made-up account and made-up scores.</sub></p>
 
-> **Beta (0.1.1).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
+> **Beta (0.1.2).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
 
 Use the app, the website, or both. They share the same account and stay in step. (If all you want is your runs sent, there is also the much smaller **Cherry app**.)
 
 ## What it does
 
+- [Your ladder, ready to share](#your-ladder-ready-to-share)
 - [One-click Play and Play Auto](#one-click-play-and-play-auto)
 - [Scores that tell you something](#scores-that-tell-you-something)
 - [Your day, your way](#your-day-your-way)
@@ -30,6 +31,28 @@ Use the app, the website, or both. They share the same account and stay in step.
 - [Every run, editable](#every-run-editable)
 - [Bring your old runs](#bring-your-old-runs)
 - [Runs log themselves](#runs-log-themselves)
+
+### Your ladder, ready to share
+
+The website's **Ladder**, inside the app. Every benchmark scenario is a row of rank pills showing the score each rank needs, filled as far as your best has climbed.
+
+- **High scores**, or **Day by day** with a colour for each session, for any range of your last 14
+- A **day grid** of your best in each session, with rank-ups filled in
+- Filter by category, search, or show only what is **close to a rank-up** or in today's plan
+
+<p align="center">
+  <img src="docs/ladder.png" width="800" alt="The Ladder tab, day by day: each session's gains in its own colour on the rank pills">
+</p>
+
+**Share image** turns it into a PNG with your name, overall rank, points and the link to your Cherry profile. **Download** it or **copy** it and paste it straight into Discord.
+
+<p align="center">
+  <img src="docs/share-dialog.png" width="800" alt="The share dialog with a preview of the image and buttons to download or copy it">
+</p>
+
+<p align="center">
+  <img src="docs/share-image.png" width="800" alt="A shared ladder image: player, overall rank, points, profile link and every scenario">
+</p>
 
 ### One-click Play and Play Auto
 
@@ -123,7 +146,7 @@ KovaaK's writes a small file every time you finish a run. The app spots it and f
 
 You need a free [Cherry](https://getcherry.xyz) account (you can make one while connecting) and KovaaK's on Steam.
 
-1. Get `CherryDesktop-0.1.1.zip` from the [Releases page](../../releases) and unpack it anywhere.
+1. Get `CherryDesktop-0.1.2.zip` from the [Releases page](../../releases) and unpack it anywhere.
 2. Run `CherryDesktop.exe` and click **Connect**.
 3. Approve the code in your browser. Nothing to type or paste into the app.
 4. Check the stats folder under **Settings** if it wasn't found, then go play.
@@ -141,7 +164,7 @@ Needs Windows 10 (1903 or newer) or Windows 11, 64-bit. If Microsoft's WebView2 
 To check your download, compare this with the line for the zip in `SHA256SUMS.txt` on the same release:
 
 ```powershell
-Get-FileHash .\CherryDesktop-0.1.1.zip -Algorithm SHA256
+Get-FileHash .\CherryDesktop-0.1.2.zip -Algorithm SHA256
 ```
 
 ## Why trust me?
@@ -164,7 +187,9 @@ Here is what you, or your robot auditor, should find:
 | Hand Steam a `steam://` link when you press Play, for benchmark scenarios only | Touch the game: no memory reading, no injection, no fake input |
 | Register one shortcut with `RegisterHotKey`, in shortcut mode only | Hook your keyboard or see other keystrokes |
 | Read the registry to find Steam | Ask for admin rights |
-| Put text on your clipboard when you press a **Copy** button | Read your clipboard on its own |
+| Put text, or your ladder image, on your clipboard when you press a **Copy** button | Read your clipboard on its own |
+| Save your ladder image where you choose, when you press **Download PNG** | Upload the image anywhere: posting it is up to you |
+| Fetch your avatar when you open the share image, from the picture host it is on, and only from the hosts the website allows (that host sees your IP address) | Send your key, or anything else about you, with that request |
 | Open pages of your server, or this repository's Releases page, in your browser, and the log folder in Explorer | Run PowerShell (the toast library contains a fallback that would, which the app never calls) |
 
 The window itself is boxed in by a Content-Security-Policy (see `frontend/index.html`): it can't load or contact anything outside the app, so all network traffic goes through the Go code.
@@ -204,7 +229,7 @@ go install github.com/wailsapp/wails/v2/cmd/wails@latest
 You need Go 1.26 or newer and Node 22.13 or newer. Then download this repository (**Code > Download ZIP**, or clone it), open PowerShell in its folder and run:
 
 ```powershell
-wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.1" -webview2 download -o CherryDesktop.exe
+wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.2" -webview2 download -o CherryDesktop.exe
 ```
 
 Your very own `CherryDesktop.exe` is in `build\bin`. Its checksum will not necessarily match the released one.
@@ -226,8 +251,9 @@ Go and [Wails](https://wails.io), with Svelte and TypeScript for the window.
 | `internal/kovaak`, `internal/steam`, `internal/watch` | Stats files, finding the folder and opening scenarios, spotting new runs |
 | `internal/config`, `internal/secret`, `internal/logx` | Settings, key storage, logging |
 | `internal/update` | The newer-version check |
+| `internal/picture` | The share image: fetching your avatar, checking the PNG before it is saved |
 | `internal/notify`, `internal/hotkey`, `internal/autostart` | Sounds and toasts, shortcut, start with Windows |
-| `frontend/src` | The window. `shared` is the plan engine the website uses |
+| `frontend/src` | The window. `shared` is the website's plan and rank code; `site` is its Ladder page and share image, copied from the website |
 
 - `wails dev` gives a live-reloading window.
 - `go run ./cmd/fakerun -dir <folder> -scenario "Smoothsphere Viscose" -score 3412.5` writes a fake run, so you can test without playing.

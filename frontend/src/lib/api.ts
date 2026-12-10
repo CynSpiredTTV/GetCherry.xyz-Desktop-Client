@@ -102,6 +102,7 @@ export interface Api {
   Profile(): Promise<Profile>; SaveProfile(fields: Record<string, unknown>): Message;
   ScanOld(): Promise<Scan>; StartImport(benches: string[]): Message; StopImport(): Message; RemoveImported(): Message;
   OpenSite(path: string): Message; Download(): Message; Copy(text: string): Message; OpenLogFolder(): Message;
+  Avatar(): Promise<string>; SaveImage(name: string, image: string): Promise<{ path: string; problem: string }>;
 }
 
 declare global {

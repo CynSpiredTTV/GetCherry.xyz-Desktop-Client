@@ -6,13 +6,14 @@
   import SignIn from './screens/SignIn.svelte';
   import Today from './screens/Today.svelte';
   import Progress from './screens/Progress.svelte';
+  import Ladder from './screens/Ladder.svelte';
   import Scenarios from './screens/Scenarios.svelte';
   import History from './screens/History.svelte';
   import Import from './screens/Import.svelte';
   import Settings from './screens/Settings.svelte';
 
   onMount(start);
-  const screens = { today: Today, progress: Progress, scenarios: Scenarios, history: History, import: Import, settings: Settings };
+  const screens = { today: Today, ladder: Ladder, progress: Progress, scenarios: Scenarios, history: History, import: Import, settings: Settings };
   const Screen = $derived(screens[app.route]);
 </script>
 

@@ -1,0 +1,109 @@
+/* The website's ladder styles (public/css/site.css, commit 9eb7997), kept inside .site so they leave the rest of
+   the app alone. The rules under "the app" at the end are the only ones that are not the site's. */
+
+/* the share image is drawn with the site's font names */
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 400; src: url('/fonts/plex-400.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 500; src: url('/fonts/plex-500.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 600; src: url('/fonts/plex-600.woff2') format('woff2'); }
+@font-face { font-family: 'Bricolage Grotesque'; font-weight: 200 800; src: url('/fonts/bricolage.woff2') format('woff2'); }
+
+.site {
+  font-size: 15px; line-height: 1.5; font-variant-numeric: tabular-nums;
+
+  .mute { color: var(--ink-3); }
+  .small { font-size: 13px; }
+  .tiny { font-size: 12px; }
+  .empty { padding: 30px 0; color: var(--ink-3); }
+  .pagehead { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+  .pagehead p { color: var(--ink-2); margin-top: 6px; max-width: 60ch; }
+
+  .seg { display: inline-flex; background: var(--bg-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .seg button { border: 0; background: none; border-radius: 999px; padding: 6px 13px; font-size: 13.5px; color: var(--ink-2); cursor: pointer; white-space: nowrap; }
+  .seg button:hover { color: var(--ink); }
+  .seg button.on { background: var(--raise); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+
+  .rk { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .rk::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex: none; }
+
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 18px 0 8px; }
+  .controls input[type="search"] { min-width: 200px; border-radius: 999px; padding-left: 14px; }
+
+  .dgrid { overflow-x: auto; margin-top: 8px; }
+  .dgrid table { border-collapse: separate; border-spacing: 4px; min-width: 760px; width: 100%; }
+  .dgrid th, .dgrid td { border: 0; padding: 1px; }
+  .dgrid th { font-weight: 500; font-size: 12px; color: var(--ink-3); text-align: center; padding: 4px; }
+  .dgrid th.nm { text-align: left; font-size: 13.5px; color: var(--ink); width: 230px; }
+  .dgrid th.nm small { display: block; color: var(--ink-3); font-weight: 400; }
+  .dgrid th.today { color: var(--cherry-ink); }
+  .dgrid .subrow th { text-align: left; color: var(--ink-2); padding-top: 14px; font-size: 13px; }
+  .dgrid .subrow .rk { color: var(--c); }
+  .dpill { height: 40px; border-radius: 8px; border: 1px solid var(--line); border-left: 3px solid var(--c); display: grid; place-items: center; line-height: 1.1; font-size: 12px; padding: 2px 4px; text-align: center; }
+  .dpill small { font-size: 10.5px; color: var(--ink-3); }
+  .dpill.pb { background: #79d39114; border-color: #79d39144; border-left-color: var(--c); }
+  .dpill.pb small { color: var(--good); }
+  .dpill.up { background: var(--c); color: #1a1014; font-weight: 600; border-color: transparent; }
+  .dpill.up small { color: #1a1014; opacity: .8; }
+  .dpill.flat { background: transparent; }
+  .dpill.none { border: 0; background: none; color: var(--line-2); }
+  .dpill.plan { border-style: dashed; border-left-width: 1px; border-color: var(--line-2); color: var(--ink-3); }
+
+  /* ladder board: a pill per rank showing its threshold, filled as the best climbs through it */
+  .boardctl .range { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; }
+  .boardctl .range select { padding: 6px 9px; font-size: 13.5px; }
+  .board { margin-top: 6px; --g: 3px; --sk: 9px; }
+  .bcat { margin-top: 22px; }
+  .bhead, .brow { display: grid; grid-template-columns: minmax(210px, 290px) minmax(0, 1fr); gap: 6px 18px; align-items: center; }
+  .bhead { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 8px; border-bottom: 1px solid var(--line); }
+  .bhead h2 { font: 700 18px/1.15 'Bricolage', 'Plex', sans-serif; }
+  .bnames, .bpills { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: var(--g); }
+  .bnames span { font-size: 11.5px; font-weight: 600; color: var(--c); text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bsub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 14px 0 4px; font-size: 13.5px; }
+  .bsub b { font-weight: 600; }
+  .bsub .rk { color: var(--c); font-size: 13px; }
+  .bsub .chg b { font-weight: 600; }
+  .brow { padding: 7px 0; border-bottom: 1px solid #ffffff08; }
+  .brow .nm { font-weight: 500; overflow-wrap: anywhere; }
+  .brow .info { font-size: 12.5px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 1px; }
+  .brow .info b { color: var(--ink-2); font-weight: 600; }
+  .brow .info .good, .brow .info b.good { color: var(--good); }
+  .brow .info .close, .brow .info .close b { color: var(--accent); }
+  .brow.plan .nm::after { content: "in today's plan"; margin-left: 8px; font-size: 11px; font-weight: 500; color: var(--cherry-ink); border: 1px solid #e0314b55; border-radius: 99px; padding: 1px 7px; vertical-align: 2px; }
+  .bbar { min-width: 0; }
+  .btags { position: relative; height: 19px; margin-bottom: 2px; }
+  .btag { position: absolute; top: 0; transform: translateX(-50%); font-size: 11px; line-height: 1; font-weight: 600; padding: 3px 6px; border-radius: 4px; white-space: nowrap; color: var(--d); background: color-mix(in srgb, var(--d) 20%, var(--bg-2)); border: 1px solid color-mix(in srgb, var(--d) 60%, transparent); font-variant-numeric: tabular-nums; }
+  /* the pills: a reached or started rank gets a dark base under its fill; one still ahead is just its number */
+  .bpill { position: relative; height: 26px; display: grid; place-items: center; font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; clip-path: polygon(var(--sk) 0, 100% 0, calc(100% - var(--sk)) 100%, 0 100%); background: #ffffff06; }
+  .bpill.on, .bpill.part { background: color-mix(in srgb, var(--ink) 10%, var(--bg-2)); }
+  .bpill > i { position: absolute; top: 0; bottom: 0; clip-path: polygon(var(--sk) 0, 100% 0, calc(100% - var(--sk)) 100%, 0 100%); }
+  .bpill > i.rank { background: var(--c); }
+  .bpill.part > i.rank { background: color-mix(in srgb, var(--c) 70%, var(--bg-2)); }
+  .bpill > i.base { background: #5d5359; }
+  .bpill > i:not(.base):not(.rank) { background: var(--d); }
+  .bpill .v, .bpill .vs { position: relative; z-index: 3; }
+  .bpill .vs { display: none; }
+  .bpill.part { color: #fff; font-weight: 600; }
+  .bpill.part .v, .bpill.part .vs { text-shadow: 0 1px 2px #000c; }
+  .bpill.on { color: #1a1014; font-weight: 600; }
+  .daymode .bpill.on { color: #fff; text-shadow: 0 1px 2px #000c; }
+  .daymode .bpill.on:not(:has(> i:not(.base))) { color: var(--ink-2); text-shadow: none; font-weight: 500; }
+  .blegend { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 13px; color: var(--ink-2); padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); }
+  .blegend > span { display: inline-flex; align-items: center; gap: 7px; }
+  .blegend .sw { width: 22px; height: 11px; background: var(--d); flex: none; clip-path: polygon(5px 0, 100% 0, calc(100% - 5px) 100%, 0 100%); }
+  .blegend .sw.base { background: #5d5359; }
+  .blegend .total { margin-left: auto; }
+
+  /* the app */
+  .shotbar { display: flex; justify-content: flex-end; margin-top: 10px; }
+  .shotbar .btn { background: var(--cherry); color: #fff; font-weight: 600; }
+
+  /* The sidebar takes some of the window, so the board goes by its own width, not the screen's: a narrower name
+     column first, then the name above the pills as the website does on a phone, so the thresholds never clip. */
+  container-type: inline-size;
+  @container (max-width: 959px) {
+    .bhead, .brow { grid-template-columns: 210px minmax(0, 1fr); }
+  }
+  @container (max-width: 819px) {
+    .bhead, .brow { grid-template-columns: minmax(0, 1fr); }
+    .bhead { gap: 6px; }
+  }
+}

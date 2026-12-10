@@ -8,6 +8,6 @@
   "frontend:dev:serverUrl": "auto",
   "info": {
     "productName": "Cherry Desktop",
-    "productVersion": "0.1.1"
+    "productVersion": "0.1.2"
   }
 }

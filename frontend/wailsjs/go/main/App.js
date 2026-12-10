@@ -10,6 +10,10 @@ export function ArmTask(arg1, arg2, arg3) {
   return window['go']['main']['App']['ArmTask'](arg1, arg2, arg3);
 }
 
+export function Avatar() {
+  return window['go']['main']['App']['Avatar']();
+}
+
 export function Benchmarks() {
   return window['go']['main']['App']['Benchmarks']();
 }
@@ -120,6 +124,10 @@ export function Retry(arg1) {
 
 export function Runs(arg1) {
   return window['go']['main']['App']['Runs'](arg1);
+}
+
+export function SaveImage(arg1, arg2) {
+  return window['go']['main']['App']['SaveImage'](arg1, arg2);
 }
 
 export function SaveNote(arg1, arg2) {

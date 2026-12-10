@@ -11,6 +11,7 @@ import (
 	"strings"
 
 	"cherry-desktop/internal/api"
+	"cherry-desktop/internal/picture"
 	"cherry-desktop/internal/store"
 )
 
@@ -251,6 +252,25 @@ func (c *Core) Profile() map[string]json.RawMessage {
 		out[k] = v
 	}
 	return out
+}
+
+// Avatar fetches your profile picture for the ladder's share image. "" means draw initials: none is set,
+// or it could not be fetched.
+func (c *Core) Avatar() string {
+	c.mu.Lock()
+	var profile struct {
+		Avatar string `json:"avatar"`
+	}
+	_ = json.Unmarshal(c.data.Profile["profile"], &profile)
+	c.mu.Unlock()
+	if profile.Avatar == "" {
+		return ""
+	}
+	link, err := picture.Avatar(c.ctx, nil, profile.Avatar)
+	if err != nil {
+		c.o.Log.Info("avatar not loaded: %v", err)
+	}
+	return link
 }
 
 // SaveProfile changes the fields given: display_name, country, sens_cm, privacy or bench.

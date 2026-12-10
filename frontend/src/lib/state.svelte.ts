@@ -1,6 +1,6 @@
 import { api, type UI } from './api';
 
-export type Route = 'today' | 'progress' | 'scenarios' | 'history' | 'import' | 'settings';
+export type Route = 'today' | 'ladder' | 'progress' |'scenarios' | 'history' | 'import' | 'settings';
 
 // What the whole window shares: the live snapshot from Go, the open screen and a passing message.
 export const app = $state({

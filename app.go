@@ -5,10 +5,13 @@ import (
 	"encoding/json"
 	"os"
 	"os/exec"
+	"path/filepath"
+	"strings"
 
 	"cherry-desktop/internal/config"
 	"cherry-desktop/internal/core"
 	"cherry-desktop/internal/logx"
+	"cherry-desktop/internal/picture"
 	"cherry-desktop/internal/update"
 
 	"github.com/wailsapp/wails/v2/pkg/options"
@@ -223,6 +226,46 @@ func (a *App) Copy(text string) string {
 		return "Windows didn't let the app copy that."
 	}
 	return ""
+}
+
+// ---------- the ladder's share image ----------
+
+// Avatar returns your profile picture as a data: link, or "" to draw your initials instead.
+func (a *App) Avatar() string { return a.core.Avatar() }
+
+// Saved says what became of SaveImage. Both empty means you closed the dialog.
+type Saved struct {
+	Path    string `json:"path"`
+	Problem string `json:"problem"`
+}
+
+// SaveImage asks where to put the picture, then writes it there and nowhere else.
+func (a *App) SaveImage(name, image string) Saved {
+	raw, err := picture.PNG(image)
+	if err != nil {
+		a.log.Error("share image: %v", err)
+		return Saved{Problem: "The image could not be saved."}
+	}
+	path, err := runtime.SaveFileDialog(a.ctx, runtime.SaveDialogOptions{
+		Title:           "Save your ladder",
+		DefaultFilename: picture.FileName(name),
+		Filters:         []runtime.FileFilter{{DisplayName: "PNG image (*.png)", Pattern: "*.png"}},
+	})
+	if err != nil {
+		a.log.Error("save dialog: %v", err)
+		return Saved{Problem: "The save dialog didn't open."}
+	}
+	if path == "" {
+		return Saved{}
+	}
+	if !strings.EqualFold(filepath.Ext(path), ".png") {
+		path += ".png"
+	}
+	if err := os.WriteFile(path, raw, 0o644); err != nil {
+		a.log.Error("save image: %v", err)
+		return Saved{Problem: "Windows didn't let the app save there. Try another folder."}
+	}
+	return Saved{Path: path}
 }
 
 // OpenLogFolder shows the folder with cherry.log.

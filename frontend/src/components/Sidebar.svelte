@@ -4,7 +4,7 @@
   import UpdateNote from './UpdateNote.svelte';
 
   const items: [Route, string][] = [
-    ['today', 'Today'], ['progress', 'Progress'], ['scenarios', 'Scenarios'],
+    ['today', 'Today'], ['ladder', 'Ladder'], ['progress', 'Progress'], ['scenarios', 'Scenarios'],
     ['history', 'History'], ['import', 'Import old runs'], ['settings', 'Settings'],
   ];
   const ui = $derived(app.ui!);
@@ -60,4 +60,10 @@
   .dev { margin: 0 8px 8px; background: var(--bad); color: var(--bg-2); border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; text-align: center; }
   .bottom { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
   .status { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px; border: 1px solid var(--line); border-radius: var(--r); }
+  /* near the smallest window, tighten up so everything still fits without scrolling */
+  @media (max-height: 700px) {
+    nav { padding-block: 10px; gap: 1px; }
+    .item { min-height: 32px; }
+    .status { gap: 4px; padding: 9px 12px; }
+  }
 </style>

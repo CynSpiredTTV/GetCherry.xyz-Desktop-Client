@@ -1,4 +1,4 @@
-Cherry Desktop 0.1.1 (unsigned beta)
+Cherry Desktop 0.1.2 (unsigned beta)
 
 What it does
   Your Cherry training on the desktop: sends the runs you play, shows today's plan, your history and progress,
@@ -7,6 +7,9 @@ What it does
   Play opens a task in KovaaK's through Steam. Play Auto opens the next one each time your score is in, until
   the session is done or you press Stop. Today also shows your PB and 7-day average for each task, and you can
   note a sensitivity per task under Settings.
+
+  Ladder is the website's ladder: your high scores or day by day, and a share image you can save or copy.
+  The image carries your name and your profile link.
 
 Getting started
   1. Unzip anywhere and start CherryDesktop.exe.

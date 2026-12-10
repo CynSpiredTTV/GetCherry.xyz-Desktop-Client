@@ -658,6 +658,25 @@ export namespace core {
 
 }
 
+export namespace main {
+	
+	export class Saved {
+	    path: string;
+	    problem: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new Saved(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.path = source["path"];
+	        this.problem = source["problem"];
+	    }
+	}
+
+}
+
 export namespace store {
 	
 	export class Scenario {
