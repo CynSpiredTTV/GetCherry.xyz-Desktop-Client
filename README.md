@@ -15,7 +15,7 @@
 
 <p align="center"><sub>Screenshots use a made-up account and made-up scores.</sub></p>
 
-> **Beta (0.1.2).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
+> **Beta (0.1.3).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
 
 Use the app, the website, or both. They share the same account and stay in step. (If all you want is your runs sent, there is also the much smaller **Cherry app**.)
 
@@ -146,7 +146,7 @@ KovaaK's writes a small file every time you finish a run. The app spots it and f
 
 You need a free [Cherry](https://getcherry.xyz) account (you can make one while connecting) and KovaaK's on Steam.
 
-1. Get `CherryDesktop-0.1.2.zip` from the [Releases page](../../releases) and unpack it anywhere.
+1. Get `CherryDesktop-0.1.3.zip` from the [Releases page](../../releases) and unpack it anywhere.
 2. Run `CherryDesktop.exe` and click **Connect**.
 3. Approve the code in your browser. Nothing to type or paste into the app.
 4. Check the stats folder under **Settings** if it wasn't found, then go play.
@@ -164,7 +164,7 @@ Needs Windows 10 (1903 or newer) or Windows 11, 64-bit. If Microsoft's WebView2 
 To check your download, compare this with the line for the zip in `SHA256SUMS.txt` on the same release:
 
 ```powershell
-Get-FileHash .\CherryDesktop-0.1.2.zip -Algorithm SHA256
+Get-FileHash .\CherryDesktop-0.1.3.zip -Algorithm SHA256
 ```
 
 ## Why trust me?
@@ -229,7 +229,7 @@ go install github.com/wailsapp/wails/v2/cmd/wails@latest
 You need Go 1.26 or newer and Node 22.13 or newer. Then download this repository (**Code > Download ZIP**, or clone it), open PowerShell in its folder and run:
 
 ```powershell
-wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.2" -webview2 download -o CherryDesktop.exe
+wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.3" -webview2 download -o CherryDesktop.exe
 ```
 
 Your very own `CherryDesktop.exe` is in `build\bin`. Its checksum will not necessarily match the released one.

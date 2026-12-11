@@ -1,4 +1,4 @@
-Cherry Desktop 0.1.2 (unsigned beta)
+Cherry Desktop 0.1.3 (unsigned beta)
 
 What it does
   Your Cherry training on the desktop: sends the runs you play, shows today's plan, your history and progress,

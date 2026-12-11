@@ -1,5 +1,5 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (shared/engine.js), commit 9eb7997. Do not edit here: copy it again.
+// Copied unchanged from the Cherry site (shared/engine.js), commit b8a0277. Do not edit here: copy it again.
 // Cherry plan engine: session-based, so rest days never break the plan.
 // Pure functions. `env` = { B, runs, settings, focus, practice, daynotes } where
 //   B        a bench from makeBench()
@@ -15,7 +15,7 @@ export const PLATEAU_MAX = 3;
 export const CYCLE = ['Reactive', 'Tracking', 'Flick', 'Click', 'Focus', 'Light', 'Test'];
 export const CUSTOM = 'Custom'; // a session the user builds themselves, stored in settings.custom[date]
 export const KINDS = { Reactive: 'Reactive Tracking', Tracking: 'Control Tracking', Flick: 'Flick Tech', Click: 'Click Timing' };
-export const BLOCK_ORDER = { 'Warm-up': 0, Test: 1, Custom: 1.5, Weakness: 2, Extra: 2.5, Main: 3, Anchor: 4, Stale: 4.5, Practice: 5 };
+export const BLOCK_ORDER = { 'Warm-up': 0, Test: 1, Custom: 1.5, Weakness: 2, Main: 3, Anchor: 4, Extra: 4.2, Stale: 4.5, Practice: 5 };
 export const blockOrder = (b) => BLOCK_ORDER[b] ?? 9;
 export const FOCUS_RUNS = { Focus: 8 };
 export const TIME_OPTIONS = [30, 45, 60, 90]; // minutes a day can be fitted to; anything else is the full plan
@@ -396,7 +396,9 @@ export function buildSession(env, date) {
     ? fitTime(tasks, { kind, adj, focusSubs: focus.subs, nFocus, minutes, pace, prio: (k) => W.byKey[k]?.priority ?? 0, logged: (t) => Object.keys(idx[taskKey(t)] || {}).length })
     : { minutes: null, pace, fullRuns: fullReq, runs: fullReq, steps: [], cut: 0, short: false, need: null };
 
-  tasks.sort((a, b) => blockOrder(a.block) - blockOrder(b.block)); // stable: keeps group order inside a block
+  // stable: keeps group order inside a block. In Extra, plateau siblings come before the lowest scenarios.
+  const platFirst = (t) => (t.block === 'Extra' && t.notes.some((x) => x.startsWith('plateau:')) ? 0 : 1);
+  tasks.sort((a, b) => blockOrder(a.block) - blockOrder(b.block) || platFirst(a) - platFirst(b));
   for (const t of tasks) {
     t.runMap = idx[taskKey(t)] || {};
     t.done = Object.keys(t.runMap).length >= t.runs;
