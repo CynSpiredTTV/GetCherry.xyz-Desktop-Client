@@ -1,7 +1,7 @@
 <script lang="ts">
   import { api, type Catalog, type Run } from '../lib/api';
   import { act, app } from '../lib/state.svelte';
-  import { blockName, clock, score, shortDay, sourceName, today } from '../lib/format';
+  import { benchTitle, blockName, clock, orderedBenches, score, shortDay, sourceName, today } from '../lib/format';
 
   const ui = $derived(app.ui!);
   let catalog = $state<Catalog | null>(null);
@@ -52,9 +52,9 @@
 
   {#if adding && catalog}
     <form class="card row wrap" style="align-items:flex-end" onsubmit={submit}>
-      <label class="field">Difficulty
+      <label class="field">Benchmark
         <select bind:value={add.bench} onchange={() => (add.scenarioId = '')}>
-          {#each Object.entries(catalog.benches) as [key, b]}<option value={key}>{b.label}</option>{/each}
+          {#each orderedBenches(catalog) as [key, b]}<option value={key}>{benchTitle(b, key)}</option>{/each}
         </select>
       </label>
       <label class="field grow" style="min-width:220px">Scenario
@@ -71,10 +71,10 @@
 
   <div class="row wrap">
     <label class="field grow" style="min-width:220px">Scenario<input type="search" placeholder="All scenarios" bind:value={query} /></label>
-    <label class="field">Difficulty
+    <label class="field">Benchmark
       <select bind:value={bench}>
         <option value="">All</option>
-        {#each Object.entries(catalog?.benches ?? {}) as [key, b]}<option value={key}>{b.label}</option>{/each}
+        {#if catalog}{#each orderedBenches(catalog) as [key, b]}<option value={key}>{benchTitle(b, key)}</option>{/each}{/if}
       </select>
     </label>
     <label class="field">From<input type="date" bind:value={from} /></label>

@@ -14,6 +14,10 @@ export function Avatar() {
   return window['go']['main']['App']['Avatar']();
 }
 
+export function BenchPlans(arg1) {
+  return window['go']['main']['App']['BenchPlans'](arg1);
+}
+
 export function Benchmarks() {
   return window['go']['main']['App']['Benchmarks']();
 }
@@ -150,8 +154,16 @@ export function SendNow(arg1) {
   return window['go']['main']['App']['SendNow'](arg1);
 }
 
+export function SetAutoRotate(arg1) {
+  return window['go']['main']['App']['SetAutoRotate'](arg1);
+}
+
 export function SetAutostart(arg1) {
   return window['go']['main']['App']['SetAutostart'](arg1);
+}
+
+export function SetBench(arg1) {
+  return window['go']['main']['App']['SetBench'](arg1);
 }
 
 export function SetCustom(arg1, arg2) {
@@ -232,6 +244,14 @@ export function StopImport() {
 
 export function Summary(arg1) {
   return window['go']['main']['App']['Summary'](arg1);
+}
+
+export function SwapPlan(arg1, arg2) {
+  return window['go']['main']['App']['SwapPlan'](arg1, arg2);
+}
+
+export function SwitchAndSend(arg1) {
+  return window['go']['main']['App']['SwitchAndSend'](arg1);
 }
 
 export function Undo(arg1) {

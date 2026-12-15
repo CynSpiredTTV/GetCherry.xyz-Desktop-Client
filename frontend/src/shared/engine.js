@@ -1,30 +1,26 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (shared/engine.js), commit b8a0277. Do not edit here: copy it again.
+// Copied unchanged from the Cherry site (shared/engine.js), multi-benchmark build, uncommitted. Do not edit here: copy it again.
 // Cherry plan engine: session-based, so rest days never break the plan.
 // Pure functions. `env` = { B, runs, settings, focus, practice, daynotes } where
 //   B        a bench from makeBench()
 //   runs     this user's runs on this bench: { date, scenario_id, block, run_no, score, ts }
 //   settings { sens, kinds?: { [date]: kind }, goals: [...] }
 //   focus    { [date]: { auto, subs, manual, ranks } }   practice  { [date]: [scenario_id] }
-import { subKey, mean, rankInfo, bestsOf, computeRanks } from './ranks.js';
+import { subKey, subName, dayName, mean, rankInfo, bestsOf, computeRanks } from './ranks.js';
 
 export const WINDOW = 7;          // days of "recent best" used for level and trend
 export const STALE_SESSIONS = 4;  // a scenario this many sessions without a run is offered as an optional stale run
 export const PLATEAU_SESSIONS = 7;
 export const PLATEAU_MAX = 3;
+// Viscose's week, the default. Another benchmark's own week is on its bench: B.cycle and B.days (see makeBench).
 export const CYCLE = ['Reactive', 'Tracking', 'Flick', 'Click', 'Focus', 'Light', 'Test'];
 export const CUSTOM = 'Custom'; // a session the user builds themselves, stored in settings.custom[date]
 export const KINDS = { Reactive: 'Reactive Tracking', Tracking: 'Control Tracking', Flick: 'Flick Tech', Click: 'Click Timing' };
-export const BLOCK_ORDER = { 'Warm-up': 0, Test: 1, Custom: 1.5, Weakness: 2, Main: 3, Anchor: 4, Extra: 4.2, Stale: 4.5, Practice: 5 };
+export const BLOCK_ORDER = { 'Warm-up': 0, Test: 1, Custom: 1.5, Routine: 1.6, Weakness: 2, Main: 3, Anchor: 4, Extra: 4.2, Stale: 4.5, Kept: 4.8, Practice: 5 };
 export const blockOrder = (b) => BLOCK_ORDER[b] ?? 9;
 export const FOCUS_RUNS = { Focus: 8 };
 export const TIME_OPTIONS = [30, 45, 60, 90]; // minutes a day can be fitted to; anything else is the full plan
 export const DEFAULT_PACE = 1.8;              // minutes a run, until there is enough of the player's own timing
-const WARM_GROUPS = [
-  (s) => s.category === 'Control Tracking' || s.category === 'Reactive Tracking',
-  (s) => s.category === 'Flick Tech',
-  (s) => s.category === 'Click Timing',
-];
 
 // ---------- dates ----------
 const utc = (s) => Date.parse(`${s}T00:00:00Z`);
@@ -41,10 +37,59 @@ export function sessionNo(runs, date) {
   return i >= 0 ? i + 1 : ds.filter((d) => d < date).length + 1;
 }
 // Session 1 is a baseline Test; afterwards the week repeats: R, T, F, Click, Focus, Light, Test.
-export const defaultKind = (n) => (n === 1 ? 'Test' : CYCLE[(n - 2) % CYCLE.length]);
-export const kindFor = (env, date, n) => (env.settings.kinds || {})[date] || defaultKind(n);
+export const defaultKind = (n, B = null) => { const c = B?.cycle || CYCLE; return n === 1 ? 'Test' : c[(n - 2) % c.length]; };
+
+// ---------- plans ----------
+// A benchmark can come with set plans beside Cherry's own splits (Voltaic has VDIM). settings.plan maps the date a
+// player switched to the plan they switched to, so a day keeps the plan it was played on: { '2026-11-03': 'vdim_novice' }.
+// No entry on or before a date means Cherry's splits.
+export const CHERRY = 'cherry';
+export function planOn(settings, date, B = null) {
+  let at = ''; let key = CHERRY;
+  for (const [d, p] of Object.entries(settings?.plan || {})) if (d <= date && d > at) { at = d; key = p; }
+  return key === CHERRY || (B && !B.plans[key]) ? CHERRY : key;
+}
+const hasPlan = (B, settings) => !!settings?.plan && !!B && Object.keys(B.plans || {}).length > 0;
+// The session types a day on this plan can be.
+export const kindsOf = (B, plan = CHERRY) => (plan === CHERRY ? [...(B?.cycle || CYCLE), CUSTOM] : [...B.plans[plan].routines.map((r) => r.key), 'Test']);
+
+// Steps through days in date order and gives each its type. Each plan keeps its own place: Cherry's cycle counts the
+// sessions played on Cherry's splits, and a set plan carries on after the last routine played on it (the routines
+// have the same keys at every level of the plan, so moving up a level keeps the place too).
+// `kinds` is read as it goes, so a caller can pin days while walking.
+export function walker(B, settings, kinds = settings?.kinds || {}) {
+  let cherry = 0; let routine = null;
+  return (date, count = true) => {
+    const plan = planOn(settings, date, B);
+    let auto;
+    if (plan === CHERRY) auto = defaultKind(cherry + 1, B);
+    else { const rs = B.plans[plan].routines; const i = rs.findIndex((r) => r.key === routine); auto = rs[(i + 1) % rs.length].key; }
+    const pin = kinds[date];
+    const kind = pin && kindsOf(B, plan).includes(pin) ? pin : auto;
+    if (count) { if (plan === CHERRY) cherry++; else if (kind !== 'Test') routine = kind; }
+    return { date, plan, auto, kind };
+  };
+}
+// The type the plan gives a day, whatever the player set it to.
+export function plannedKind(env, date, n = sessionNo(env.runs, date)) {
+  if (!hasPlan(env.B, env.settings)) return defaultKind(n, env.B);
+  const step = walker(env.B, env.settings);
+  for (const d of sessionDates(env.runs)) if (d < date) step(d);
+  return step(date).auto;
+}
+export function kindFor(env, date, n) {
+  if (!hasPlan(env.B, env.settings)) return (env.settings.kinds || {})[date] || defaultKind(n, env.B);
+  const step = walker(env.B, env.settings);
+  for (const d of sessionDates(env.runs)) if (d < date) step(d);
+  return step(date).kind;
+}
 // Test days in order, going by each day's own type, so a day set to another type (or kept as a Test) counts as it shows.
-export const testNumbers = (runs, kinds = {}) => sessionDates(runs).map((d, i) => ({ d, n: i + 1 })).filter((x) => (kinds[x.d] || defaultKind(x.n)) === 'Test');
+export function testNumbers(runs, kinds = {}, { B = null, settings = null } = {}) {
+  const list = sessionDates(runs).map((d, i) => ({ d, n: i + 1 }));
+  if (!hasPlan(B, settings)) return list.filter((x) => (kinds[x.d] || defaultKind(x.n, B)) === 'Test');
+  const step = walker(B, settings, kinds);
+  return list.filter((x) => step(x.d).kind === 'Test');
+}
 
 // ---------- weakness ----------
 function refRuns(runs, date, inclusive) {
@@ -79,12 +124,11 @@ export function weakness(env, date, inclusive = false) {
   return { list, byKey: Object.fromEntries(list.map((p) => [p.key, p])), avg, Rn };
 }
 
-const shortSub = (key) => key.replace('|', ' ');
 export function reasonOf(B, p) {
   const nm = (i) => (i <= 0 ? 'Unranked' : B.ranks[i - 1]);
   const gap = p.gap != null && p.idx < B.nRanks ? `, ${Math.round(p.gap * 10) / 10} to ${nm(p.idx + 1)}` : '';
   const why = p.stuck ? 'no gain in 7 days' : p.stale > 3 ? `${p.stale} days since trained` : 'weakest level';
-  return `${shortSub(p.key)} · ${nm(p.idx)}${gap}, ${p.atLow} task${p.atLow === 1 ? '' : 's'} at ${nm(p.idx)}, ${why}`;
+  return `${subName(p.key, ' ')} · ${nm(p.idx)}${gap}, ${p.atLow} task${p.atLow === 1 ? '' : 's'} at ${nm(p.idx)}, ${why}`;
 }
 
 // ---------- focus three ----------
@@ -138,7 +182,7 @@ export function timeFor(settings, date) {
 
 // How long a run takes this player: the median gap between runs logged one after another in their last five
 // sessions before `date`. Gaps under 0.4 min (imports, edits) or over 6 min (breaks) are left out.
-export function paceOf(runs, date) {
+export function paceOf(runs, date, fallback = DEFAULT_PACE) {
   const byDate = new Map();
   for (const r of runs) if (r.ts && r.date < date) (byDate.get(r.date) || byDate.set(r.date, []).get(r.date)).push(r.ts);
   const gaps = [];
@@ -146,7 +190,7 @@ export function paceOf(runs, date) {
     const ts = byDate.get(d).sort((a, b) => a - b);
     for (let i = 1; i < ts.length; i++) { const g = (ts[i] - ts[i - 1]) / 60e3; if (g >= 0.4 && g <= 6) gaps.push(g); }
   }
-  if (gaps.length < 20) return DEFAULT_PACE;
+  if (gaps.length < 20) return fallback;
   gaps.sort((a, b) => a - b);
   const m = gaps.length % 2 ? gaps[(gaps.length - 1) / 2] : (gaps[gaps.length / 2 - 1] + gaps[gaps.length / 2]) / 2;
   return Math.round(Math.min(3.5, Math.max(1.2, m)) * 10) / 10;
@@ -190,10 +234,10 @@ export function fitTime(tasks, { kind, adj, focusSubs, nFocus, minutes, pace, lo
     warm1: ['warm-up down to 1 run each', () => of((t) => t.block === 'Warm-up').reverse().map((t) => () => setRuns(t, 1))],
     anchor0: ['no anchor', () => of((t) => t.block === 'Anchor').map((t) => () => drop(t))],
     mainAhead: ['Main without the subcategories you are ahead in', () => mainSubs((t) => minus.has(t.group)).map(dropSub)],
-    weak4: [`focus three down to ${big ? 6 : 4} runs each`, () => back.map((k) => weakTo(k, big ? 6 : 4))],
+    weak4: [`focus ${focusSubs.length === 3 ? 'three ' : ''}down to ${big ? 6 : 4} runs each`, () => back.map((k) => weakTo(k, big ? 6 : 4))],
     main1: ['Main down to 1 run each', () => strongFirst(of((t) => t.block === 'Main')).map((t) => () => setRuns(t, 1))],
-    mainPlus: [`Main only on ${plus ? plus.split('|')[1] : 'the weakest subcategory'}`, () => mainSubs((t) => t.group !== plus).map(dropSub)],
-    weak3: [`focus three down to ${big ? 4 : 3} runs each`, () => back.map((k) => weakTo(k, big ? 4 : 3))],
+    mainPlus: [`Main only on ${plus ? plus.split('|')[1] : 'one subcategory'}`, () => mainSubs((t) => t.group !== plus).map(dropSub)],
+    weak3: [`focus ${focusSubs.length === 3 ? 'three ' : ''}down to ${big ? 4 : 3} runs each`, () => back.map((k) => weakTo(k, big ? 4 : 3))],
     main0: ['no Main block', () => mainSubs(() => true).map(dropSub)],
     weak2: ['focus two, not three', () => (focusSubs[2] != null ? [() => of((t) => t.block === 'Weakness' && t.group === focusSubs[2]).map(drop).some(Boolean)] : [])],
     warm2: ['warm-up on two scenarios', () => { const w = of((t) => t.block === 'Warm-up'); return w.length > 2 ? [() => drop(w[w.length - 1])] : []; }],
@@ -218,13 +262,29 @@ export function fitTime(tasks, { kind, adj, focusSubs, nFocus, minutes, pace, lo
   return { minutes, pace, fullRuns, runs, steps: said, cut: tasks.filter((t) => t.cut).length, short, need: short ? minutesFor(runs, pace) : null };
 }
 
+// A set plan keeps every scenario and its order; less time means fewer runs of each, the last ones in the routine first.
+function fitRoutine(tasks, { minutes, pace, logged }) {
+  const req = () => tasks.filter((t) => !t.optional).reduce((a, t) => a + t.runs, 0);
+  const fits = () => req() * pace <= minutes + 1e-9;
+  const fullRuns = req(); const said = [];
+  const list = tasks.filter((t) => !t.optional).reverse();
+  for (const n of [3, 2, 1]) {
+    let ch = false;
+    for (const t of list) { if (fits()) break; const v = Math.max(n, logged(t)); if (v < t.runs) { t.full ??= t.runs; t.runs = v; ch = true; } }
+    if (ch) said[0] = `down to ${n} run${n === 1 ? '' : 's'} on some scenarios`;
+  }
+  for (const t of tasks) if (t.full != null) t.notes = [...t.notes, `${t.runs} of ${t.full} runs for time`];
+  const runs = req(); const short = runs * pace > minutes + 1e-9;
+  return { minutes, pace, fullRuns, runs, steps: said, cut: 0, short, need: short ? minutesFor(runs, pace) : null };
+}
+
 // ---------- the session ----------
 function warmup(env, date, exclude) {
   const { B, runs } = env;
   const last = (id) => { let d = ''; for (const r of runs) if (r.scenario_id === id && r.date < date && r.date > d) d = r.date; return d; };
   const used = new Set();
-  return WARM_GROUPS.map((g) => {
-    const all = B.scenarios.filter(g);
+  return B.warm.map((cats) => {
+    const all = B.scenarios.filter((s) => cats.includes(s.category));
     const free = all.filter((x) => !exclude.has(x.id) && !used.has(x.id));
     const cand = (free.length ? free : all).map((sc, i) => ({ sc, i, last: last(sc.id) })).sort((a, b) => (a.last < b.last ? -1 : a.last > b.last ? 1 : a.sc.sort - b.sc.sort))[0];
     if (cand) used.add(cand.sc.id);
@@ -264,8 +324,8 @@ export function focusFor(env, date, kind) {
 }
 
 function mainSubsOf(B, kind) {
-  const cat = KINDS[kind];
-  return new Set(cat ? B.subList.filter((s) => s.cat === cat).map((s) => s.key) : []);
+  const cats = B.days[kind]?.cats || [];
+  return new Set(B.subList.filter((s) => cats.includes(s.cat)).map((s) => s.key));
 }
 
 export function buildSession(env, date) {
@@ -273,7 +333,11 @@ export function buildSession(env, date) {
   const home = env.settings.sens || null;
   const n = sessionNo(runs, date);
   const kind = kindFor(env, date, n);
+  const plan = planOn(env.settings, date, B);
+  const set = plan === CHERRY ? null : B.plans[plan]; // a set plan: its routine is the whole session
+  const routine = set ? set.byKey[kind] || null : null;
   const focus = focusFor(env, date, kind);
+  if (set) Object.assign(focus, { subs: [], auto: [], manual: false, rec: null });
   const W = focus.W;
   const Rn = W.Rn;
   const tasks = [];
@@ -289,6 +353,9 @@ export function buildSession(env, date) {
   }
 
   if (kind === 'Test') for (const s of B.scenarios) add({ block: 'Test', scenario_id: s.id, runs: 1 });
+
+  // A set plan's routine: its scenarios in its order
+  if (routine) routine.stages.forEach((st, i) => { for (const x of st.rows) if (B.scById[x.id]) add({ block: 'Routine', scenario_id: x.id, runs: x.runs, stage: { i, name: st.name } }); });
 
   // Weakness: the focus three, every scenario once and the rest of the runs to whatever holds the subcategory back
   const nFocus = FOCUS_RUNS[kind] ?? 5;
@@ -309,14 +376,15 @@ export function buildSession(env, date) {
 
   // Main: the category of the day, every scenario in it. The weakest subcategory gets +1 run, comfortably-ahead ones -1.
   let adj = null;
-  const cat = KINDS[kind];
-  if (cat) {
-    const subs = B.subList.filter((s) => s.cat === cat);
+  const cats = custom || set ? [] : B.days[kind]?.cats || [];
+  if (cats.length) {
+    const subs = B.subList.filter((s) => cats.includes(s.cat));
     const base = subs.reduce((t, s) => t + s.scen.length, 0) <= 6 ? 3 : 2;
-    const plus = subs.map((s) => s.key).sort((a, b) => (W.byKey[b]?.priority ?? 0) - (W.byKey[a]?.priority ?? 0))[0];
+    // with one subcategory in the day there is none weaker than the rest, so nothing gets the extra run
+    const plus = subs.length > 1 ? subs.map((s) => s.key).sort((a, b) => (W.byKey[b]?.priority ?? 0) - (W.byKey[a]?.priority ?? 0))[0] : null;
     const minus = new Set();
     for (const s of subs) {
-      if (s.key === plus) continue;
+      if (s.key === plus || subs.length < 2) continue;
       const r = Rn.subByKey[s.key];
       if (r && (r.idx >= Rn.overall + 2 || s.scen.every((id) => Rn.scen[id].idx >= B.nRanks))) minus.add(s.key);
     }
@@ -328,21 +396,21 @@ export function buildSession(env, date) {
   }
 
   // Extra (optional): the lowest scenarios the focus three did not already cover
-  if (!custom) {
+  if (!custom && !set) {
     const taken = new Set(tasks.filter((t) => t.block === 'Weakness' || t.block === 'Main').map((t) => t.scenario_id));
     const lowest = B.scenarios.filter((sc) => !taken.has(sc.id)).sort((a, b) => Rn.scen[a.id].value - Rn.scen[b.id].value).slice(0, 3);
     for (const sc of lowest) add({ block: 'Extra', optional: true, scenario_id: sc.id, runs: 2, notes: ['optional'] });
   }
 
   // Anchor: the user's strongest scenarios in rotation (not on Test days)
-  if (kind !== 'Test' && !custom) {
+  if (kind !== 'Test' && !custom && !set) {
     const busy = new Set(tasks.filter((t) => !t.optional).map((t) => t.scenario_id));
     const strong = B.scenarios.filter((x) => Rn.scen[x.id].score != null && !busy.has(x.id)).sort((a, b) => Rn.scen[b.id].value - Rn.scen[a.id].value || a.sort - b.sort).slice(0, 7);
     if (strong.length) add({ block: 'Anchor', scenario_id: strong[(n - 1) % strong.length].id, runs: 3, notes: [`rotation ${((n - 1) % strong.length) + 1}/${strong.length}`] });
   }
 
   // Plateau: a stalled scenario keeps all its reps; one sibling joins as an optional extra
-  if (kind !== 'Test' && !custom) {
+  if (kind !== 'Test' && !custom && !set) {
     const stalled = stalledScenarios(env, date).sort((a, b) => Rn.scen[a].value - Rn.scen[b].value).slice(0, PLATEAU_MAX);
     for (const id of stalled) {
       const sc = B.scById[id];
@@ -358,7 +426,7 @@ export function buildSession(env, date) {
 
   // Stale runs: a scenario that has gone more than three sessions without a run is offered again, as an optional
   // block of its own after the rest of the plan. Anything already in the plan is left where it is.
-  if (kind !== 'Test' && !custom) {
+  if (kind !== 'Test' && !custom && !set) {
     const ds = sessionDates(runs.filter((r) => r.date < date));
     const idxOf = Object.fromEntries(ds.map((d, i) => [d, i + 1]));
     const lastIdx = {};
@@ -372,7 +440,7 @@ export function buildSession(env, date) {
   }
 
   // Warm-up: chosen last so it avoids anything already scheduled
-  if (!custom) {
+  if (!custom && !set) {
     const sched = new Set(tasks.filter((t) => t.block !== 'Test' && t.block !== 'Stale').map((t) => t.scenario_id));
     for (const sc of warmup(env, date, sched)) {
       // a stale scenario picked as warm-up is played there, so it leaves the stale block
@@ -382,6 +450,9 @@ export function buildSession(env, date) {
     }
   }
 
+  // Kept: runs played on the day's other plan before switching, for scenarios this one does not have
+  for (const id of new Set(runs.filter((r) => r.date === date && r.block === 'Kept').map((r) => r.scenario_id))) if (B.scById[id]) add({ block: 'Kept', optional: true, scenario_id: id, runs: 1 });
+
   // Practice: any scenario, chosen by the user. Optional, but its runs count like every other run.
   const pr = new Set([...((env.practice || {})[date] || []), ...runs.filter((r) => r.date === date && r.block === 'Practice').map((r) => r.scenario_id)]);
   for (const id of pr) if (B.scById[id]) add({ block: 'Practice', optional: true, scenario_id: id, runs: 1 });
@@ -389,11 +460,12 @@ export function buildSession(env, date) {
   const idx = {};
   for (const r of runs) if (r.date === date) (idx[`${r.block}|${r.scenario_id}`] ||= {})[r.run_no] = r;
   // Time: fit the plan to the minutes the player has today. Custom sessions are theirs, so they stay as built.
-  const pace = paceOf(runs, date);
+  const pace = paceOf(runs, date, routine ? routine.minutes / routine.stages.reduce((a, st) => a + st.rows.reduce((x, r) => x + r.runs, 0), 0) : DEFAULT_PACE);
   const minutes = custom ? null : timeFor(env.settings, date);
   const fullReq = tasks.filter((t) => !t.optional).reduce((a, t) => a + t.runs, 0);
-  const fit = minutes
-    ? fitTime(tasks, { kind, adj, focusSubs: focus.subs, nFocus, minutes, pace, prio: (k) => W.byKey[k]?.priority ?? 0, logged: (t) => Object.keys(idx[taskKey(t)] || {}).length })
+  const logged = (t) => Object.keys(idx[taskKey(t)] || {}).length;
+  const fit = minutes && routine ? fitRoutine(tasks, { minutes, pace, logged })
+    : minutes ? fitTime(tasks, { kind, adj, focusSubs: focus.subs, nFocus, minutes, pace, prio: (k) => W.byKey[k]?.priority ?? 0, logged })
     : { minutes: null, pace, fullRuns: fullReq, runs: fullReq, steps: [], cut: 0, short: false, need: null };
 
   // stable: keeps group order inside a block. In Extra, plateau siblings come before the lowest scenarios.
@@ -407,7 +479,7 @@ export function buildSession(env, date) {
   const nxt = order.find((x) => !x.task.runMap[x.runNo]);
   const req = tasks.filter((t) => !t.optional);
   const done = req.filter((t) => t.done).length;
-  return { date, n, kind, focus, adj, fit, tasks, order, nextKey: nxt ? `${taskKey(nxt.task)}|${nxt.runNo}` : null, done, total: req.length, frac: req.length ? done / req.length : 0 };
+  return { date, n, kind, plan, routine, name: dayName(B, kind), focus, adj, fit, tasks, order, nextKey: nxt ? `${taskKey(nxt.task)}|${nxt.runNo}` : null, done, total: req.length, frac: req.length ? done / req.length : 0 };
 }
 
 // ---------- weekly test goals ----------
@@ -415,7 +487,7 @@ export function buildSession(env, date) {
 // k = 1 is the baseline test (session 1), k = 2 is the end of week one, and so on.
 export function evalGoals(env) {
   const { B, runs } = env;
-  const tests = testNumbers(runs, env.settings.kinds);
+  const tests = testNumbers(runs, env.settings.kinds, env);
   const today = todayStr();
   const nextTest = tests.length + 1;
   return (env.settings.goals || []).slice().sort((a, b) => a.test - b.test).map((g) => {

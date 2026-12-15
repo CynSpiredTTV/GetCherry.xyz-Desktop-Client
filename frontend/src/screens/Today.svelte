@@ -1,8 +1,12 @@
 <script lang="ts">
   import { api, type Catalog, type DayInfo, type Doc, type Plan, type Run, type Task } from '../lib/api';
   import { act, app, go, say } from '../lib/state.svelte';
-  import { addDays, blockName, kindPickName, kinds, longDay, rankColor, rankIdx, rankName, score, shortDay } from '../lib/format';
+  import { addDays, blockName, kindPickName, longDay, rankColor, rankIdx, rankName, score, shortDay } from '../lib/format';
+  import { benchFor } from '../lib/bench';
+  import { kindsOf } from '../shared/engine.js';
+  import { planSwap } from '../shared/days.js';
   import { preview, type PreviewTask } from '../lib/preview';
+  import { withPlayOrder } from '../lib/order';
   import { standings } from '../lib/scores';
   import RunRows from '../components/RunRows.svelte';
   import Modal from '../components/Modal.svelte';
@@ -16,6 +20,8 @@
   let doc = $state<Doc<Plan> | null>(null);
   let draft = $state<PreviewTask[]>([]);
   let catalog = $state<Catalog | null>(null);
+  let B = $state<any>(null); // the benchmark as the website's code builds it: its week, its set plans, every scenario
+  let swapping = $state<{ to: string; matched: number; kept: number } | null>(null);
   let bests = $state<Record<string, number>>({});
   let week = $state<Record<string, number>>({}); // average of the last seven days
   let records = $state<Record<number, number>>({}); // runs that set a new best, and by how much
@@ -34,7 +40,7 @@
 
   const future = $derived(!!info && info.date > info.today);
   const past = $derived(!!info && info.date < info.today);
-  const plan = $derived(!future && doc?.body && info && doc.body.date === info.date ? doc.body : null);
+  const plan = $derived(withPlayOrder(!future && doc?.body && info && doc.body.date === info.date ? doc.body : null, ui.settings.autoRotate));
   const bench = $derived(catalog ? catalog.benches[catalog.bench] : undefined);
   const rest = $derived(past && !!info && !info.hasRuns && filling !== info.date);
   const locked = $derived(!!plan?.focus.locked);
@@ -50,12 +56,13 @@
     const isFuture = i.date > i.today;
     // always by date: "the current plan" can be another day than the one shown, around midnight for one
     const d = isFuture ? null : await api.Plan(i.date);
-    const b = c.benches[c.bench];
-    const t = isFuture && b ? await preview(i, c.bench, b) : [];
+    const made = await benchFor(c.bench);
+    const t = isFuture && made ? await preview(i, c.bench) : [];
     const n = !typing || i.date !== noteDate ? await api.Note(i.date) : null;
     if (mine !== wanted) return; // a newer request is on its way
     info = i;
     catalog = c;
+    B = made?.B ?? null;
     doc = d;
     draft = t;
     const stood = standings(all.runs, i.date);
@@ -91,18 +98,45 @@
   const upNext = $derived(live && plan?.next ? plan.tasks.find((t) => t.key === plan.next!.key) : undefined);
   const practiceLogged = $derived(new Set(dayRuns.filter((r) => r.block === 'Practice').map((r) => r.scenario_id)));
 
+  // A scenario with no thresholds (a VDIM practice scenario) has a score, a PB and an average, never a rank.
   function standing(id: string) {
-    const sc = bench?.scenarios.find((s) => s.id === id);
+    const sc = B?.scById[id];
     const best = bests[id];
     if (!sc || !bench) return null;
+    if (!sc.thresholds.length) return { best, idx: 0, name: '', ranked: false, next: undefined as number | undefined, nextName: '' };
     const idx = best ? rankIdx(sc.thresholds, best) : 0;
-    return { best, idx, name: rankName(bench, idx), next: sc.thresholds[idx], nextName: idx < bench.ranks.length ? bench.ranks[idx] : '' };
+    return { best, idx, name: rankName(bench, idx), ranked: true, next: sc.thresholds[idx] as number | undefined, nextName: idx < bench.ranks.length ? bench.ranks[idx] : '' };
   }
   const share = (part: number, whole: number) => `${((part / whole) * 100).toFixed(1)}%`;
   const rankOf = (id: string, value: number) => {
-    const sc = bench?.scenarios.find((s) => s.id === id);
-    return sc && bench ? { idx: rankIdx(sc.thresholds, value), name: rankName(bench, rankIdx(sc.thresholds, value)) } : { idx: 0, name: '' };
+    const sc = B?.scById[id];
+    return sc?.thresholds.length && bench ? { idx: rankIdx(sc.thresholds, value), name: rankName(bench, rankIdx(sc.thresholds, value)) } : { idx: 0, name: '' };
   };
+  // the session types this day can be: the benchmark's week and Custom on Cherry's splits, a set plan's routines and Test
+  const kindList = $derived<string[]>(B && info ? [...new Set<string>(kindsOf(B, info.plan))] : []);
+  const setPlan = $derived(!!info && info.plan !== 'cherry');
+  const routine = $derived(setPlan && B && info ? B.plans[info.plan]?.byKey?.[info.kind] : undefined);
+  const planChoices = $derived<{ key: string; label: string }[]>(B?.planList?.length ? [{ key: 'cherry', label: "Cherry's splits" }, ...B.planList] : []);
+  const focusN = $derived(plan?.focus.subs.length ?? 3);
+
+  // Switching the plan of a day keeps every run: each goes to the task it fits, the rest stay as extra.
+  async function changePlan(to: string) {
+    if (!info || !B || !catalog) return;
+    if (!dayRuns.length) return void finishSwap(to);
+    const [inputs, all] = await Promise.all([api.PlanInputs(), api.Runs({ bench: catalog.bench, query: '', scenarioId: '', from: '', to: '', offset: 0, limit: 0 })]);
+    const env = { B, runs: all.runs, settings: inputs.settings ?? {}, focus: inputs.focus ?? {}, practice: inputs.practice ?? {} };
+    const p = planSwap(env, info.date, to);
+    if (p.error) return say(p.error);
+    swapping = { to, matched: p.matched, kept: p.kept };
+  }
+  async function finishSwap(to: string) {
+    swapping = null;
+    if (!info) return;
+    const res = await api.SwapPlan(info.date, to);
+    if (res.problem) return say(res.problem);
+    const n = (k: number) => `${k} ${k === 1 ? 'run' : 'runs'}`;
+    say(res.matched || res.kept ? `Plan changed. ${n(res.matched)} ${res.matched === 1 ? 'fills' : 'fill'} in on the new plan, ${n(res.kept)} ${res.kept === 1 ? 'stays' : 'stay'} on the day as extra.` : 'Plan changed.');
+  }
   // today's best try at the up-next task, and the biggest new PB among its runs
   const tries = $derived(upNext ? dayRuns.filter((r) => r.scenario_id === upNext.scenario_id) : []);
   const slots = (t: Task) => Array.from({ length: Math.max(t.runs, ...t.logged.map((r) => r.run_no)) }, (_, i) => t.logged.find((r) => r.run_no === i + 1) ?? null);
@@ -144,8 +178,10 @@
   async function savePractice() {
     if (info && practising && (await act(api.SetPractice(info.date, $state.snapshot(practising))))) practising = null;
   }
+  // a VDIM routine has its own playlist; otherwise the benchmark's
+  const code = $derived(routine?.code || (setPlan ? '' : bench?.playlistCode) || '');
   async function copy() {
-    if (bench && (await act(api.Copy(bench.playlistCode)))) say("Playlist code copied. Paste it into KovaaK's.");
+    if (code && (await act(api.Copy(code)))) say("Playlist code copied. Paste it into KovaaK's.");
   }
   async function play(id: string, name: string) {
     if (await act(api.Play(id))) say(`Opening ${name} in KovaaK's…`);
@@ -174,7 +210,7 @@
           <select aria-label="Session type" value={info.kind} disabled={locked}
             title={locked ? "Runs are in, so this day's plan is fixed" : 'Change the type of this session'}
             onchange={(e) => { pickKind(e.currentTarget.value); e.currentTarget.value = info!.kind; }}>
-            {#each kinds as k}<option value={k}>{kindPickName(k)}{k === info.base ? ' (planned)' : ''}</option>{/each}
+            {#each kindList as k}<option value={k}>{kindPickName(B, k)}{k === info.base ? ' (planned)' : ''}</option>{/each}
           </select>
           <span>
             {past ? `${ago} ${ago === 1 ? 'day' : 'days'} ago` : future ? 'planned' : 'today'}
@@ -182,6 +218,16 @@
             {#if doc?.stale}<span class="accent"> · offline copy</span>{/if}
           </span>
         </div>
+        {#if ui.bench.multi && planChoices.length && !future && live}
+          <div class="row wrap">
+            <span class="label">Plan</span>
+            <div class="segmented" role="group" aria-label="Plan">
+              {#each planChoices as p (p.key)}
+                <button aria-pressed={p.key === info.plan} onclick={() => p.key !== info!.plan && changePlan(p.key)}>{p.label}</button>
+              {/each}
+            </div>
+          </div>
+        {/if}
       {/if}
     </div>
     {#if info}
@@ -193,7 +239,7 @@
             onchange={(e) => { const v = e.currentTarget.value; if (v >= '2020-01-01' && v <= info!.last) show(v); }} />
           <button class="btn" aria-label="Next day" disabled={info.date >= info.last} onclick={() => show(addDays(info!.date, 1))}>›</button>
         </div>
-        {#if !rest && info.kind !== 'Custom' && (plan || future)}
+        {#if !rest && info.kind !== 'Custom' && !setPlan && (plan || future)}
           <div class="segmented" role="group" aria-label="Training time">
             {#each [30, 45, 60, 90, 0] as m}
               <button aria-pressed={minutes === m && !future} onclick={() => act(api.SetTime(info!.date, m))}>{m || 'Full'}{m === 60 ? ' min' : ''}</button>
@@ -243,9 +289,10 @@
     {/if}
     {#each group(draft.filter((t) => !t.cut)) as b (b.name)}
       <section class="card" style="padding:6px 16px">
-        <div class="row between label" style="padding:10px 0"><span>{blockName(b.name)}</span><span>{b.tasks.reduce((n, t) => n + t.runs, 0)} runs</span></div>
-        {#each b.tasks as t (t.scenario_id)}
-          <div class="line row between"><span>{t.scenario}{t.optional ? ' · optional' : ''} {#if sens[t.scenario_id]}<span class="sens">Sens {sens[t.scenario_id]}</span>{/if}</span><span class="label">{t.runs} {t.runs === 1 ? 'run' : 'runs'}</span></div>
+        <div class="row between label" style="padding:10px 0"><span>{blockName(b.name, draft.filter((x) => x.block === 'Weakness').length)}</span><span>{b.tasks.reduce((n, t) => n + t.runs, 0)} runs</span></div>
+        {#each b.tasks as t, ti (t.scenario_id)}
+          {#if t.stage && b.tasks[ti - 1]?.stage !== t.stage}<div class="label stage">{t.stage}</div>{/if}
+          <div class="line row between"><span>{t.scenario}{t.optional ? ' · optional' : ''}{#if !t.ranked} <span class="label">· score only</span>{/if} {#if sens[t.scenario_id]}<span class="sens">Sens {sens[t.scenario_id]}</span>{/if}</span><span class="label">{t.runs} {t.runs === 1 ? 'run' : 'runs'}</span></div>
         {/each}
       </section>
     {/each}
@@ -256,14 +303,14 @@
       <div>
         {#if upNext}
           {@const s = standing(upNext.scenario_id)}
-          <div style="font-size:12px;color:var(--cherry-ink)">Up next · {blockName(upNext.block)} · run {plan.next!.run_no} of {upNext.runs}</div>
+          <div style="font-size:12px;color:var(--cherry-ink)">Up next · {blockName(upNext.block, focusN)}{upNext.stage ? ` · ${upNext.stage.name}` : ''} · run {plan.next!.run_no} of {upNext.runs}</div>
           <div class="big">{upNext.scenario}</div>
           {#if sens[upNext.scenario_id]}<div style="margin:4px 0"><span class="sens big-sens">Use sens {sens[upNext.scenario_id]}</span></div>{/if}
           {#if s?.best}
             {@const avg = week[upNext.scenario_id]}
             {@const today = tries.length ? Math.max(...tries.map((r) => r.score)) : 0}
             {@const beaten = Math.max(0, ...tries.map((r) => records[r.id] ?? 0))}
-            <div class="muted">PB <b style="color:var(--ink)">{score(s.best)}</b> (<span style="color:{rankColor(bench, s.idx)}">{s.name}</span>).
+            <div class="muted">PB <b style="color:var(--ink)">{score(s.best)}</b>{#if s.ranked}{' '}(<span style="color:{rankColor(bench, s.idx)}">{s.name}</span>){/if}.
               {#if s.next}{score(s.next - s.best)} more for <span style="color:{rankColor(bench, s.idx + 1)}">{s.nextName}</span>.{/if}
             </div>
             <div class="muted">{avg ? `7-day average ${score(avg)}, ${share(avg, s.best)} of your PB.` : 'No runs on it in the last 7 days.'}</div>
@@ -304,9 +351,9 @@
         {/if}
       </div>
       <div style="min-width:260px">
-        <div class="row between"><b>{plan.done} of {plan.total} tasks done</b><span class="muted">{dayRuns.length} runs logged</span></div>
+        <div class="row between"><b>{plan.done} of {plan.total} tasks done</b><span class="muted">{dayRuns.length} {dayRuns.length === 1 ? 'run' : 'runs'} logged</span></div>
         <div class="bar" style="margin:6px 0 12px"><div style="width:{plan.total ? (plan.done / plan.total) * 100 : 0}%"></div></div>
-        {#if bench?.playlistCode && !past}<button class="btn" onclick={copy}>Copy benchmark playlist code</button>{/if}
+        {#if code && !past}<button class="btn" onclick={copy}>{routine ? 'Copy routine playlist code' : 'Copy benchmark playlist code'}</button>{/if}
       </div>
     </section>
 
@@ -318,20 +365,32 @@
             <button class="btn primary" onclick={() => (building = true)}>{info.custom.length ? 'Edit session' : 'Build it'}</button>
           </div>
         {/if}
+        {#if routine}
+          <div class="card row between wrap" style="padding:10px 16px">
+            <span><b>{routine.name}</b> <span class="muted">· about {routine.minutes} minutes</span></span>
+            {#if routine.code}
+              <span class="row"><span class="label">Playlist code</span><code class="code">{routine.code}</code><button class="btn small" onclick={copy}>Copy</button></span>
+            {/if}
+          </div>
+        {/if}
         {#each blocks as b (b.name)}
           <section class="card" style="padding:6px 16px">
             <div class="row between label" style="padding:10px 0">
-              <span>{blockName(b.name)}</span>
+              <span>{blockName(b.name, focusN)}</span>
               <span>{b.tasks.filter((t) => !t.cut).reduce((n, t) => n + Math.min(t.runs, t.logged.length), 0)} of {b.tasks.filter((t) => !t.cut).reduce((n, t) => n + t.runs, 0)} runs</span>
             </div>
-            {#each b.tasks as t (t.key)}
+            {#each b.tasks as t, ti (t.key)}
               {@const s = standing(t.scenario_id)}
+              {#if t.stage && b.tasks[ti - 1]?.stage?.name !== t.stage.name}
+                <div class="label stage">{t.stage.name}</div>
+              {/if}
               <div class="line row wrap" style="gap:8px;opacity:{t.cut ? 0.55 : 1}">
                 <button class="play" title="Play in KovaaK's" aria-label="Play {t.scenario} in KovaaK's" onclick={() => play(t.scenario_id, t.scenario)}>▶</button>
                 <span style="flex:1 1 200px">
                   <button class="link" style="font-weight:500" onclick={() => go('scenarios', t.scenario_id)}>{t.scenario}</button><br />
                   <span style="font-size:12px;color:{rankColor(bench, s?.idx ?? 0)}">{s?.name ?? ''}</span>
-                  {#if t.optional}<span class="label"> · optional</span>{/if}
+                  {#if s && !s.ranked}<span class="label">Score only</span>{/if}
+                  {#if t.optional && t.block !== 'Kept'}<span class="label"> · optional</span>{/if}
                   {#if t.cut}<span class="label"> · cut to fit your time</span>{/if}
                   {#if sens[t.scenario_id]}<span class="sens">Sens {sens[t.scenario_id]}</span>{/if}
                   <span class="form">
@@ -382,7 +441,7 @@
                   <button class="btn small" onclick={() => (entry = null)}>Cancel</button>
                 {:else if !past && !t.done}
                   <button class="btn small" title="Send your next run of this scenario to this task"
-                    onclick={() => act(api.ArmTask(t.key, t.scenario, `${blockName(t.block)} ${nextFree(t)}/${t.runs}`))}>Send here</button>
+                    onclick={() => act(api.ArmTask(t.key, t.scenario, `${blockName(t.block, focusN)} ${nextFree(t)}/${t.runs}`))}>Send here</button>
                 {/if}
                 </span>
               </div>
@@ -411,9 +470,9 @@
             {/if}
           </section>
         {/if}
-        {#if plan.focus.subs.length && info.kind !== 'Custom'}
+        {#if plan.focus.subs.length && info.kind !== 'Custom' && !setPlan}
           <section class="card">
-            <div class="row between"><h2>Focus three</h2>
+            <div class="row between"><h2>{blockName('Weakness', focusN)}</h2>
               {#if !locked}<button class="btn small" onclick={() => (focusing = true)}>Change</button>{/if}
             </div>
             {#each plan.focus.subs as sub}
@@ -431,6 +490,17 @@
   {/if}
 </div>
 
+{#if swapping}
+  {@const n = (k: number) => `${k} ${k === 1 ? 'run' : 'runs'}`}
+  <Modal title="Change plan for this session?" close={() => (swapping = null)}>
+    <p>{n(swapping.matched)} {swapping.matched === 1 ? 'fills' : 'fill'} in on the new plan. {n(swapping.kept)} {swapping.kept === 1 ? 'stays' : 'stay'} on the day as extra.</p>
+    <p class="label">Every run stays. Switching back puts them where they came from.</p>
+    <div class="row">
+      <button class="btn primary" onclick={() => finishSwap(swapping!.to)}>Change plan</button>
+      <button class="btn" onclick={() => (swapping = null)}>Cancel</button>
+    </div>
+  </Modal>
+{/if}
 {#if editing && info}
   {@const run = editing.run}
   <Modal title="{run.scenario}, run {run.run_no}" close={() => (editing = null)}>
@@ -451,10 +521,10 @@
   </Modal>
 {/if}
 {#if building && info && bench}
-  <CustomBuilder {info} {bench} {bests} {locked} close={() => (building = false)} />
+  <CustomBuilder {info} {bench} {B} {bests} {locked} close={() => (building = false)} />
 {/if}
 {#if focusing && plan && bench}
-  <FocusPicker {plan} {bench} close={() => (focusing = false)} />
+  <FocusPicker {plan} {bench} {B} close={() => (focusing = false)} />
 {/if}
 {#if practising && bench}
   <Modal title="Add practice" wide close={() => (practising = null)}>
@@ -479,6 +549,8 @@
   .tipped { position: relative; display: inline-flex; }
   .tip { position: absolute; left: 0; top: calc(100% + 8px); z-index: 20; width: 270px; padding: 10px 12px; border-radius: 10px; background: var(--raise); border: 1px solid var(--line-2); color: var(--ink); font-size: 12px; line-height: 1.5; box-shadow: 0 8px 24px rgba(0, 0, 0, .45); visibility: hidden; opacity: 0; pointer-events: none; }
   .tipped:hover .tip, .tipped:focus-within .tip { visibility: visible; opacity: 1; transition: opacity .12s; }
+  .stage { padding: 12px 0 2px; color: var(--ink-2); font-weight: 600; }
+  .code { padding: 2px 8px; border-radius: 6px; background: var(--bg-2); border: 1px solid var(--line); user-select: all; }
   .form { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 12px; color: var(--ink-3); }
   .form b { color: var(--ink-2); font-weight: 600; }
   .runs { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; margin-left: auto; }

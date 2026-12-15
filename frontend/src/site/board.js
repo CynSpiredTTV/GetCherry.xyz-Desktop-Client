@@ -1,5 +1,5 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (public/js/board.js), commit 9eb7997. Do not edit here: copy it again.
+// Copied unchanged from the Cherry site (public/js/board.js), multi-benchmark build, uncommitted. Do not edit here: copy it again.
 // The ladder board, shared by the Ladder page and every profile.
 // One row per scenario with a pill for each rank. A pill shows that rank's threshold and fills as the best
 // score climbs through it, so the empty part of a pill is the points still needed.
@@ -8,6 +8,7 @@
 import { h, fmt, signed, shortDate } from './h.js';
 import * as store from './store.js';
 import { cx } from './parts.js';
+import { shortName } from '../shared/ranks.js';
 
 // Distinct from each other and readable on the dark ground. The order runs oldest to newest.
 const DAY_COLORS = ['#a98bff', '#f2a65a', '#5fd3a1', '#62b8ff', '#ff86b0', '#e6dc6a'];
@@ -47,7 +48,7 @@ export function mixHex(a, b, w) {
   return `#${rgb.map((c) => toSrgb(c).toString(16).padStart(2, '0')).join('')}`;
 }
 
-export const short = (sc) => sc.name.replace(/ Viscose.*$/, '');
+export const short = (sc, B = store.S.B) => shortName(B, sc.name);
 export const num = (n) => (n == null ? '–' : Number.isInteger(n) ? fmt(n) : n.toLocaleString('en-GB', { maximumFractionDigits: 2 }));
 const tiny = (n) => (n >= 10000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k` : num(n));
 const pct = (a, b) => (a ? `${((b - a) / a * 100).toFixed(1)}%` : '');
@@ -243,11 +244,11 @@ function row(B, sc, R, info, inPlan, mine, mineName) {
 
   return h('div', { class: cx('brow', inPlan && inPlan.has(sc.id) && 'plan') },
     h('div', { class: 'bname' },
-      h('div', { class: 'nm' }, short(sc)),
+      h('div', { class: 'nm' }, short(sc, B)),
       h('div', { class: 'info' }, line, gap, vs)),
     h('div', { class: 'bbar' }, tags && tags.length ? h('div', { class: 'btags', 'aria-hidden': 'true' }, tags) : info ? h('div', { class: 'btags' }) : null,
     mineLine,
-    h('div', { class: 'bpills', style: { '--n': n }, role: 'img', 'aria-label': `${short(sc)}: ${r.score == null ? 'no runs yet' : `best ${num(r.score)}, ${store.rname(r.idx, B)}${r.next != null ? `, ${fmt(r.gap)} to ${store.rname(r.idx + 1, B)}` : ''}`}` }, pills)));
+    h('div', { class: 'bpills', style: { '--n': n }, role: 'img', 'aria-label': `${short(sc, B)}: ${r.score == null ? 'no runs yet' : `best ${num(r.score)}, ${store.rname(r.idx, B)}${r.next != null ? `, ${fmt(r.gap)} to ${store.rname(r.idx + 1, B)}` : ''}`}` }, pills)));
 }
 
 // where a ladder position sits across the bar, allowing for the gaps between pills

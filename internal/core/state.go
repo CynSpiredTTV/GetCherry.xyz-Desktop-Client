@@ -150,6 +150,7 @@ func (c *Core) applyState(s *api.State) {
 		c.updateNeeded()
 	}
 	c.checkDayChoice()
+	c.loadOpenBench(s.Bench.Key)
 }
 
 // connect checks a key with the server and keeps it if it is accepted.
@@ -303,10 +304,10 @@ func (c *Core) StartNewDay() string {
 		c.mu.Unlock()
 		return msg
 	}
-	client, gen, tz := c.client, c.gen, c.tz()
+	client, gen, tz, bench := c.client, c.gen, c.tz(), c.benchOfRun()
 	c.mu.Unlock()
 
-	err := client.NewDay(c.ctx, tz)
+	err := client.NewDay(c.ctx, tz, bench)
 
 	c.mu.Lock()
 	if gen != c.gen {

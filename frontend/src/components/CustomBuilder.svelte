@@ -6,7 +6,7 @@
   import Modal from './Modal.svelte';
   import ScenarioPicker from './ScenarioPicker.svelte';
 
-  let { info, bench, bests, locked, close }: { info: DayInfo; bench: Bench; bests: Record<string, number>; locked: boolean; close: () => void } = $props();
+  let { info, bench, B, bests, locked, close }: { info: DayInfo; bench: Bench; B: any; bests: Record<string, number>; locked: boolean; close: () => void } = $props();
 
   let list = $state(untrack(() => info.custom.map((x) => ({ ...x }))));
   let error = $state('');
@@ -60,7 +60,7 @@
   <div class="row between">
     <span>
       {#if info.kind === 'Custom' && !locked}
-        <button type="button" class="btn" onclick={async () => { if (await act(api.SetKind(info.date, ''))) close(); }}>Back to {kindPickName(info.base)}</button>
+        <button type="button" class="btn" onclick={async () => { if (await act(api.SetKind(info.date, ''))) close(); }}>Back to {kindPickName(B, info.base)}</button>
       {/if}
     </span>
     <span class="row">

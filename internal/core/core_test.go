@@ -46,6 +46,10 @@ type fake struct {
 	names    []string   // the benchmark's scenarios, when not just "A Viscose"
 	plan     func() any // a day's plan that moves, for Play Auto
 	opened   []string   // links the app asked to open
+
+	// a site that knows more than Viscose: /benches, /bench, set plans. Off, it answers 404 to them as a 0.1.3 site did.
+	multi      bool
+	stateBench string // the benchmark the account is on, "medium" when empty
 }
 
 func (f *fake) run(id int, date, name string, score float64, src string) map[string]any {
@@ -103,8 +107,14 @@ func (f *fake) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	today := time.Now().Format("2006-01-02")
 	yesterday := time.Now().AddDate(0, 0, -1).Format("2006-01-02")
 	f.mu.Lock()
-	plan, names := f.plan, f.names
+	plan, names, multi, benchKey := f.plan, f.names, f.multi, f.stateBench
 	f.mu.Unlock()
+	if benchKey == "" {
+		benchKey = "medium"
+	}
+	if names == nil && benchKey == "voltaic_novice" {
+		names = []string{"Voltaic One"}
+	}
 	if names == nil {
 		names = []string{"A Viscose"}
 	}
@@ -121,13 +131,44 @@ func (f *fake) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	switch r.Method + " " + path {
 	case "GET /state":
 		day := func(d string) map[string]any { return map[string]any{"date": d, "done": 1, "total": 5} }
-		reply(200, map[string]any{"user": map[string]any{"username": "tester"}, "bench": map[string]any{"key": "medium", "label": "Medium"},
+		reply(200, map[string]any{"user": map[string]any{"username": "tester"}, "bench": map[string]any{"key": benchKey, "label": map[string]string{"medium": "Medium", "voltaic_novice": "Novice"}[benchKey], "title": map[string]string{"medium": "Viscose Medium", "voltaic_novice": "Voltaic Novice"}[benchKey]},
 			"scenarios": names, "days": map[string]any{"real": today, "active": today, "options": []any{day(today), day(yesterday)}}})
 	case "GET /meta":
 		reply(200, map[string]any{"build": "b1", "user": map[string]any{"username": "tester"}, "key": map[string]any{"id": 5, "scopes": []string{"app", "read"}}, "rev": rev,
 			"import": map[string]any{"max_items": 2, "body_bytes": 524288}})
 	case "GET /benchmarks":
-		reply(200, map[string]any{"benches": map[string]any{"medium": map[string]any{"label": "Medium", "scenarios": []any{map[string]any{"id": "medium/a", "name": "A Viscose"}}}}})
+		benches := map[string]any{"medium": map[string]any{"label": "Medium", "scenarios": []any{map[string]any{"id": "medium/a", "name": "A Viscose"}}}}
+		if multi {
+			benches["voltaic_novice"] = map[string]any{"label": "Novice", "family": "voltaic", "familyLabel": "Voltaic", "familyOrder": 2,
+				"ranks": []string{"Bronze", "Silver"}, "colors": []string{"#000", "#111", "#222"},
+				"planList":  []any{map[string]any{"key": "vdim_adept", "label": "VDIM Adept"}},
+				"scenarios": []any{map[string]any{"id": "v/a", "name": "Voltaic One", "category": "Click", "subcategory": "Click", "thresholds": []float64{10, 20}, "sort": 1}}}
+		}
+		reply(200, map[string]any{"benches": benches})
+	case "GET /benches":
+		if !multi {
+			reply(404, map[string]any{"code": "not_found", "error": "?"})
+			return
+		}
+		reply(200, map[string]any{"bench": benchKey, "rev": rev, "benches": []any{
+			map[string]any{"key": "medium", "label": "Medium", "title": "Viscose Medium", "family": "viscose", "family_label": "Viscose", "listed": true, "plans": []any{}, "plan": "cherry"},
+			map[string]any{"key": "voltaic_novice", "label": "Novice", "title": "Voltaic Novice", "family": "voltaic", "family_label": "Voltaic", "listed": true, "plans": []any{map[string]any{"key": "vdim_adept", "label": "VDIM Adept"}}, "plan": "cherry"},
+		}})
+	case "POST /bench":
+		var b struct {
+			Bench string `json:"bench"`
+		}
+		json.Unmarshal(body, &b)
+		f.mu.Lock()
+		f.stateBench = b.Bench
+		f.mu.Unlock()
+		reply(200, map[string]any{"ok": true, "bench": b.Bench, "rev": rev})
+	case "POST /plan/swap":
+		var b struct{ Bench, Date, To string }
+		json.Unmarshal(body, &b)
+		reply(200, map[string]any{"ok": true, "bench": b.Bench, "date": b.Date, "plan": b.To, "matched": 2, "kept": 1, "moved": 0, "rev": rev})
+	case "GET /benchmarks/voltaic_novice/plans":
+		reply(200, map[string]any{"bench": "voltaic_novice", "plans": []any{map[string]any{"key": "vdim_adept", "label": "VDIM Adept", "routines": []any{map[string]any{"key": "C1", "name": "Click one"}, map[string]any{"key": "C2", "name": "Click two"}}}}, "extras": []any{map[string]any{"id": "x/1", "name": "Voltaic Practice"}}})
 	case "GET /runs":
 		f.mu.Lock()
 		defer f.mu.Unlock()
@@ -225,7 +266,10 @@ type rig struct {
 	n           int
 }
 
-func newRig(t *testing.T, signedIn bool) *rig {
+func newRig(t *testing.T, signedIn bool) *rig { return newRigWith(t, signedIn, nil) }
+
+// newRigWith lets a test set things up (the site, files in the data folder) before the core starts.
+func newRigWith(t *testing.T, signedIn bool, setup func(*rig)) *rig {
 	t.Helper()
 	site := &fake{rev: 3, approved: false, push: make(chan string, 8)}
 	site.runs = []map[string]any{site.run(1, "2026-01-02", "A Viscose", 10, "site"), site.run(2, "2026-01-03", "A Viscose", 20, "app"), site.run(3, "2026-01-04", "A Viscose", 30, "import")}
@@ -241,6 +285,9 @@ func newRig(t *testing.T, signedIn bool) *rig {
 		r.store.Set(testKey, "tester")
 	}
 	t.Cleanup(func() { server.CloseClientConnections(); server.Close() })
+	if setup != nil {
+		setup(r)
+	}
 	r.start()
 	return r
 }
@@ -425,7 +472,7 @@ func TestRunsCarryStats(t *testing.T) {
 }
 
 func TestImportOldRuns(t *testing.T) {
-	r := newRig(t, true)
+	r := newRigWith(t, true, multiSite)
 	ids := []string{
 		r.old("A Viscose", 72*time.Hour, 1), r.old("a viscose", 48*time.Hour, 2),
 		r.old("A Viscose", 24*time.Hour, 3), r.old("A Viscose", 2*time.Hour, 4), r.old("A Viscose", time.Hour, 5),
@@ -433,7 +480,7 @@ func TestImportOldRuns(t *testing.T) {
 	r.old("1wall6targets", time.Hour, 6)
 	r.live()
 	scan := r.core.ScanOld()
-	if !scan.Supported || scan.Total != 5 || scan.New != 5 || len(scan.Benches) != 1 || scan.Benches[0].Label != "Medium" {
+	if !scan.Supported || scan.Total != 5 || scan.New != 5 || len(scan.Benches) != 1 || scan.Benches[0].Label != "Viscose Medium" {
 		t.Fatalf("%+v", scan)
 	}
 	if len(r.site.find("POST", "/runs/import")) != 0 {
@@ -445,6 +492,9 @@ func TestImportOldRuns(t *testing.T) {
 	r.wait("done", func() bool { p := r.core.Snapshot().Import; return !p.Running && p.Done == 5 })
 	if p := r.core.Snapshot().Import; p.Imported != 5 || !strings.HasPrefix(p.Message, "Imported 5 runs.") {
 		t.Fatalf("%+v", p)
+	}
+	if body := r.site.find("POST", "/runs/import")[0].body; !strings.Contains(body, `"benches":["medium"]`) {
+		t.Fatal("the chosen benchmarks go with the import:", body)
 	}
 	if n := len(r.site.find("POST", "/runs/import")); n != 3 {
 		t.Fatal("batches of 2:", n)

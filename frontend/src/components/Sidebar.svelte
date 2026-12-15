@@ -2,6 +2,7 @@
   import { api } from '../lib/api';
   import { act, app, go, type Route } from '../lib/state.svelte';
   import UpdateNote from './UpdateNote.svelte';
+  import Switcher from './Switcher.svelte';
 
   const items: [Route, string][] = [
     ['today', 'Today'], ['ladder', 'Ladder'], ['progress', 'Progress'], ['scenarios', 'Scenarios'],
@@ -45,7 +46,8 @@
       </div>
     {/if}
     <div class="label">{sync}</div>
-    <div class="label">@{ui.user.username}{ui.bench.label ? ` · Viscose ${ui.bench.label}` : ''}</div>
+    <div class="label">@{ui.user.username}{!ui.bench.multi && ui.bench.label ? ` · Viscose ${ui.bench.label}` : ''}</div>
+    {#if ui.bench.multi}<Switcher />{/if}
     <button class="btn small" onclick={() => act(api.OpenSite('/tracker'))}>Open website</button>
   </div>
   </div>

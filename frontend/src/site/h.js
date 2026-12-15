@@ -1,5 +1,5 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (public/js/h.js), commit 9eb7997. Do not edit here: copy it again.
+// Copied unchanged from the Cherry site (public/js/h.js), multi-benchmark build, uncommitted. Do not edit here: copy it again.
 // Tiny DOM helpers used by every page.
 export function h(tag, props, ...kids) {
   const el = tag === 'svg' || props?.svg ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag);

@@ -5,7 +5,7 @@ export interface Row { id: string; time: string; scenario: string; score: string
 export interface UI {
   signedIn: boolean; version: string; server: string; devServer: boolean;
   user: { username: string; displayName: string };
-  bench: { key: string; label: string };
+  bench: { key: string; label: string; title: string; family: string; multi: boolean };
   status: { tone: string; text: string; action: Action | null };
   folder: { path: string; found: boolean; manual: boolean };
   link: { code: string } | null; linkError: string;
@@ -13,7 +13,7 @@ export interface UI {
   dataRev: number;
   days: { choice: string; today: string; target: string; yesterday: string; late: { text: string; button: string } | null; armed: string };
   session: Row[]; waiting: Row[]; sendAll: boolean;
-  settings: { mode: string; hotkey: string; hotkeyError: string; sound: boolean; toasts: boolean; autostart: boolean; sendStats: boolean; sens: Record<string, string> };
+  settings: { mode: string; hotkey: string; hotkeyError: string; sound: boolean; toasts: boolean; autostart: boolean; sendStats: boolean; autoRotate: boolean; sens: Record<string, string> };
   notice: { id: number; text: string };
   import: { running: boolean; total: number; done: number; imported: number; duplicate: number; skipped: number; message: string };
   imported: number;
@@ -21,8 +21,24 @@ export interface UI {
   newVersion: string;
 }
 export interface Scenario { id: string; name: string; category: string; subcategory: string; thresholds: number[]; sort: number }
-export interface Bench { label: string; ranks: string[]; colors: string[]; playlistCode: string; scenarios: Scenario[] }
-export interface Catalog { bench: string; benches: Record<string, Bench> }
+export interface PlanRef { key: string; label: string; note: string }
+export interface Bench {
+  label: string; ranks: string[]; colors: string[]; playlistCode: string; scenarios: Scenario[];
+  family: string; familyLabel: string; familyOrder?: number; familyBlurb?: string; credit?: string; links?: { label: string; url: string }[];
+  title?: string; blurb?: string; rankNote?: string; planNote?: string; cycle?: string[]; planList?: PlanRef[];
+  days?: { key: string; cats: string[]; color: string; name?: string }[]; warm?: string[][]; cut?: string;
+  [more: string]: unknown;
+}
+// One line of the player's list, from GET /benches. `listed` is true for the benchmarks the player has added.
+export interface BenchInfo { key: string; label: string; title: string; family: string; family_label: string; listed: boolean; plans: PlanRef[]; plan: string }
+export interface Catalog { bench: string; benches: Record<string, Bench>; order: string[]; list: BenchInfo[]; multi: boolean }
+export interface Swapped { problem: string; matched: number; kept: number }
+// What GET /benchmarks/:key/plans sends for a benchmark that has set plans.
+export interface SetPlans {
+  bench: string;
+  plans: { key: string; label: string; note: string; routines: { key: string; name: string; color: string; minutes: number; code: string; stages: { name: string; rows: { id: string; runs: number }[] }[] }[] }[];
+  extras: { id: string; name: string }[];
+}
 export interface Run {
   id: number; bench: string; date: string; scenario_id: string; scenario: string; block: string; run_no: number;
   score: number; ts: number; played_at: number | null; src: string; stats: Record<string, number> | null;
@@ -30,12 +46,14 @@ export interface Run {
 export interface Task {
   key: string; block: string; scenario_id: string; scenario: string; runs: number; optional: boolean; cut: boolean; done: boolean;
   logged: { id: number; run_no: number; score: number }[];
+  stage?: { i: number; name: string } | null; ranked?: boolean;
 }
 export interface Plan {
   bench: string; date: string; n: number; kind: string; done: number; total: number;
+  name?: string; plan?: string;
   focus: { subs: string[]; auto: string[]; locked: boolean; reasons: Record<string, string> };
   fit: { minutes: number | null; runs: number; pace: number };
-  tasks: Task[]; next: { key: string; run_no: number } | null;
+  tasks: Task[]; next: { key: string; run_no: number } | null; order?: { key: string; run_no: number }[];
 }
 export interface ScenarioSummary {
   id: string; name: string; cat: string; sub: string; best: number | null; best_date: string | null; idx: number; rank: string;
@@ -72,7 +90,7 @@ export interface Profile {
 }
 export interface CustomItem { id: string; runs: number }
 export interface DayInfo {
-  date: string; today: string; last: string; n: number; base: string; kind: string; hasRuns: boolean;
+  date: string; today: string; last: string; n: number; base: string; kind: string; plan: string; hasRuns: boolean;
   custom: CustomItem[]; lastCustomDate: string; lastCustom: CustomItem[]; practice: string[];
 }
 export interface PlanInputs { settings: Record<string, any> | null; focus: any; practice: any; sens: number | null }
@@ -83,11 +101,12 @@ export interface Api {
   GetUI(): Promise<UI>; StartLink(): Message; OpenApproval(): Message; CancelLink(): Message; Disconnect(): Message;
   BrowseFolder(): Message; FindFolder(): Message; SetMode(m: string): Message; SetHotkey(c: string): Message;
   SetSound(on: boolean): Message; SetToasts(on: boolean): Message; SetAutostart(on: boolean): Message;
-  SetSendStats(on: boolean): Message; SetServer(url: string): Message; Pause(): Message; Resume(): Message; Focused(): Promise<void>;
+  SetSendStats(on: boolean): Message; SetAutoRotate(on: boolean): Message; SetServer(url: string): Message; Pause(): Message; Resume(): Message; Focused(): Promise<void>;
   SendNow(id: string): Message; SendAll(): Message; Retry(id: string): Message; Dismiss(id: string): Message; Undo(id: string): Message;
   SetDay(c: string): Message; ArmTask(key: string, scenario: string, label: string): Message; DisarmTask(): Message;
   StartNewDay(): Message; SetTime(date: string, minutes: number): Message;
   Plan(date: string): Promise<Doc<Plan>>; Summary(days: number): Promise<Doc<Summary>>; Benchmarks(): Promise<Catalog>;
+  BenchPlans(key: string): Promise<SetPlans | null>; SetBench(key: string): Message; SwapPlan(date: string, to: string): Promise<Swapped>; SwitchAndSend(id: string): Message;
   Note(date: string): Promise<string>; SaveNote(date: string, text: string): Message;
   Runs(f: Filter): Promise<{ total: number; runs: Run[] }>;
   AddRun(n: { bench: string; date: string; scenarioId: string; block: string; score: number; runNo?: number }): Message;

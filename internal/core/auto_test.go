@@ -3,6 +3,7 @@ package core
 import (
 	"encoding/json"
 	"strings"
+	"sync/atomic"
 	"testing"
 	"time"
 
@@ -143,4 +144,141 @@ func TestPlayAutoWaitsForTheShortcut(t *testing.T) {
 	}
 	r.core.SendNewest()
 	r.waitOpened("A Viscose", "A Viscose")
+}
+
+// a VDIM routine on Voltaic: tasks in stages, played in the site's order, with a leftover run from another plan
+func vdimRig(t *testing.T, plan *atomic.Value) *rig {
+	t.Helper()
+	r := newRigWith(t, true, func(r *rig) {
+		r.site.set(func() {
+			r.site.multi, r.site.stateBench = true, "voltaic_novice"
+			r.site.names = []string{"Routine A", "Routine B", "Kept Z"}
+			r.site.plan = func() any {
+				played := map[string]int{}
+				for _, c := range r.site.find("POST", "/run") {
+					var b api.RunBody
+					json.Unmarshal([]byte(c.body), &b)
+					played[b.Scenario]++
+				}
+				tasks := []any{}
+				for _, x := range []struct {
+					block, key, name, stage string
+					runs                    int
+					optional                bool
+				}{{"Routine", "r|a", "Routine A", "Clicking", 1, false}, {"Routine", "r|b", "Routine B", "Tracking", 2, false}, {"Kept", "k|z", "Kept Z", "", 1, true}} {
+					logged := []any{}
+					for n := 1; n <= min(x.runs, played[x.name]); n++ {
+						logged = append(logged, map[string]any{"run_no": n})
+					}
+					tasks = append(tasks, map[string]any{"key": x.key, "block": x.block, "scenario_id": x.key, "scenario": x.name, "runs": x.runs,
+						"optional": x.optional, "cut": false, "done": len(logged) >= x.runs && !x.optional, "logged": logged})
+				}
+				return map[string]any{"bench": "voltaic_novice", "plan": plan.Load().(string), "tasks": tasks, "order": []any{
+					map[string]any{"key": "r|a", "run_no": 1}, map[string]any{"key": "r|b", "run_no": 1}, map[string]any{"key": "r|b", "run_no": 2}, map[string]any{"key": "k|z", "run_no": 1}}}
+			}
+		})
+	})
+	r.settled()
+	return r
+}
+
+func TestPlayAutoFollowsARoutineAndLeavesKeptRunsAlone(t *testing.T) {
+	plan := &atomic.Value{}
+	plan.Store("vdim_adept")
+	r := vdimRig(t, plan)
+	if msg := r.core.StartAuto(); msg != "" {
+		t.Fatal(msg)
+	}
+	r.waitOpened("Routine A")
+	r.old("Routine A", 0, 100)
+	r.waitOpened("Routine A", "Routine B")
+	r.waiting("Routine B")
+	r.old("Routine B", 0, 50)
+	r.waitOpened("Routine A", "Routine B", "Routine B")
+	r.waiting("Routine B")
+	r.old("Routine B", 0, 60)
+	// the routine is done; the leftover run of another plan is optional and is never played
+	r.wait("done", func() bool { return r.core.Snapshot().Auto == nil })
+	settle()
+	if got := r.opened(); len(got) != 3 {
+		t.Fatalf("Kept runs are not played: %v", got)
+	}
+	if msg := r.core.StartAuto(); msg != "Nothing is left to play in this session." {
+		t.Fatal(msg)
+	}
+}
+
+func TestPlayAutoStopsWhenThePlanChanges(t *testing.T) {
+	plan := &atomic.Value{}
+	plan.Store("vdim_adept")
+	r := vdimRig(t, plan)
+	r.core.StartAuto()
+	r.waitOpened("Routine A")
+	plan.Store("cherry") // the player switched plan on the website while it ran
+	r.old("Routine A", 0, 100)
+	r.wait("stopped", func() bool { return r.core.Snapshot().Auto == nil })
+	settle()
+	if got := r.opened(); len(got) != 1 {
+		t.Fatalf("it must not carry on into another plan: %v", got)
+	}
+}
+
+func TestSwitchingStopsPlayAuto(t *testing.T) {
+	plan := &atomic.Value{}
+	plan.Store("vdim_adept")
+	r := vdimRig(t, plan)
+	r.core.StartAuto()
+	r.waitOpened("Routine A")
+	if res := r.core.SwapPlan(time.Now().Format("2006-01-02"), "cherry"); res.Problem != "" {
+		t.Fatal(res.Problem)
+	}
+	if r.core.Snapshot().Auto != nil {
+		t.Fatal("switching plan ends Play Auto")
+	}
+}
+
+// A group of scenarios is played one run each in turn on the site. By default Play Auto plays every run of a scenario
+// before the next one, and the setting brings the rotation back.
+func TestPickOrderTopToBottomOrRotating(t *testing.T) {
+	doc := func(rotate bool) autoDoc {
+		p := autoDoc{Rotate: rotate}
+		for _, k := range []string{"A", "B", "C"} {
+			p.Tasks = append(p.Tasks, autoTask{Key: k, Scenario: k})
+		}
+		for r := 1; r <= 2; r++ {
+			for _, k := range []string{"A", "B", "C"} {
+				p.Order = append(p.Order, struct {
+					Key   string `json:"key"`
+					RunNo int    `json:"run_no"`
+				}{k, r})
+			}
+		}
+		return p
+	}
+	walk := func(p autoDoc) string {
+		var got []string
+		for i := 0; i < 6; i++ {
+			task, ok := p.pick(false)
+			if !ok {
+				t.Fatalf("ran out after %v", got)
+			}
+			n := 1
+			for i := range p.Tasks {
+				if p.Tasks[i].Key == task.Key {
+					n = len(p.Tasks[i].Logged) + 1
+					p.Tasks[i].Logged = append(p.Tasks[i].Logged, struct {
+						RunNo int `json:"run_no"`
+					}{n})
+				}
+			}
+			got = append(got, task.Key+itoa(n))
+		}
+		return strings.Join(got, " ")
+	}
+	if got := walk(doc(false)); got != "A1 A2 B1 B2 C1 C2" {
+		t.Fatalf("top to bottom: %s", got)
+	}
+	if got := walk(doc(true)); got != "A1 B1 C1 A2 B2 C2" {
+		t.Fatalf("rotating: %s", got)
+	}
 }

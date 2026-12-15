@@ -1,0 +1,10 @@
+{
+ "ok": true,
+ "bench": "voltaic_intermediate",
+ "date": "2026-12-15",
+ "plan": "vdim_intermediate",
+ "matched": 1,
+ "kept": 5,
+ "moved": 6,
+ "rev": 21
+}

@@ -10,11 +10,11 @@ export { bestsOf, rankInfo, pointsOf, addDays };
 export const S = { B: null, runs: [], settings: {}, focus: {}, practice: {}, today: '', user: null };
 let act = null;
 
-// d: { key, bench, runs, inputs, today, user }
+// d: { key, bench, plans, runs, inputs, today, user }; plans is the benchmark's set plans, when it has some
 export function load(d) {
   const settings = d.inputs.settings ?? {};
   Object.assign(S, {
-    B: makeBench(d.key, d.bench), runs: d.runs, settings, focus: d.inputs.focus ?? {}, practice: d.inputs.practice ?? {},
+    B: makeBench(d.key, d.plans ? { ...d.bench, plans: d.plans.plans, extras: d.plans.extras } : d.bench), runs: d.runs, settings, focus: d.inputs.focus ?? {}, practice: d.inputs.practice ?? {},
     today: d.today, user: d.user, sens: d.inputs.sens,
   });
   act = null;

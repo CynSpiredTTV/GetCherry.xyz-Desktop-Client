@@ -112,29 +112,13 @@ func (c *Core) Summary(days int) Doc {
 	return c.document("summary|"+bench+"|"+strconv.Itoa(days), "/summary", q)
 }
 
-// Catalog is the benchmarks and which one the player trains on.
-type Catalog struct {
-	Bench   string                 `json:"bench"`
-	Benches map[string]store.Bench `json:"benches"`
-}
-
-// Benchmarks returns the cached definitions.
-func (c *Core) Benchmarks() Catalog {
-	c.mu.Lock()
-	defer c.mu.Unlock()
-	return Catalog{Bench: c.bench(), Benches: c.data.Benchmarks}
-}
-
-// ScenarioName is the name KovaaK's knows a benchmark scenario by, or "".
+// ScenarioName is the name KovaaK's knows a scenario by, or "". The practice scenarios of a set plan count: Play
+// and Play Auto need them.
 func (c *Core) ScenarioName(id string) string {
 	c.mu.Lock()
 	defer c.mu.Unlock()
-	for _, b := range c.data.Benchmarks {
-		for _, s := range b.Scenarios {
-			if s.ID == id {
-				return s.Name
-			}
-		}
+	if m, ok := c.data.ScenarioByID(id); ok {
+		return m.Scenario.Name
 	}
 	return ""
 }

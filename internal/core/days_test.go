@@ -1,56 +1,10 @@
 package core
 
 import (
-	"encoding/json"
-	"maps"
-	"os"
-	"path/filepath"
 	"strings"
 	"testing"
 	"time"
-
-	"cherry-desktop/internal/store"
 )
-
-// The cases in testdata were answered by the website's own keepKinds and sessionNo.
-func TestKeepKindsMatchesTheSite(t *testing.T) {
-	data, err := os.ReadFile(filepath.Join("..", "..", "testdata", "keepkinds.json"))
-	if err != nil {
-		t.Fatal(err)
-	}
-	type run struct{ Date, Block string }
-	var cases []struct {
-		Before, After []run
-		Kinds         map[string]string
-		Today         string
-		Expect        map[string]string
-		Probe         string
-		N             int
-		Kind          string
-	}
-	if err := json.Unmarshal(data, &cases); err != nil {
-		t.Fatal(err)
-	}
-	dates := func(list []run) []string {
-		var out []store.Run
-		for _, r := range list {
-			out = append(out, store.Run{Date: r.Date, Block: r.Block})
-		}
-		return sessionDates(out)
-	}
-	for i, c := range cases {
-		if n := sessionNo(dates(c.Before), c.Probe); n != c.N || defaultKind(n) != c.Kind {
-			t.Fatalf("case %d: session %d %s, site says %d %s", i, n, defaultKind(n), c.N, c.Kind)
-		}
-		got, changed := keepKinds(dates(c.Before), dates(c.After), c.Kinds, c.Today)
-		if changed != (c.Expect != nil) || changed && !maps.Equal(got, c.Expect) {
-			t.Fatalf("case %d: got %v %v, site says %v", i, got, changed, c.Expect)
-		}
-	}
-	if len(cases) < 100 {
-		t.Fatal("too few cases")
-	}
-}
 
 func TestDayAndTypes(t *testing.T) {
 	r := newRig(t, true)

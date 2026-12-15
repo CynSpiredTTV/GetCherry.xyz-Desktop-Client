@@ -1,11 +1,15 @@
-Cherry Desktop 0.1.3 (unsigned beta)
+Cherry Desktop 0.2.0 (unsigned beta)
 
 What it does
   Your Cherry training on the desktop: sends the runs you play, shows today's plan, your history and progress,
   and can import the runs you played before. Everything stays in step with getcherry.xyz.
 
+  It works with every benchmark on the site: Viscose, Voltaic (with Cherry's splits or the VDIM routines) and the
+  Jade Palace benchmarks. Switch or add one from the sidebar. Each keeps its own runs, plan, notes and rank.
+
   Play opens a task in KovaaK's through Steam. Play Auto opens the next one each time your score is in, until
-  the session is done or you press Stop. Today also shows your PB and 7-day average for each task, and you can
+  the session is done or you press Stop. It plays every run of a scenario before the next; Settings can bring back
+  the website's rotating order. Today also shows your PB and 7-day average for each task, and you can
   note a sensitivity per task under Settings.
 
   Ladder is the website's ladder: your high scores or day by day, and a share image you can save or copy.

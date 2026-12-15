@@ -18,12 +18,13 @@ const (
 )
 
 type autoPlay struct {
-	seq     int    // identifies this start, so a load already on its way can tell it is no longer wanted
-	extras  bool   // started with only optional runs left, so those are what it plays
-	id      string // the scenario it is waiting for
-	name    string
-	since   time.Time // when that was opened: older scores don't move it on
-	loading bool      // the score is in and the next one is about to open
+	seq         int    // identifies this start, so a load already on its way can tell it is no longer wanted
+	bench, plan string // what it was started on: if the player switches either, it stops
+	extras      bool   // started with only optional runs left, so those are what it plays
+	id          string // the scenario it is waiting for
+	name        string
+	since       time.Time // when that was opened: older scores don't move it on
+	loading     bool      // the score is in and the next one is about to open
 }
 
 // AutoView is what the window shows while Play Auto is on.
@@ -34,6 +35,7 @@ type AutoView struct {
 
 type autoTask struct {
 	Key        string `json:"key"`
+	Block      string `json:"block"`
 	ScenarioID string `json:"scenario_id"`
 	Scenario   string `json:"scenario"`
 	Optional   bool   `json:"optional"`
@@ -46,11 +48,48 @@ type autoTask struct {
 
 // autoDoc is the part of the plan that says what to play next. Order is the site's own playing order.
 type autoDoc struct {
-	Tasks []autoTask `json:"tasks"`
-	Order []struct {
+	Bench string `json:"bench"`
+	Plan  string `json:"plan"`
+	// Rotate keeps the site's order, which takes a group of scenarios one run at a time in turn. Off, every run of a
+	// scenario is played before the next one.
+	Rotate bool       `json:"-"`
+	Tasks  []autoTask `json:"tasks"`
+	Order  []struct {
 		Key   string `json:"key"`
 		RunNo int    `json:"run_no"`
 	} `json:"order"`
+}
+
+// playOrder is the order runs are played in: the site's, or with each scenario's runs together, scenarios in the order
+// the site first reaches them.
+func (p autoDoc) playOrder() []struct {
+	Key   string `json:"key"`
+	RunNo int    `json:"run_no"`
+} {
+	if p.Rotate {
+		return p.Order
+	}
+	var keys []string
+	by := map[string][]int{}
+	for _, o := range p.Order {
+		if _, ok := by[o.Key]; !ok {
+			keys = append(keys, o.Key)
+		}
+		by[o.Key] = append(by[o.Key], o.RunNo)
+	}
+	out := make([]struct {
+		Key   string `json:"key"`
+		RunNo int    `json:"run_no"`
+	}, 0, len(p.Order))
+	for _, k := range keys {
+		for _, n := range by[k] {
+			out = append(out, struct {
+				Key   string `json:"key"`
+				RunNo int    `json:"run_no"`
+			}{k, n})
+		}
+	}
+	return out
 }
 
 // pick is the task of the first run still to play, among the required tasks or the optional ones.
@@ -60,9 +99,9 @@ func (p autoDoc) pick(extras bool) (autoTask, bool) {
 		tasks[t.Key] = t
 	}
 next:
-	for _, o := range p.Order {
+	for _, o := range p.playOrder() {
 		t, ok := tasks[o.Key]
-		if !ok || t.Done || t.Cut || t.Optional != extras {
+		if !ok || t.Done || t.Cut || t.Optional != extras || t.Block == "Kept" {
 			continue
 		}
 		for _, r := range t.Logged {
@@ -90,6 +129,9 @@ func (c *Core) autoPlan(date string) (autoDoc, string) {
 		c.o.Log.Error("plan not understood: %v", err)
 		return p, "Couldn't read your plan."
 	}
+	c.mu.Lock()
+	p.Rotate = c.cfg.AutoRotate
+	c.mu.Unlock()
 	return p, ""
 }
 
@@ -157,7 +199,7 @@ func (c *Core) StartAuto() string {
 	}
 	c.mu.Lock()
 	c.autoSeq++
-	c.auto = &autoPlay{seq: c.autoSeq, extras: extras, id: task.ScenarioID, name: task.Scenario, since: c.o.Now()}
+	c.auto = &autoPlay{seq: c.autoSeq, extras: extras, id: task.ScenarioID, name: task.Scenario, since: c.o.Now(), bench: plan.Bench, plan: plan.Plan}
 	c.o.Log.Info("play auto on")
 	c.mu.Unlock()
 	c.emit()
@@ -242,6 +284,12 @@ func (c *Core) autoNext(seq int) {
 			end("Play Auto stopped: couldn't get your plan from Cherry.")
 			return
 		}
+	}
+	var moved bool
+	current(func(a *autoPlay) { moved = a.bench != plan.Bench || a.plan != plan.Plan })
+	if moved {
+		end("Play Auto stopped: your benchmark or plan changed.")
+		return
 	}
 	task, ok := plan.pick(extras)
 	if !ok {

@@ -32,6 +32,7 @@
       ]);
       if (mine !== asked) return;
       const bench = catalog.benches[key];
+      const plans = bench?.planList?.length ? await api.BenchPlans(key) : null;
       if (!bench) {
         phase = 'empty';
         host.replaceChildren();
@@ -40,7 +41,7 @@
       const user = { username: doc.username ?? ui.user.username, profile: doc.profile ?? {} };
       // oldest first by day then time logged, as the website's own run list is
       const runs = all.runs.slice().sort((a, b) => a.date.localeCompare(b.date) || a.ts - b.ts);
-      store.load({ key, bench, runs, inputs, today: day.today, user });
+      store.load({ key, bench, plans, runs, inputs, today: day.today, user });
       const sessions = key + store.history().days.map((d: any) => d.date).join();
       if (sessions !== seen) resetRange();
       seen = sessions;

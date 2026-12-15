@@ -1,5 +1,5 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (public/js/shot.js), commit 9eb7997. Do not edit here: copy it again.
+// Copied unchanged from the Cherry site (public/js/shot.js), multi-benchmark build, uncommitted. Do not edit here: copy it again.
 // Share image of a ladder: the whole board drawn on a canvas, with the player, their rank and their profile link.
 // Two kinds, matching what the profile is showing: high scores, or day by day for the chosen sessions.
 // Drawn in the browser so it uses the site's own fonts and only what the profile already shows publicly.
@@ -165,7 +165,7 @@ export async function drawShot({ user, B, hist, mode, range, link, hue, scale = 
   ctx.fillText('Cherry', PAD + 44, 55);
   const bw = ctx.measureText('Cherry').width;
   ctx.fillStyle = C.ink3; ctx.font = `500 15px ${UI}`;
-  ctx.fillText(`${B.label} benchmark, Viscose Benchmarks S2`, PAD + 44 + bw + 18, 54);
+  ctx.fillText(B.family === 'viscose' ? `${B.label} benchmark, Viscose Benchmarks S2` : `${B.title} benchmark`, PAD + 44 + bw + 18, 54);
 
   // the profile link, top right, where it reads as the address of this board
   ctx.textAlign = 'right';
@@ -286,7 +286,7 @@ function drawRow(ctx, B, sc, R, info, y, cw, G, last) {
 
   ctx.textBaseline = 'middle';
   ctx.textAlign = 'left'; ctx.font = `500 15px ${UI}`; ctx.fillStyle = C.ink;
-  ctx.fillText(fit(ctx, short(sc), NAME_W - 14), X_NAME, mid);
+  ctx.fillText(fit(ctx, short(sc, B), NAME_W - 14), X_NAME, mid);
 
   // score columns
   let segs;
@@ -399,7 +399,7 @@ export async function openShare({ user, B, hist, mode, range, hue, whose }) {
   const avatarMissing = cv.avatarMissing;
   cv.width = 0; cv.height = 0; cv = null; // the PNG blob is all that is needed from here
   url = URL.createObjectURL(blob);
-  frame.append(h('img', { src: url, alt: `${user.display_name || user.username}'s ${B.label} ladder, ${t.what.toLowerCase()}` }));
+  frame.append(h('img', { src: url, alt: `${user.display_name || user.username}'s ${B.title} ladder, ${t.what.toLowerCase()}` }));
   status.textContent = avatarMissing ? 'The avatar could not be loaded into the image, so it shows initials instead.' : '';
   save.disabled = false;
   save.onclick = () => { if (!url) return; const a = h('a', { href: url, download: t.file }); document.body.append(a); a.click(); a.remove(); toast('Image saved.', 'good'); };

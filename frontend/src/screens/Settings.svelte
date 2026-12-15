@@ -1,6 +1,7 @@
 <script lang="ts">
   import { api, type Catalog, type Profile } from '../lib/api';
   import { act, app } from '../lib/state.svelte';
+  import { benchTitle, orderedBenches } from '../lib/format';
   import SensList from '../components/SensList.svelte';
 
   const ui = $derived(app.ui!);
@@ -60,9 +61,9 @@
         <label class="field">Display name<input maxlength="40" value={profile.profile?.display_name ?? ''} onchange={(e) => save({ display_name: e.currentTarget.value })} /></label>
         <label class="field">Country (two letters)<input maxlength="2" style="width:90px" value={profile.profile?.country ?? ''} onchange={(e) => save({ country: e.currentTarget.value.toUpperCase() })} /></label>
         <label class="field">Sensitivity (cm/360)<input type="number" step="any" min="0" value={profile.profile?.sens_cm ?? ''} onchange={(e) => save({ sens_cm: e.currentTarget.value === '' ? null : Number(e.currentTarget.value) })} /></label>
-        <label class="field">Difficulty you train on
+        <label class="field">Benchmark you train on
           <select value={ui.bench.key} onchange={(e) => save({ bench: e.currentTarget.value })}>
-            {#each Object.entries(catalog?.benches ?? {}) as [key, b]}<option value={key}>{b.label}</option>{/each}
+            {#if catalog}{#each orderedBenches(catalog) as [key, b]}<option value={key}>{benchTitle(b, key)}</option>{/each}{/if}
           </select>
         </label>
       </section>
@@ -93,6 +94,8 @@
         {/if}
         <label class="check"><input type="checkbox" checked={ui.settings.sendStats} onchange={(e) => toggle(api.SetSendStats(e.currentTarget.checked), e.currentTarget)} />Send accuracy and other run stats</label>
         <p class="label">Shots, hits, accuracy, damage, time to kill, target size, in-game sensitivity, FOV and resolution. Only you can see them.</p>
+        <label class="check"><input type="checkbox" checked={ui.settings.autoRotate} onchange={(e) => toggle(api.SetAutoRotate(e.currentTarget.checked), e.currentTarget)} />Rotate between scenarios, as the website does</label>
+        <p class="label">Off: Play Auto and Up next finish every run of a scenario before the next one, top to bottom. On: they take a group of scenarios one run each in turn.</p>
         <label class="check"><input type="checkbox" checked={ui.settings.sound} onchange={(e) => toggle(api.SetSound(e.currentTarget.checked), e.currentTarget)} />Sounds</label>
         <label class="check"><input type="checkbox" checked={ui.settings.toasts} onchange={(e) => toggle(api.SetToasts(e.currentTarget.checked), e.currentTarget)} />Notifications</label>
         <label class="check"><input type="checkbox" checked={ui.settings.autostart} onchange={(e) => toggle(api.SetAutostart(e.currentTarget.checked), e.currentTarget)} />Start with Windows</label>

@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"net/http"
 	"net/url"
+	"slices"
 	"strconv"
 	"time"
 
@@ -128,7 +129,7 @@ func (c *Core) syncOnce(ctx context.Context, client *api.Client, gen int) error 
 		return ctx.Err()
 	}
 	c.limits, c.scopes, c.keyID, c.importCap = meta.Limits, meta.Key.Scopes, meta.Key.ID, meta.Import
-	stale := c.data.Build != meta.Build || len(c.data.Benchmarks) == 0
+	stale := c.data.Build != meta.Build || len(c.data.Benchmarks) == 0 || len(c.data.Sequence) == 0
 	full := c.data.Rev == 0 || c.data.User != meta.User.Username
 	c.mu.Unlock()
 
@@ -136,18 +137,27 @@ func (c *Core) syncOnce(ctx context.Context, client *api.Client, gen int) error 
 		var b struct {
 			Benches map[string]store.Bench `json:"benches"`
 		}
-		if _, err := client.JSON(ctx, http.MethodGet, "/benchmarks", nil, nil, &b, nil); err != nil {
+		var raw struct {
+			Benches json.RawMessage `json:"benches"`
+		}
+		if _, err := client.JSON(ctx, http.MethodGet, "/benchmarks", nil, nil, &raw, nil); err != nil {
+			return err
+		}
+		if err := json.Unmarshal(raw.Benches, &b.Benches); err != nil {
 			return err
 		}
 		c.mu.Lock()
 		if c.current(ctx, gen) {
-			c.data.Benchmarks, c.data.Build = b.Benches, meta.Build
+			c.data.Benchmarks, c.data.Build, c.data.Sequence = b.Benches, meta.Build, store.KeyOrder(raw.Benches)
 			c.data.Docs = map[string]store.Doc{}
+			c.data.ClearPlans() // set plans come with the build too
+			c.plansTried = map[string]time.Time{}
 			c.data.Touch()
 			c.dataRev++
 		}
 		c.mu.Unlock()
 	}
+	c.probeBenches(ctx, client, gen, stale)
 	if full {
 		c.setSync(ctx, gen, "loading")
 		if err := c.fullLoad(ctx, client, gen, meta.User.Username); err != nil {
@@ -202,13 +212,21 @@ func (c *Core) fullLoad(ctx context.Context, client *api.Client, gen int, user s
 	}
 	note(res)
 
+	// only the player's own benchmarks are loaded now; any other comes when it is opened
 	c.mu.Lock()
-	var benches []string
-	for k := range c.data.Benchmarks {
-		benches = append(benches, k)
+	benches := slices.Clone(c.ownBenches())
+	if b := c.bench(); b != "" && !slices.Contains(benches, b) {
+		benches = append(benches, b)
+	}
+	benches = slices.DeleteFunc(benches, func(k string) bool { _, ok := c.data.Benchmarks[k]; return !ok })
+	if len(benches) == 0 { // a site without a list of its own: everything, as before
+		for k := range c.data.Benchmarks {
+			benches = append(benches, k)
+		}
+		slices.Sort(benches)
 	}
 	c.mu.Unlock()
-	plans, notes := map[string]store.Plan{}, map[string]string{}
+	plans, notes, loaded := map[string]store.Plan{}, map[string]string{}, map[string]bool{}
 	for _, bench := range benches {
 		var p store.Plan
 		if _, err := client.JSON(ctx, http.MethodGet, "/plan/settings", url.Values{"bench": {bench}}, nil, &p, nil); err != nil {
@@ -217,7 +235,7 @@ func (c *Core) fullLoad(ctx context.Context, client *api.Client, gen int, user s
 			}
 			return err
 		}
-		plans[bench] = p
+		plans[bench], loaded[bench] = p, true
 		var n struct {
 			Notes []struct {
 				Date string `json:"date"`
@@ -241,6 +259,7 @@ func (c *Core) fullLoad(ctx context.Context, client *api.Client, gen int, user s
 		return ctx.Err()
 	}
 	c.data.User, c.data.Runs, c.data.Profile, c.data.Plans, c.data.Notes = user, runs, profile, plans, notes
+	c.data.Loaded = loaded
 	c.data.Rev = rev
 	c.data.Docs = map[string]store.Doc{}
 	c.data.Touch()
@@ -248,6 +267,37 @@ func (c *Core) fullLoad(ctx context.Context, client *api.Client, gen int, user s
 	c.saveCache()
 	c.o.Log.Info("loaded %d runs, rev %d", len(runs), rev)
 	return nil
+}
+
+// probeBenches finds out whether the site knows more than Viscose, and reads the player's list. A site that has no
+// /benches is an older one: the app then asks for nothing new and hides the new controls, as 0.1.3 did. It looks
+// again whenever the site's build changes (stale).
+func (c *Core) probeBenches(ctx context.Context, client *api.Client, gen int, stale bool) {
+	c.mu.Lock()
+	known := c.multi && c.benchList != nil
+	tz := c.tz()
+	c.mu.Unlock()
+	if !stale && (known || !c.multi) {
+		return
+	}
+	client.AskForAll(true)
+	list, err := client.Benches(ctx, tz)
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	if !c.current(ctx, gen) {
+		return
+	}
+	switch e := api.AsError(err); {
+	case err == nil:
+		c.multi, c.benchList = true, list.Benches
+	case e.Kind == api.KindNotFound:
+		c.multi, c.benchList = false, nil
+		client.AskForAll(false)
+		c.o.Log.Info("this site has no /benches: working as 0.1.3 did")
+	default:
+		c.o.Log.Error("benchmark list not fetched: %v", err)
+	}
+	c.dataRev++
 }
 
 // pull applies everything that changed since the cache's rev.

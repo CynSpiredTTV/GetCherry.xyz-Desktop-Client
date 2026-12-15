@@ -13,6 +13,7 @@ import (
 	"net/url"
 	"strconv"
 	"strings"
+	"sync/atomic"
 	"time"
 )
 
@@ -20,23 +21,24 @@ import (
 type Kind int
 
 const (
-	KindOffline    Kind = iota // no usable answer: try again later
-	KindBug                    // the app built a bad request
-	KindKey                    // the key is not accepted
-	KindBanned                 // the account is suspended
-	KindNotFound               // wrong address, or something that is already gone
-	KindBusy                   // two runs raced for one slot
-	KindBench                  // the user's difficulty is unavailable
-	KindNotViscose             // not a Viscose scenario
-	KindOtherBench             // Viscose, but another difficulty
-	KindRefused                // refused, and must not be resent by itself
-	KindUpdate                 // the app is too old
-	KindRate                   // too many requests
-	KindScope                  // the key lacks a permission
-	KindConflict               // the thing changed, or its place is taken
-	KindDenied                 // a sign-in was turned down
-	KindExpired                // a sign-in code ran out
-	KindResync                 // too much changed: load everything again
+	KindOffline         Kind = iota // no usable answer: try again later
+	KindBug                         // the app built a bad request
+	KindKey                         // the key is not accepted
+	KindBanned                      // the account is suspended
+	KindNotFound                    // wrong address, or something that is already gone
+	KindBusy                        // two runs raced for one slot
+	KindBench                       // the user's difficulty is unavailable
+	KindNotViscose                  // not a scenario of the benchmarks this server knows to ask for (before 0.2.0: not Viscose)
+	KindUnknownScenario             // in no benchmark at all
+	KindOtherBench                  // in a benchmark, but not the one being trained
+	KindRefused                     // refused, and must not be resent by itself
+	KindUpdate                      // the app is too old
+	KindRate                        // too many requests
+	KindScope                       // the key lacks a permission
+	KindConflict                    // the thing changed, or its place is taken
+	KindDenied                      // a sign-in was turned down
+	KindExpired                     // a sign-in code ran out
+	KindResync                      // too much changed: load everything again
 )
 
 // Error is a failed request.
@@ -63,13 +65,15 @@ func AsError(err error) *Error {
 
 // RunBody is the exact body of POST /run. Task and Stats are left out when there are none.
 type RunBody struct {
-	Scenario string             `json:"scenario"`
-	Score    float64            `json:"score"`
-	PlayedAt string             `json:"played_at"`
-	ExtID    string             `json:"ext_id"`
-	Day      string             `json:"day"`
-	Task     string             `json:"task,omitempty"`
-	Stats    map[string]float64 `json:"stats,omitempty"`
+	Scenario string  `json:"scenario"`
+	Score    float64 `json:"score"`
+	PlayedAt string  `json:"played_at"`
+	ExtID    string  `json:"ext_id"`
+	Day      string  `json:"day"`
+	Task     string  `json:"task,omitempty"`
+	// Bench is the benchmark the run was played on. It is left out for runs queued by 0.1.x, which went to the active one.
+	Bench string             `json:"bench,omitempty"`
+	Stats map[string]float64 `json:"stats,omitempty"`
 }
 
 // RunResult is what POST /run answers.
@@ -90,6 +94,8 @@ type Day struct {
 	Date  string `json:"date"`
 	Done  int    `json:"done"`
 	Total int    `json:"total"`
+	Name  string `json:"name"` // what to call the day: show this, never the kind
+	Plan  string `json:"plan"`
 }
 
 // Sent is a run the app already sent.
@@ -108,8 +114,12 @@ type State struct {
 		DisplayName string `json:"display_name"`
 	} `json:"user"`
 	Bench struct {
-		Key   string `json:"key"`
-		Label string `json:"label"`
+		Key     string   `json:"key"`
+		Label   string   `json:"label"`
+		Title   string   `json:"title"`
+		Family  string   `json:"family"`
+		Plan    string   `json:"plan"`
+		Benches []string `json:"benches"` // the player's own list
 	} `json:"bench"`
 	Scenarios []string `json:"scenarios"`
 	Days      struct {
@@ -162,6 +172,8 @@ type Client struct {
 	server  string
 	key     string
 	version string
+	// all makes every request ask for every benchmark. It is turned off for a site that does not know about them.
+	all atomic.Bool
 	// Logf records method, path, status, code and duration. It is never given the key.
 	Logf func(format string, args ...any)
 }
@@ -176,8 +188,16 @@ var (
 
 // New makes a client for a server address such as https://getcherry.xyz. key is "" only for signing in.
 func New(server, key, version string) *Client {
-	return &Client{server: server, key: key, version: version, Logf: func(string, ...any) {}}
+	c := &Client{server: server, key: key, version: version, Logf: func(string, ...any) {}}
+	c.all.Store(true)
+	return c
 }
+
+// AskForAll says whether requests ask for every benchmark (X-Cherry-Benches: all).
+func (c *Client) AskForAll(on bool) { c.all.Store(on) }
+
+// AsksForAll reports it.
+func (c *Client) AsksForAll() bool { return c.all.Load() }
 
 func (c *Client) request(ctx context.Context, method, path string, query url.Values, body any, headers map[string]string) (*http.Request, error) {
 	var rd io.Reader
@@ -201,6 +221,9 @@ func (c *Client) request(ctx context.Context, method, path string, query url.Val
 	}
 	req.Header.Set("X-Cherry-App", c.version)
 	req.Header.Set("User-Agent", "CherryDesktop/"+c.version+" (Windows)")
+	if c.all.Load() {
+		req.Header.Set("X-Cherry-Benches", "all") // on every request, the live stream included
+	}
 	if body != nil {
 		req.Header.Set("Content-Type", "application/json")
 	}
@@ -291,6 +314,8 @@ func failure(status int, h http.Header, data []byte) *Error {
 		e.Kind = KindBug
 	case status == 422 && b.Code == "not_viscose":
 		e.Kind = KindNotViscose
+	case status == 422 && b.Code == "unknown_scenario":
+		e.Kind = KindUnknownScenario
 	case status == 422 && b.Code == "other_bench":
 		e.Kind = KindOtherBench
 	case status == 422:
@@ -360,8 +385,12 @@ func (c *Client) DeleteRun(ctx context.Context, extID string, tz int) error {
 }
 
 // NewDay is POST /newday.
-func (c *Client) NewDay(ctx context.Context, tz int) error {
-	_, err := c.Do(ctx, http.MethodPost, "/newday", nil, map[string]any{"tz": tz}, nil)
+func (c *Client) NewDay(ctx context.Context, tz int, bench string) error {
+	body := map[string]any{"tz": tz}
+	if bench != "" {
+		body["bench"] = bench
+	}
+	_, err := c.Do(ctx, http.MethodPost, "/newday", nil, body, nil)
 	return err
 }
 
@@ -473,9 +502,13 @@ type ImportResult struct {
 }
 
 // Import is POST /runs/import. Sending a batch again changes nothing.
-func (c *Client) Import(ctx context.Context, items []ImportItem) (*ImportResult, error) {
+func (c *Client) Import(ctx context.Context, items []ImportItem, benches []string) (*ImportResult, error) {
 	var r ImportResult
-	if _, err := c.JSON(ctx, http.MethodPost, "/runs/import", nil, map[string]any{"runs": items}, &r, nil); err != nil {
+	body := map[string]any{"runs": items}
+	if len(benches) > 0 {
+		body["benches"] = benches // where to look the scenario names up
+	}
+	if _, err := c.JSON(ctx, http.MethodPost, "/runs/import", nil, body, &r, nil); err != nil {
 		return nil, err
 	}
 	if !r.OK {
@@ -493,4 +526,83 @@ func (c *Client) UndoImport(ctx context.Context) (int, error) {
 		return 0, err
 	}
 	return r.Removed, nil
+}
+
+// ---------- more than Viscose ----------
+
+// PlanInfo is a plan a benchmark offers: Cherry's splits ("cherry") or a set plan such as VDIM.
+type PlanInfo struct {
+	Key   string `json:"key"`
+	Label string `json:"label"`
+	Note  string `json:"note"`
+}
+
+// BenchInfo is one entry of GET /benches, for the picker.
+type BenchInfo struct {
+	Key         string     `json:"key"`
+	Label       string     `json:"label"`
+	Title       string     `json:"title"`
+	Family      string     `json:"family"`
+	FamilyLabel string     `json:"family_label"`
+	Listed      bool       `json:"listed"` // one of the player's own
+	Plans       []PlanInfo `json:"plans"`  // empty when there are only Cherry's splits
+	Plan        string     `json:"plan"`   // the one the player is on today
+}
+
+// BenchList is what GET /benches answers.
+type BenchList struct {
+	Bench   string      `json:"bench"`
+	Benches []BenchInfo `json:"benches"`
+	Rev     int64       `json:"rev"`
+}
+
+// Benches is GET /benches. A site from before 0.2.0 answers 404 (KindNotFound).
+func (c *Client) Benches(ctx context.Context, tz int) (*BenchList, error) {
+	var l BenchList
+	if _, err := c.JSON(ctx, http.MethodGet, "/benches", tzQuery(tz), nil, &l, nil); err != nil {
+		return nil, err
+	}
+	if l.Bench == "" || len(l.Benches) == 0 {
+		return nil, &Error{Kind: KindOffline, Status: 200, Message: "Cherry sent an answer the app can't read."}
+	}
+	return &l, nil
+}
+
+// SetBench is POST /bench: the benchmark the player trains on, here and on the website. It joins their list.
+func (c *Client) SetBench(ctx context.Context, key string) error {
+	_, err := c.Do(ctx, http.MethodPost, "/bench", nil, map[string]any{"bench": key}, nil)
+	return err
+}
+
+// SwapResult is what POST /plan/swap answers.
+type SwapResult struct {
+	OK      bool   `json:"ok"`
+	Bench   string `json:"bench"`
+	Date    string `json:"date"`
+	Plan    string `json:"plan"`
+	Matched int    `json:"matched"` // runs that now fill a slot of the new plan
+	Kept    int    `json:"kept"`    // runs that stay on the day as extra
+	Moved   int    `json:"moved"`
+}
+
+// SwapPlan is POST /plan/swap: the day, and the days after it, go on Cherry's splits or a set plan. No run is lost.
+func (c *Client) SwapPlan(ctx context.Context, bench, date, to string) (*SwapResult, error) {
+	var r SwapResult
+	if _, err := c.JSON(ctx, http.MethodPost, "/plan/swap", nil, map[string]any{"bench": bench, "date": date, "to": to}, &r, nil); err != nil {
+		return nil, err
+	}
+	if !r.OK {
+		return nil, &Error{Kind: KindOffline, Status: 200, Message: "Cherry sent an answer the app can't read."}
+	}
+	return &r, nil
+}
+
+// Plans is GET /benchmarks/:key/plans: the set plans in full, and the practice scenarios only they use. The answer
+// is kept as the server sends it.
+func (c *Client) Plans(ctx context.Context, key string) (json.RawMessage, error) {
+	res, err := c.Do(ctx, http.MethodGet, "/benchmarks/"+url.PathEscape(key)+"/plans", nil, nil, nil)
+	if err != nil {
+		return nil, err
+	}
+	return json.RawMessage(res.Body), nil
 }

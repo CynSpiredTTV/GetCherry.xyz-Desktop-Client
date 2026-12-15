@@ -22,7 +22,7 @@
     }
     return out;
   });
-  const standing = (id: string, thresholds: number[]) => (bests[id] ? rankIdx(thresholds, bests[id]) : 0);
+  const standing = (id: string, thresholds: number[]) => (bests[id] && thresholds.length ? rankIdx(thresholds, bests[id]) : 0);
 </script>
 
 <div class="row wrap">
@@ -39,8 +39,8 @@
       {#each g.items as s (s.id)}
         {@const idx = standing(s.id, s.thresholds)}
         <button type="button" class="chip" aria-pressed={isOn(s.id)} disabled={locked(s.id)}
-          title={locked(s.id) ? 'Already has runs on this day, so it stays' : rankName(bench, idx)} onclick={() => toggle(s.id)}>
-          <span class="dot" style="background:{rankColor(bench, idx)}"></span>{s.name}
+          title={locked(s.id) ? 'Already has runs on this day, so it stays' : s.thresholds.length ? rankName(bench, idx) : 'Score only'} onclick={() => toggle(s.id)}>
+          {#if s.thresholds.length}<span class="dot" style="background:{rankColor(bench, idx)}"></span>{/if}{s.name}
         </button>
       {/each}
     </div>

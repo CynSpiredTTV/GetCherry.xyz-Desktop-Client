@@ -11,9 +11,10 @@
   import History from './screens/History.svelte';
   import Import from './screens/Import.svelte';
   import Settings from './screens/Settings.svelte';
+  import Benchmarks from './screens/Benchmarks.svelte';
 
   onMount(start);
-  const screens = { today: Today, ladder: Ladder, progress: Progress, scenarios: Scenarios, history: History, import: Import, settings: Settings };
+  const screens = { today: Today, ladder: Ladder, progress: Progress, scenarios: Scenarios, history: History, import: Import, settings: Settings, benchmarks: Benchmarks };
   const Screen = $derived(screens[app.route]);
 </script>
 

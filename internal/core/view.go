@@ -47,10 +47,14 @@ type User struct {
 	DisplayName string `json:"displayName"`
 }
 
-// Bench is the difficulty being trained.
+// Bench is the benchmark being trained. Title is its full name ("Voltaic Novice"); Label is only the difficulty.
+// Multi is false on a site that has nothing but Viscose: the switcher and the plan control are then left out.
 type Bench struct {
-	Key   string `json:"key"`
-	Label string `json:"label"`
+	Key    string `json:"key"`
+	Label  string `json:"label"`
+	Title  string `json:"title"`
+	Family string `json:"family"`
+	Multi  bool   `json:"multi"`
 }
 
 // Link is a sign-in waiting to be approved.
@@ -122,6 +126,7 @@ type Settings struct {
 	Toasts      bool              `json:"toasts"`
 	Autostart   bool              `json:"autostart"`
 	SendStats   bool              `json:"sendStats"`
+	AutoRotate  bool              `json:"autoRotate"`
 	Sens        map[string]string `json:"sens"`
 }
 
@@ -283,6 +288,10 @@ func (c *Core) rows() (session, waiting []Row) {
 		case stTakenBack:
 			r.Tone = "quiet"
 			act("Send again", "Retry")
+		case stQuiet:
+			if l.switchTo != "" {
+				act("Switch to "+c.benchTitle(l.switchTo)+" and send", "SwitchAndSend")
+			}
 		case stReadError:
 			r.Tone = "bad"
 			act("Retry", "Retry")
@@ -290,6 +299,9 @@ func (c *Core) rows() (session, waiting []Row) {
 		case stBad:
 			if l.retry != retryNone {
 				act("Retry", "Retry")
+			}
+			if l.switchTo != "" {
+				act("Switch to "+c.benchTitle(l.switchTo)+" and send", "SwitchAndSend")
 			}
 			act("Dismiss", "Dismiss")
 		}
@@ -312,7 +324,7 @@ func (c *Core) view() UI {
 		Server:    c.cfg.Server,
 		DevServer: c.cfg.Server != config.DefaultServer,
 		User:      User{Username: c.user, DisplayName: c.display},
-		Bench:     Bench{Key: c.bench()},
+		Bench:     Bench{Key: c.bench(), Multi: c.multi},
 		Status:    c.status(),
 		Folder:    Folder{Path: c.cfg.StatsDir, Found: c.cfg.StatsDir != "" && !c.folderGone, Manual: c.cfg.StatsDirManual},
 		LinkError: c.linkError,
@@ -320,7 +332,7 @@ func (c *Core) view() UI {
 		DataRev:   c.dataRev,
 		Days:      c.days(),
 		Settings: Settings{Mode: c.cfg.Mode, Hotkey: c.cfg.Hotkey, HotkeyError: c.hotkeyError,
-			Sound: c.cfg.Sound, Toasts: c.cfg.Toasts, Autostart: c.cfg.Autostart, SendStats: c.cfg.SendStats},
+			Sound: c.cfg.Sound, Toasts: c.cfg.Toasts, Autostart: c.cfg.Autostart, SendStats: c.cfg.SendStats, AutoRotate: c.cfg.AutoRotate},
 		Notice: Notice{ID: c.noticeID, Text: c.notice},
 		Import: c.importing,
 	}
@@ -341,10 +353,14 @@ func (c *Core) view() UI {
 		ui.Sync.At = c.syncedAt.In(c.o.Location).Format("15:04")
 	}
 	if b, ok := c.data.Benchmarks[ui.Bench.Key]; ok {
-		ui.Bench.Label = b.Label
+		ui.Bench.Label, ui.Bench.Family = b.Label, b.Family
 	} else if _, label, _ := c.scenarios(); label != "" {
 		ui.Bench.Label = label
 	}
+	if ui.Bench.Family == "" {
+		ui.Bench.Family = "viscose"
+	}
+	ui.Bench.Title = c.benchTitle(ui.Bench.Key)
 	ui.Session, ui.Waiting = c.rows()
 	ui.SendAll = c.cfg.Mode == config.ModeAuto && slices.ContainsFunc(c.lines, func(l *line) bool { return l.status == stHeld })
 	return ui

@@ -1,0 +1,197 @@
+{
+ "bench": "jadeair_fundamentals",
+ "date": "2026-12-15",
+ "active": "2026-12-15",
+ "n": 1,
+ "kind": "Test",
+ "name": "Test",
+ "plan": "cherry",
+ "focus": {
+  "subs": [
+   "Fundamentals|Fundamentals"
+  ],
+  "auto": [
+   "Fundamentals|Fundamentals"
+  ],
+  "manual": false,
+  "locked": false,
+  "reasons": {
+   "Fundamentals|Fundamentals": "Fundamentals · Unranked, 3 tasks at Unranked, weakest level"
+  },
+  "rec": {
+   "auto": [
+    "Fundamentals|Fundamentals"
+   ],
+   "subs": [
+    "Fundamentals|Fundamentals"
+   ],
+   "manual": false,
+   "ranks": {
+    "Fundamentals|Fundamentals": 0
+   }
+  }
+ },
+ "adj": null,
+ "fit": {
+  "minutes": null,
+  "pace": 1.8,
+  "fullRuns": 8,
+  "runs": 8,
+  "steps": [],
+  "cut": 0,
+  "short": false,
+  "need": null
+ },
+ "tasks": [
+  {
+   "key": "Test|jadeair_fundamentals/air-angelic-invincible-2-80",
+   "block": "Test",
+   "scenario_id": "jadeair_fundamentals/air-angelic-invincible-2-80",
+   "scenario": "Air Angelic Invincible 2 80%",
+   "runs": 1,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": null,
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Test|jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "block": "Test",
+   "scenario_id": "jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "scenario": "Air Voltaic Easy Invincible 4 80%",
+   "runs": 1,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": null,
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Test|jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+   "block": "Test",
+   "scenario_id": "jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+   "scenario": "VT Aether Novice S5 Bot 2",
+   "runs": 1,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": null,
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/air-angelic-invincible-2-80",
+   "block": "Weakness",
+   "scenario_id": "jadeair_fundamentals/air-angelic-invincible-2-80",
+   "scenario": "Air Angelic Invincible 2 80%",
+   "runs": 2,
+   "optional": false,
+   "group": "Fundamentals|Fundamentals",
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": null,
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "block": "Weakness",
+   "scenario_id": "jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "scenario": "Air Voltaic Easy Invincible 4 80%",
+   "runs": 2,
+   "optional": false,
+   "group": "Fundamentals|Fundamentals",
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": null,
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+   "block": "Weakness",
+   "scenario_id": "jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+   "scenario": "VT Aether Novice S5 Bot 2",
+   "runs": 1,
+   "optional": false,
+   "group": "Fundamentals|Fundamentals",
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": null,
+   "ranked": true,
+   "logged": []
+  }
+ ],
+ "order": [
+  {
+   "key": "Test|jadeair_fundamentals/air-angelic-invincible-2-80",
+   "run_no": 1
+  },
+  {
+   "key": "Test|jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "run_no": 1
+  },
+  {
+   "key": "Test|jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+   "run_no": 1
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/air-angelic-invincible-2-80",
+   "run_no": 1
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "run_no": 1
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+   "run_no": 1
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/air-angelic-invincible-2-80",
+   "run_no": 2
+  },
+  {
+   "key": "Weakness|jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+   "run_no": 2
+  }
+ ],
+ "next": {
+  "key": "Test|jadeair_fundamentals/air-angelic-invincible-2-80",
+  "run_no": 1
+ },
+ "done": 0,
+ "total": 6,
+ "frac": 0,
+ "rev": 22
+}

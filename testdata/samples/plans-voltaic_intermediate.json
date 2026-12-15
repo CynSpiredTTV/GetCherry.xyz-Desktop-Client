@@ -1,0 +1,2989 @@
+{
+ "bench": "voltaic_intermediate",
+ "plans": [
+  {
+   "key": "vdim_adept",
+   "label": "VDIM Adept",
+   "note": "For players from Gold Complete up to Diamond.",
+   "routines": [
+    {
+     "key": "C1",
+     "name": "Clicking I",
+     "color": "#c79be8",
+     "minutes": 80,
+     "code": "KovaaKsCarryingGodlikeTile",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-rawmousecontrol-reload",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w2ts-vertical-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-1w2ts-perfected-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-reflex-flick-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-quadpulse-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-adept-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-1w3ts-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-wide-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-1w2ts-pasu-perfected-goated-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-aimerz-week-5-static-switching",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-widepulse-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-adept-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-ww5t-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-floatswitch-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-floating-heads-timing-adept-3-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-floating-heads-timing-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-skyshot-valorant-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-floatpoke-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-floating-heads-adept-s5-3-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-floating-heads-adept-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-floating-heads-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-floating-heads-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "C2",
+     "name": "Clicking II",
+     "color": "#b184d6",
+     "minutes": 75,
+     "code": "KovaaKsCapturingGodlikeCamper",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-tamspeed-2bpes",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-cat-purrclick-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-psalmts-angelic-click-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-toonsclick-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-remclick-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-pasuts-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pasu-adept-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pasu-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-pasu-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-leapcorn-pure-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-bounceshot-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-curveshot-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-poptrack-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popswitch-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popcorn-adept-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popcorn-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-popcorn-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-vpp-adjustswitch-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-cg-adjust-click-micro-2t",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-dev1t-static-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-star-clicking-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogswitch-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogtagon-adept-s5-2-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogtagon-adept-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogtagon-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-frogtagon-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T1",
+     "name": "Tracking I",
+     "color": "#6fd0b0",
+     "minutes": 75,
+     "code": "KovaaKsCampingGoatedFamas",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-syw-smooth-your-wrist-truly-fixed-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-centering-ii-180-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-wide-angle-tracking-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-smooth-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-smoothsphere-diamond",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-smoothbot-pauer-glider-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-snake-track-adept-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-snake-track-adept-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-snake-track-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-snake-track-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-smooth-your-vertical-altered-pov-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-b180ti-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-bouncesphere-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-curveswitch-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-adept-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-adept-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-adept-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-adept-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-adept-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-pgt-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-cat-purrtrack-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-control-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-controlsphere-raim-easy",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-cloverrawcontrol-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-silo-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-raw-control-intermediate-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-raw-control-adept-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-raw-control-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-raw-control-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T2",
+     "name": "Tracking II",
+     "color": "#57b898",
+     "minutes": 79,
+     "code": "KovaaKsCamouflagingGhostpeekedOfficer",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-midrange-long-strafes-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-midrange-short-strafes-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-closerange-long-strafes-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-closerange-short-strafes-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-prediction-cancelling-midrange-i-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-trackstop-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-mfsi-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-adept-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-adept-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-adept-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-adept-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-ground-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-precisesphere-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-fuglaaxyz-voltaic-no-blinks-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-controlsphere-blink-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlsphere-intermediate-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlsphere-adept-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlsphere-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-controlsphere-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-long-strafes-far-adept-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-short-strafes-far-adept-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-long-strafes-close-adept-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-short-strafes-close-adept-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-ufo-adept-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vert-reactive-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-adept-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-adept-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-adept-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-adept-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-aether-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S1",
+     "name": "Switching I",
+     "color": "#7fb4e8",
+     "minutes": 77,
+     "code": "KovaaKsCallingGearedWipe",
+     "stages": [
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-speedswitch-90-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-speedswitch-180-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-pokevox-adept",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-staticswitchingvox-xsmall",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-aimerz-week-5-static-switching",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-dotts-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-adept-s5-evasive",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-adept-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-dotts-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-waldots-adept",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-patcircleswitch-v2-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-skyts-intermediate-varied",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-skyts-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-swayts-adept",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-static",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-adept-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-eddiets-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-popswitch-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-bouncets-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-trippez-smooth-switching-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-penta-bounce-adept-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-penta-bounce-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-penta-bounce-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S2",
+     "name": "Switching II",
+     "color": "#659bd0",
+     "minutes": 72,
+     "code": "KovaaKsBuyingGearedChatfrag",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-cg-adjust-switch-micro-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-angleswitch-micro-valorant-adept",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vpp-adjustswitch-intermediate",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-aimerz-cheats-med-s1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-whispherets-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-flyts-adept-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-flyts-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-flyts-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-cat-purrswitch-adept",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-toonsts-adept",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-fuglaaxyz-ts-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-adept-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-smooth-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-control-adept",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-domiswitch-adept",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-controlswitch-adept",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlts-adept-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlts-adept-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-controlts-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vdim_intermediate",
+   "label": "VDIM Intermediate",
+   "note": "For players from Diamond Complete up to Master.",
+   "routines": [
+    {
+     "key": "C1",
+     "name": "Clicking I",
+     "color": "#c79be8",
+     "minutes": 80,
+     "code": "KovaaKsBunnyhoppingFraggedTag",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-rawmousecontrol-reload",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w2ts-vertical-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-1w2ts-perfected",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-reflex-flick-fair",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-quadpulse-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-1w3ts-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-wide-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-1w2ts-pasu-perfected-goated",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-aimerz-week-5-static-switching",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-widepulse-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-ww5t-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-floatswitch-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-floating-heads-timing-intermediate-3-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-floating-heads-timing-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-skyshot-valorant-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-floating-heads-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "C2",
+     "name": "Clicking II",
+     "color": "#b184d6",
+     "minutes": 75,
+     "code": "KovaaKsBuyingFuchsiaLurker",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-tamspeed-2bpes-4rk",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-cat-purrclick-normal",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-psalmts-angelic-click-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-toonsclick-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-remclick-f",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-pasuts-intermediate-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-pasu-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-leapcorn-pure",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-bounceshot-intermediate-20-smaller",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-curveshot-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-poptrack-intermediate-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popswitch-intermediate-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-popcorn-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-vpp-adjustswitch-intermediate-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-cg-adjust-click-micro-2t",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-dev1t-static-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-star-clicking-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogswitch-intermediate-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogtagon-intermediate-s5-2-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogtagon-intermediate-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-frogtagon-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-frogtagon-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T1",
+     "name": "Tracking I",
+     "color": "#6fd0b0",
+     "minutes": 75,
+     "code": "KovaaKsCallingGearedDunk",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-syw-smooth-your-wrist-truly-fixed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-centering-ii-180-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-wide-angle-tracking-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-smooth-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-smoothsphere-jade",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-smoothbot-pauer-glider-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-snake-track-intermediate-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-snake-track-intermediate-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-snake-track-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-snake-track-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-smooth-your-vertical-altered-pov-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-b180ti-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-bouncesphere-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-curveswitch-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-pgt-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-cat-purrtrack-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-control-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-controlsphere",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-cloverrawcontrol-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-silo-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-raw-control-med-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-raw-control-intermediate-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-raw-control-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-raw-control-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T2",
+     "name": "Tracking II",
+     "color": "#57b898",
+     "minutes": 79,
+     "code": "KovaaKsCamouflagingGhostpeekedBoundingbox",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-midrange-long-strafes-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-midrange-short-strafes-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-closerange-long-strafes-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-closerange-short-strafes-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-prediction-cancelling-midrange-i",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-trackstop-jade",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-mfsi-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-med-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-ground-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-precisesphere-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-fuglaaxyz-voltaic-no-blinks-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-controlsphere-blink-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlsphere-med-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlsphere-intermediate-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlsphere-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-controlsphere-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-long-strafes-far-intermediate-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-short-strafes-far-intermediate-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-long-strafes-close-intermediate-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-short-strafes-close-intermediate-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-air-ufo-intermediate-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vert-reactive-fixed",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-med-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-aether-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S1",
+     "name": "Switching I",
+     "color": "#7fb4e8",
+     "minutes": 77,
+     "code": "KovaaKsCampingGhostpeekedShotgun",
+     "stages": [
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-speedswitch-90-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-speedswitch-180-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-pokevox-intermediate",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-staticswitchingvox-xsmall",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-aimerz-week-5-static-switching",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-dotts-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-evasive",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-dotts-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-waldots-intermediate",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-patcircleswitch-v2-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-skyts-intermediate-varied",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-skyts-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-swayts-intermediate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-static",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-eddiets-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-popswitch-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-bouncets-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-trippez-smooth-switching-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-penta-bounce-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S2",
+     "name": "Switching II",
+     "color": "#659bd0",
+     "minutes": 72,
+     "code": "KovaaKsCapturingGoatedInfiltration",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-cg-adjust-switch-micro-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vt-angleswitch-micro-valorant-intermediate",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-vpp-adjustswitch-intermediate-small",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-aimerz-cheats-med-s1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_intermediate/x-whispherets-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-flyts-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-cat-purrswitch-intermediate",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-toonsts-intermediate",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-fuglaaxyz-ts-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-smooth-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-tamtargetswitch-control-intermediate",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-domiswitch",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_intermediate/x-controlswitch-intermediate",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_intermediate/vt-controlts-intermediate-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "id": "voltaic_intermediate/x-rawmousecontrol-reload",
+   "name": "RawMouseControl Reload"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-adept",
+   "name": "VT 1w2ts Horizontal Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w2ts-vertical-adept",
+   "name": "VT 1w2ts Vertical Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-1w2ts-perfected-adept",
+   "name": "1w2ts Perfected Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-reflex-flick-adept",
+   "name": "Reflex Flick - Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-quadpulse-adept",
+   "name": "VT Quadpulse Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball",
+   "name": "VT 1w3ts Intermediate S5 Pokeball"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-adept-s5-clusters",
+   "name": "VT 1w3ts Adept S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+   "name": "VT 1w3ts Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-adept-s5",
+   "name": "VT 1w3ts Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+   "name": "Pokeball Frenzy Auto Wide Wall 4 Targets Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-wide-adept",
+   "name": "VT 1w2ts Horizontal Wide Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-1w2ts-pasu-perfected-goated-adept",
+   "name": "1w2ts Pasu Perfected Goated Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-aimerz-week-5-static-switching",
+   "name": "Aimerz+ Week #5 - Static Switching"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-widepulse-adept",
+   "name": "VT Widepulse Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball",
+   "name": "VT ww5t Intermediate S5 Pokeball"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-adept-s5-clusters",
+   "name": "VT ww5t Adept S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+   "name": "VT ww5t Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-adept-s5",
+   "name": "VT ww5t Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-floatswitch-adept",
+   "name": "Floatswitch Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-floating-heads-timing-adept-3-click",
+   "name": "Floating Heads Timing Adept 3-Click"
+  },
+  {
+   "id": "voltaic_intermediate/x-floating-heads-timing-adept",
+   "name": "Floating Heads Timing Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-skyshot-valorant-adept",
+   "name": "VT Skyshot Valorant Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floatpoke-adept-s5",
+   "name": "VT Floatpoke Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floating-heads-adept-s5-3-targets",
+   "name": "VT Floating Heads Adept S5 3 Targets"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floating-heads-adept-s5-clusters",
+   "name": "VT Floating Heads Adept S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floating-heads-adept-s5",
+   "name": "VT Floating Heads Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-tamspeed-2bpes",
+   "name": "Tamspeed 2bpes"
+  },
+  {
+   "id": "voltaic_intermediate/x-cat-purrclick-adept",
+   "name": "cAt purrClick Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-psalmts-angelic-click-adept",
+   "name": "psalmTS angelic click Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-toonsclick-adept",
+   "name": "ToonsClick Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-remclick-adept",
+   "name": "remClick - Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasuts-adept-s5",
+   "name": "VT PasuTS Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-speed",
+   "name": "VT Pasu Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasu-adept-s5-multi",
+   "name": "VT Pasu Adept S5 Multi"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasu-adept-s5",
+   "name": "VT Pasu Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-leapcorn-pure-adept",
+   "name": "Leapcorn Pure Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-bounceshot-intermediate",
+   "name": "VT Bounceshot Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-curveshot-adept",
+   "name": "VT Curveshot Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-poptrack-adept-s5",
+   "name": "VT Poptrack Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popswitch-adept-s5",
+   "name": "VT Popswitch Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-speed",
+   "name": "VT Popcorn Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popcorn-adept-s5-multi",
+   "name": "VT Popcorn Adept S5 Multi"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popcorn-adept-s5",
+   "name": "VT Popcorn Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vpp-adjustswitch-intermediate",
+   "name": "VPP AdjustSwitch Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-cg-adjust-click-micro-2t",
+   "name": "CG Adjust Click Micro 2T"
+  },
+  {
+   "id": "voltaic_intermediate/x-dev1t-static-click",
+   "name": "dev1T Static Click"
+  },
+  {
+   "id": "voltaic_intermediate/x-star-clicking-adept",
+   "name": "Star Clicking Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogswitch-adept-s5",
+   "name": "VT Frogswitch Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogtagon-adept-s5-2-targets",
+   "name": "VT Frogtagon Adept S5 2 Targets"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogtagon-adept-s5-clusters",
+   "name": "VT Frogtagon Adept S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogtagon-adept-s5",
+   "name": "VT Frogtagon Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-syw-smooth-your-wrist-truly-fixed-adept",
+   "name": "SYW (Smooth Your Wrist) Truly FIXED Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-centering-ii-180-adept",
+   "name": "Centering II 180 Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-wide-angle-tracking-adept",
+   "name": "VT Wide Angle Tracking Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-tamtargetswitch-smooth-adept",
+   "name": "tamTargetSwitch Smooth Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-smoothsphere-diamond",
+   "name": "Smoothsphere Diamond"
+  },
+  {
+   "id": "voltaic_intermediate/x-smoothbot-pauer-glider-adept",
+   "name": "Smoothbot Pauer Glider Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-snake-track-adept-s5-precision-focus",
+   "name": "VT Snake Track Adept S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-snake-track-adept-s5-reactive-focus",
+   "name": "VT Snake Track Adept S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-snake-track-adept-s5",
+   "name": "VT Snake Track Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-smooth-your-vertical-altered-pov-adept",
+   "name": "Smooth Your Vertical Altered POV Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-b180ti-adept",
+   "name": "VT B180TI Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-bouncesphere-adept",
+   "name": "BounceSphere Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-curveswitch-adept",
+   "name": "VT Curveswitch Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-adept-s5-precision-focus",
+   "name": "VT PGT Adept S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-adept-s5-bot-1",
+   "name": "VT PGT Adept S5 Bot 1"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-adept-s5-bot-2",
+   "name": "VT PGT Adept S5 Bot 2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-adept-s5-bot-3",
+   "name": "VT PGT Adept S5 Bot 3"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-adept-s5-reactive-focus",
+   "name": "VT PGT Adept S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-adept-s5",
+   "name": "VT PGT Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-cat-purrtrack-adept",
+   "name": "cAt purrTrack Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-tamtargetswitch-control-adept",
+   "name": "tamTargetSwitch Control Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-controlsphere-raim-easy",
+   "name": "Controlsphere rAim Easy"
+  },
+  {
+   "id": "voltaic_intermediate/x-cloverrawcontrol-adept",
+   "name": "cloverRawControl Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-silo-adept",
+   "name": "Silo Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-raw-control-intermediate-s5-precision-focus",
+   "name": "VT Raw Control Intermediate S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-raw-control-adept-s5-reactive-focus",
+   "name": "VT Raw Control Adept S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-raw-control-adept-s5",
+   "name": "VT Raw Control Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-midrange-long-strafes-adept",
+   "name": "VT Midrange Long Strafes Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-midrange-short-strafes-adept",
+   "name": "VT Midrange Short Strafes Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-closerange-long-strafes-adept",
+   "name": "VT Closerange Long Strafes Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-closerange-short-strafes-adept",
+   "name": "VT Closerange Short Strafes Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-prediction-cancelling-midrange-i-adept",
+   "name": "Prediction Cancelling - Midrange I Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-trackstop-intermediate",
+   "name": "Trackstop Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-mfsi-adept",
+   "name": "VT MFSI Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-precision-focus",
+   "name": "VT Ground Intermediate S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-adept-s5-bot-1",
+   "name": "VT Ground Adept S5 Bot 1"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-adept-s5-bot-2",
+   "name": "VT Ground Adept S5 Bot 2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-adept-s5-bot-3",
+   "name": "VT Ground Adept S5 Bot 3"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-adept-s5-reactive-focus",
+   "name": "VT Ground Adept S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-adept-s5",
+   "name": "VT Ground Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-precisesphere-adept",
+   "name": "PreciseSphere Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-fuglaaxyz-voltaic-no-blinks-intermediate",
+   "name": "FuglaaXYZ Voltaic No Blinks Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-controlsphere-blink-adept",
+   "name": "Controlsphere Blink Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlsphere-intermediate-s5-precision-focus",
+   "name": "VT Controlsphere Intermediate S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlsphere-adept-s5-reactive-focus",
+   "name": "VT Controlsphere Adept S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlsphere-adept-s5",
+   "name": "VT Controlsphere Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-long-strafes-far-adept-v2",
+   "name": "VT Air Long Strafes Far Adept v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-short-strafes-far-adept-v2",
+   "name": "VT Air Short Strafes Far Adept v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-long-strafes-close-adept-v2",
+   "name": "VT Air Long Strafes Close Adept v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-short-strafes-close-adept-v2",
+   "name": "VT Air Short Strafes Close Adept v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-ufo-adept-v2",
+   "name": "VT Air UFO Adept v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vert-reactive-adept",
+   "name": "Vert Reactive Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-precision-focus",
+   "name": "VT Aether Intermediate S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-adept-s5-bot-1",
+   "name": "VT Aether Adept S5 Bot 1"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-adept-s5-bot-2",
+   "name": "VT Aether Adept S5 Bot 2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-adept-s5-bot-3",
+   "name": "VT Aether Adept S5 Bot 3"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-adept-s5-reactive-focus",
+   "name": "VT Aether Adept S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-adept-s5",
+   "name": "VT Aether Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-speedswitch-90-adept",
+   "name": "VT Speedswitch 90 Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-speedswitch-180-adept",
+   "name": "VT Speedswitch 180 Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-pokevox-adept",
+   "name": "Pokevox Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-staticswitchingvox-xsmall",
+   "name": "StaticSwitchingVox xSmall"
+  },
+  {
+   "id": "voltaic_intermediate/x-dotts-30-larger",
+   "name": "DotTS 30% Larger"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-speed",
+   "name": "VT DotTS Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-adept-s5-evasive",
+   "name": "VT DotTS Adept S5 Evasive"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-adept-s5-regen",
+   "name": "VT DotTS Adept S5 Regen"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-adept-s5",
+   "name": "VT DotTS Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-waldots-adept",
+   "name": "waldoTS Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-patcircleswitch-v2-adept",
+   "name": "patCircleSwitch V2 Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-skyts-intermediate-varied",
+   "name": "VT skyTS Intermediate Varied"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-skyts-intermediate",
+   "name": "VT skyTS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-swayts-adept",
+   "name": "swayTS Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-speed",
+   "name": "VT EddieTS Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-static",
+   "name": "VT EddieTS Intermediate S5 Static"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-eddiets-adept-s5-regen",
+   "name": "VT EddieTS Adept S5 Regen"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-eddiets-adept-s5",
+   "name": "VT EddieTS Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-popswitch-adept",
+   "name": "Popswitch Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-bouncets-intermediate",
+   "name": "VT bounceTS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-trippez-smooth-switching-adept",
+   "name": "Trippez Smooth Switching Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-speed",
+   "name": "VT Penta Bounce Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-penta-bounce-adept-s5-smooth",
+   "name": "VT Penta Bounce Adept S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-penta-bounce-adept-s5",
+   "name": "VT Penta Bounce Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-cg-adjust-switch-micro-adept",
+   "name": "CG Adjust Switch Micro Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-angleswitch-micro-valorant-adept",
+   "name": "VT Angleswitch Micro Valorant Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-aimerz-cheats-med-s1",
+   "name": "Aimerz+ cheaTS Med S1"
+  },
+  {
+   "id": "voltaic_intermediate/x-whispherets-adept",
+   "name": "WhisphereTS Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-speed",
+   "name": "VT FlyTS Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-flyts-adept-s5-smooth",
+   "name": "VT FlyTS Adept S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-flyts-adept-s5",
+   "name": "VT FlyTS Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-cat-purrswitch-adept",
+   "name": "cAt purrSwitch Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-toonsts-adept",
+   "name": "ToonsTS Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-fuglaaxyz-ts-adept",
+   "name": "FuglaaXYZ TS Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-speed",
+   "name": "VT DriftTS Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-driftts-adept-s5-smooth",
+   "name": "VT DriftTS Adept S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-driftts-adept-s5",
+   "name": "VT DriftTS Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5",
+   "name": "VT DriftTS Intermediate S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-domiswitch-adept",
+   "name": "domiSwitch Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-controlswitch-adept",
+   "name": "Controlswitch Adept"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-speed",
+   "name": "VT ControlTS Intermediate S5 Speed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlts-adept-s5-smooth",
+   "name": "VT ControlTS Adept S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlts-adept-s5",
+   "name": "VT ControlTS Adept S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-small",
+   "name": "VT 1w2ts Horizontal Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w2ts-vertical-small",
+   "name": "VT 1w2ts Vertical Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-1w2ts-perfected",
+   "name": "1w2ts Perfected"
+  },
+  {
+   "id": "voltaic_intermediate/x-reflex-flick-fair",
+   "name": "Reflex Flick - Fair"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-quadpulse-intermediate",
+   "name": "VT Quadpulse Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+   "name": "VT 1w3ts Intermediate S5 Pokeball Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+   "name": "VT 1w3ts Intermediate S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+   "name": "VT 1w3ts Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-1w2ts-horizontal-wide-small",
+   "name": "VT 1w2ts Horizontal Wide Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-1w2ts-pasu-perfected-goated",
+   "name": "1w2ts Pasu Perfected Goated"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-widepulse-intermediate",
+   "name": "VT Widepulse Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+   "name": "VT ww5t Intermediate S5 Pokeball Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+   "name": "VT ww5t Intermediate S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+   "name": "VT ww5t Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-floatswitch-intermediate",
+   "name": "Floatswitch Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-floating-heads-timing-intermediate-3-click",
+   "name": "Floating Heads Timing Intermediate 3-Click"
+  },
+  {
+   "id": "voltaic_intermediate/x-floating-heads-timing-intermediate",
+   "name": "Floating Heads Timing Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-skyshot-valorant-intermediate",
+   "name": "VT Skyshot Valorant Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+   "name": "VT Floatpoke Intermediate S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+   "name": "VT Floating Heads Intermediate S5 3 Targets"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+   "name": "VT Floating Heads Intermediate S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+   "name": "VT Floating Heads Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-tamspeed-2bpes-4rk",
+   "name": "Tamspeed 2bpes 4rK"
+  },
+  {
+   "id": "voltaic_intermediate/x-cat-purrclick-normal",
+   "name": "cAt purrClick Normal"
+  },
+  {
+   "id": "voltaic_intermediate/x-psalmts-angelic-click-30-larger",
+   "name": "psalmTS angelic click 30% larger"
+  },
+  {
+   "id": "voltaic_intermediate/x-toonsclick-intermediate",
+   "name": "ToonsClick Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-remclick-f",
+   "name": "remClick - F"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasuts-intermediate-s5",
+   "name": "VT PasuTS Intermediate S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-multi",
+   "name": "VT Pasu Intermediate S5 Multi"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pasu-intermediate-s5-hard",
+   "name": "VT Pasu Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-leapcorn-pure",
+   "name": "Leapcorn Pure"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-bounceshot-intermediate-20-smaller",
+   "name": "VT Bounceshot Intermediate 20% smaller"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-curveshot-intermediate",
+   "name": "VT Curveshot Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-poptrack-intermediate-s5",
+   "name": "VT Poptrack Intermediate S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popswitch-intermediate-s5",
+   "name": "VT Popswitch Intermediate S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-multi",
+   "name": "VT Popcorn Intermediate S5 Multi"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-popcorn-intermediate-s5-hard",
+   "name": "VT Popcorn Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-vpp-adjustswitch-intermediate-small",
+   "name": "VPP AdjustSwitch Intermediate Small"
+  },
+  {
+   "id": "voltaic_intermediate/x-star-clicking-intermediate",
+   "name": "Star Clicking Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogswitch-intermediate-s5",
+   "name": "VT Frogswitch Intermediate S5"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogtagon-intermediate-s5-2-targets",
+   "name": "VT Frogtagon Intermediate S5 2 Targets"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogtagon-intermediate-s5-clusters",
+   "name": "VT Frogtagon Intermediate S5 Clusters"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-frogtagon-intermediate-s5-hard",
+   "name": "VT Frogtagon Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-syw-smooth-your-wrist-truly-fixed",
+   "name": "SYW (Smooth Your Wrist) Truly FIXED"
+  },
+  {
+   "id": "voltaic_intermediate/x-centering-ii-180-intermediate",
+   "name": "Centering II 180 Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-wide-angle-tracking-intermediate",
+   "name": "VT Wide Angle Tracking Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-tamtargetswitch-smooth-intermediate",
+   "name": "tamTargetSwitch Smooth Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-smoothsphere-jade",
+   "name": "Smoothsphere Jade"
+  },
+  {
+   "id": "voltaic_intermediate/x-smoothbot-pauer-glider-intermediate",
+   "name": "Smoothbot Pauer Glider Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-snake-track-intermediate-s5-precision-focus",
+   "name": "VT Snake Track Intermediate S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-snake-track-intermediate-s5-reactive-focus",
+   "name": "VT Snake Track Intermediate S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-snake-track-intermediate-s5-hard",
+   "name": "VT Snake Track Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-smooth-your-vertical-altered-pov-intermediate",
+   "name": "Smooth Your Vertical Altered POV Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-b180ti-intermediate",
+   "name": "VT B180TI Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-bouncesphere-intermediate",
+   "name": "BounceSphere Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-curveswitch-intermediate",
+   "name": "VT Curveswitch Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-precision-focus",
+   "name": "VT PGT Intermediate S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-bot-1",
+   "name": "VT PGT Intermediate S5 Bot 1"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-bot-2",
+   "name": "VT PGT Intermediate S5 Bot 2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-bot-3",
+   "name": "VT PGT Intermediate S5 Bot 3"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-reactive-focus",
+   "name": "VT PGT Intermediate S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-pgt-intermediate-s5-hard",
+   "name": "VT PGT Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-cat-purrtrack-intermediate",
+   "name": "cAt purrTrack Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-tamtargetswitch-control-intermediate",
+   "name": "tamTargetSwitch Control Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-controlsphere",
+   "name": "Controlsphere"
+  },
+  {
+   "id": "voltaic_intermediate/x-cloverrawcontrol-easy",
+   "name": "cloverRawControl Easy"
+  },
+  {
+   "id": "voltaic_intermediate/x-silo-intermediate",
+   "name": "Silo Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-raw-control-med-s5-precision-focus",
+   "name": "VT Raw Control Med S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-raw-control-intermediate-s5-reactive-focus",
+   "name": "VT Raw Control Intermediate S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-raw-control-intermediate-s5-hard",
+   "name": "VT Raw Control Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-midrange-long-strafes-intermediate",
+   "name": "VT Midrange Long Strafes Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-midrange-short-strafes-intermediate",
+   "name": "VT Midrange Short Strafes Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-closerange-long-strafes-intermediate",
+   "name": "VT Closerange Long Strafes Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-closerange-short-strafes-intermediate",
+   "name": "VT Closerange Short Strafes Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-prediction-cancelling-midrange-i",
+   "name": "Prediction Cancelling - Midrange I"
+  },
+  {
+   "id": "voltaic_intermediate/x-trackstop-jade",
+   "name": "Trackstop Jade"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-mfsi-intermediate",
+   "name": "VT MFSI Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-med-s5-precision-focus",
+   "name": "VT Ground Med S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-bot-1",
+   "name": "VT Ground Intermediate S5 Bot 1"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-bot-2",
+   "name": "VT Ground Intermediate S5 Bot 2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-bot-3",
+   "name": "VT Ground Intermediate S5 Bot 3"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-reactive-focus",
+   "name": "VT Ground Intermediate S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-ground-intermediate-s5-hard",
+   "name": "VT Ground Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-precisesphere-intermediate",
+   "name": "PreciseSphere Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-controlsphere-blink-intermediate",
+   "name": "Controlsphere Blink Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlsphere-med-s5-precision-focus",
+   "name": "VT Controlsphere Med S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlsphere-intermediate-s5-reactive-focus",
+   "name": "VT Controlsphere Intermediate S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlsphere-intermediate-s5-hard",
+   "name": "VT Controlsphere Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-long-strafes-far-intermediate-v2",
+   "name": "VT Air Long Strafes Far Intermediate v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-short-strafes-far-intermediate-v2",
+   "name": "VT Air Short Strafes Far Intermediate v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-long-strafes-close-intermediate-v2",
+   "name": "VT Air Long Strafes Close Intermediate v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-short-strafes-close-intermediate-v2",
+   "name": "VT Air Short Strafes Close Intermediate v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-air-ufo-intermediate-v2",
+   "name": "VT Air UFO Intermediate v2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vert-reactive-fixed",
+   "name": "Vert Reactive Fixed"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-med-s5-precision-focus",
+   "name": "VT Aether Med S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-bot-1",
+   "name": "VT Aether Intermediate S5 Bot 1"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-bot-2",
+   "name": "VT Aether Intermediate S5 Bot 2"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-bot-3",
+   "name": "VT Aether Intermediate S5 Bot 3"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-reactive-focus",
+   "name": "VT Aether Intermediate S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-aether-intermediate-s5-hard",
+   "name": "VT Aether Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-speedswitch-90-intermediate",
+   "name": "VT Speedswitch 90 Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-speedswitch-180-intermediate",
+   "name": "VT Speedswitch 180 Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-pokevox-intermediate",
+   "name": "Pokevox Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-evasive",
+   "name": "VT DotTS Intermediate S5 Evasive"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-regen",
+   "name": "VT DotTS Intermediate S5 Regen"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-dotts-intermediate-s5-hard",
+   "name": "VT DotTS Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-waldots-intermediate",
+   "name": "waldoTS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-patcircleswitch-v2-intermediate",
+   "name": "patCircleSwitch V2 Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-swayts-intermediate",
+   "name": "swayTS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-regen",
+   "name": "VT EddieTS Intermediate S5 Regen"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-eddiets-intermediate-s5-hard",
+   "name": "VT EddieTS Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-popswitch-intermediate",
+   "name": "Popswitch Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-trippez-smooth-switching-intermediate",
+   "name": "Trippez Smooth Switching Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-smooth",
+   "name": "VT Penta Bounce Intermediate S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-penta-bounce-intermediate-s5-hard",
+   "name": "VT Penta Bounce Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-cg-adjust-switch-micro-intermediate",
+   "name": "CG Adjust Switch Micro Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-angleswitch-micro-valorant-intermediate",
+   "name": "VT Angleswitch Micro Valorant Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-whispherets-intermediate",
+   "name": "WhisphereTS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-smooth",
+   "name": "VT FlyTS Intermediate S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-flyts-intermediate-s5-hard",
+   "name": "VT FlyTS Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-cat-purrswitch-intermediate",
+   "name": "cAt purrSwitch Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-toonsts-intermediate",
+   "name": "ToonsTS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-fuglaaxyz-ts-intermediate",
+   "name": "FuglaaXYZ TS Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-smooth",
+   "name": "VT DriftTS Intermediate S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-driftts-intermediate-s5-hard",
+   "name": "VT DriftTS Intermediate S5 Hard"
+  },
+  {
+   "id": "voltaic_intermediate/x-domiswitch",
+   "name": "domiSwitch"
+  },
+  {
+   "id": "voltaic_intermediate/x-controlswitch-intermediate",
+   "name": "Controlswitch Intermediate"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-smooth",
+   "name": "VT ControlTS Intermediate S5 Smooth"
+  },
+  {
+   "id": "voltaic_intermediate/x-vt-controlts-intermediate-s5-hard",
+   "name": "VT ControlTS Intermediate S5 Hard"
+  }
+ ]
+}

@@ -2,11 +2,12 @@
   // A sensitivity for any scenario the player likes, shown on Today. Kept on this PC; never sent.
   import { api, type Catalog } from '../lib/api';
   import { act, app } from '../lib/state.svelte';
+  import { benchTitle, orderedBenches } from '../lib/format';
 
   let { catalog }: { catalog: Catalog } = $props();
   const sens = $derived(app.ui!.settings.sens);
 
-  let picked = $state(''); // the difficulty chosen here, "" for the one being trained
+  let picked = $state(''); // the benchmark chosen here, "" for the one being trained
   const key = $derived(picked || catalog.bench);
   let scenario = $state('');
   let value = $state('');
@@ -21,10 +22,11 @@
     }
     return out;
   });
-  // everything set, in the benchmarks' own order
-  const set = $derived(
-    Object.values(catalog.benches).flatMap((b) => b.scenarios.filter((s) => sens[s.id]).map((s) => ({ id: s.id, name: s.name, bench: b.label }))),
-  );
+  // everything set, your own benchmarks first; a scenario that is in two benchmarks is listed once
+  const set = $derived.by(() => {
+    const seen = new Set<string>();
+    return orderedBenches(catalog).flatMap(([k, b]) => b.scenarios.filter((s) => sens[s.id] && !seen.has(s.id) && seen.add(s.id)).map((s) => ({ id: s.id, name: s.name, bench: benchTitle(b, k) })));
+  });
 
   async function add(e: Event) {
     e.preventDefault();
@@ -40,9 +42,9 @@
   <p class="label">Optional. Give a scenario its own sensitivity and Today shows it beside that task. Write it your way, such as 43cm or 1.52 Rivals. It stays on this PC.</p>
 
   <form class="row wrap" style="align-items:flex-end" onsubmit={add}>
-    <label class="field">Difficulty
+    <label class="field">Benchmark
       <select value={key} onchange={(e) => { picked = e.currentTarget.value; scenario = ''; }}>
-        {#each Object.entries(catalog.benches) as [k, b]}<option value={k}>{b.label}</option>{/each}
+        {#each orderedBenches(catalog) as [k, b]}<option value={k}>{benchTitle(b, k)}</option>{/each}
       </select>
     </label>
     <label class="field grow" style="min-width:240px">Scenario

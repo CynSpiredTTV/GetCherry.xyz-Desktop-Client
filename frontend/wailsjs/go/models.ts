@@ -1,3 +1,68 @@
+export namespace api {
+	
+	export class PlanInfo {
+	    key: string;
+	    label: string;
+	    note: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new PlanInfo(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.key = source["key"];
+	        this.label = source["label"];
+	        this.note = source["note"];
+	    }
+	}
+	export class BenchInfo {
+	    key: string;
+	    label: string;
+	    title: string;
+	    family: string;
+	    family_label: string;
+	    listed: boolean;
+	    plans: PlanInfo[];
+	    plan: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new BenchInfo(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.key = source["key"];
+	        this.label = source["label"];
+	        this.title = source["title"];
+	        this.family = source["family"];
+	        this.family_label = source["family_label"];
+	        this.listed = source["listed"];
+	        this.plans = this.convertValues(source["plans"], PlanInfo);
+	        this.plan = source["plan"];
+	    }
+	
+		convertValues(a: any, classs: any, asMap: boolean = false): any {
+		    if (!a) {
+		        return a;
+		    }
+		    if (a.slice && a.map) {
+		        return (a as any[]).map(elem => this.convertValues(elem, classs));
+		    } else if ("object" === typeof a) {
+		        if (asMap) {
+		            for (const key of Object.keys(a)) {
+		                a[key] = new classs(a[key]);
+		            }
+		            return a;
+		        }
+		        return new classs(a);
+		    }
+		    return a;
+		}
+	}
+
+}
+
 export namespace core {
 	
 	export class Action {
@@ -31,6 +96,9 @@ export namespace core {
 	export class Bench {
 	    key: string;
 	    label: string;
+	    title: string;
+	    family: string;
+	    multi: boolean;
 	
 	    static createFrom(source: any = {}) {
 	        return new Bench(source);
@@ -40,11 +108,17 @@ export namespace core {
 	        if ('string' === typeof source) source = JSON.parse(source);
 	        this.key = source["key"];
 	        this.label = source["label"];
+	        this.title = source["title"];
+	        this.family = source["family"];
+	        this.multi = source["multi"];
 	    }
 	}
 	export class Catalog {
 	    bench: string;
 	    benches: Record<string, store.Bench>;
+	    order: string[];
+	    list: api.BenchInfo[];
+	    multi: boolean;
 	
 	    static createFrom(source: any = {}) {
 	        return new Catalog(source);
@@ -54,6 +128,9 @@ export namespace core {
 	        if ('string' === typeof source) source = JSON.parse(source);
 	        this.bench = source["bench"];
 	        this.benches = this.convertValues(source["benches"], store.Bench, true);
+	        this.order = source["order"];
+	        this.list = this.convertValues(source["list"], api.BenchInfo);
+	        this.multi = source["multi"];
 	    }
 	
 		convertValues(a: any, classs: any, asMap: boolean = false): any {
@@ -95,6 +172,7 @@ export namespace core {
 	    n: number;
 	    base: string;
 	    kind: string;
+	    plan: string;
 	    hasRuns: boolean;
 	    custom: CustomItem[];
 	    lastCustomDate: string;
@@ -113,6 +191,7 @@ export namespace core {
 	        this.n = source["n"];
 	        this.base = source["base"];
 	        this.kind = source["kind"];
+	        this.plan = source["plan"];
 	        this.hasRuns = source["hasRuns"];
 	        this.custom = this.convertValues(source["custom"], CustomItem);
 	        this.lastCustomDate = source["lastCustomDate"];
@@ -503,6 +582,7 @@ export namespace core {
 	    toasts: boolean;
 	    autostart: boolean;
 	    sendStats: boolean;
+	    autoRotate: boolean;
 	    sens: Record<string, string>;
 	
 	    static createFrom(source: any = {}) {
@@ -518,6 +598,7 @@ export namespace core {
 	        this.toasts = source["toasts"];
 	        this.autostart = source["autostart"];
 	        this.sendStats = source["sendStats"];
+	        this.autoRotate = source["autoRotate"];
 	        this.sens = source["sens"];
 	    }
 	}
@@ -554,6 +635,22 @@ export namespace core {
 		    }
 		    return a;
 		}
+	}
+	export class Swapped {
+	    problem: string;
+	    matched: number;
+	    kept: number;
+	
+	    static createFrom(source: any = {}) {
+	        return new Swapped(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.problem = source["problem"];
+	        this.matched = source["matched"];
+	        this.kept = source["kept"];
+	    }
 	}
 	export class Sync {
 	    state: string;
@@ -701,11 +798,53 @@ export namespace store {
 	        this.sort = source["sort"];
 	    }
 	}
+	export class PlanRef {
+	    key: string;
+	    label: string;
+	    note: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new PlanRef(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.key = source["key"];
+	        this.label = source["label"];
+	        this.note = source["note"];
+	    }
+	}
+	export class BenchDay {
+	    key: string;
+	    name: string;
+	    cats: string[];
+	    color: string;
+	
+	    static createFrom(source: any = {}) {
+	        return new BenchDay(source);
+	    }
+	
+	    constructor(source: any = {}) {
+	        if ('string' === typeof source) source = JSON.parse(source);
+	        this.key = source["key"];
+	        this.name = source["name"];
+	        this.cats = source["cats"];
+	        this.color = source["color"];
+	    }
+	}
 	export class Bench {
 	    label: string;
+	    family: string;
+	    familyLabel: string;
+	    familyOrder: number;
+	    title: string;
 	    ranks: string[];
 	    colors: string[];
 	    playlistCode: string;
+	    days: BenchDay[];
+	    cycle: string[];
+	    planList: PlanRef[];
+	    rankNote: string;
 	    scenarios: Scenario[];
 	
 	    static createFrom(source: any = {}) {
@@ -715,9 +854,17 @@ export namespace store {
 	    constructor(source: any = {}) {
 	        if ('string' === typeof source) source = JSON.parse(source);
 	        this.label = source["label"];
+	        this.family = source["family"];
+	        this.familyLabel = source["familyLabel"];
+	        this.familyOrder = source["familyOrder"];
+	        this.title = source["title"];
 	        this.ranks = source["ranks"];
 	        this.colors = source["colors"];
 	        this.playlistCode = source["playlistCode"];
+	        this.days = this.convertValues(source["days"], BenchDay);
+	        this.cycle = source["cycle"];
+	        this.planList = this.convertValues(source["planList"], PlanRef);
+	        this.rankNote = source["rankNote"];
 	        this.scenarios = this.convertValues(source["scenarios"], Scenario);
 	    }
 	
@@ -739,6 +886,8 @@ export namespace store {
 		    return a;
 		}
 	}
+	
+	
 	export class Run {
 	    id: number;
 	    bench: string;

@@ -5,7 +5,7 @@
 <h1 align="center">Cherry Desktop</h1>
 
 <p align="center">
-  <b>Your whole Viscose training day, in one window.</b><br>
+  <b>Your whole training day, in one window.</b><br>
   A Windows client for <a href="https://getcherry.xyz">Cherry</a>: see today's plan, open each task in KovaaK's with one click, and watch your scores log themselves.
 </p>
 
@@ -15,12 +15,13 @@
 
 <p align="center"><sub>Screenshots use a made-up account and made-up scores.</sub></p>
 
-> **Beta (0.1.3).** It passes its tests and has been run against a local copy of the site with made-up scores. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
+> **Beta (0.2.0).** It passes its tests and has been run against a local copy of the site with made-up scores, on Viscose, Voltaic and Jade Palace. The **Play** button has been tried with the real game. **Play Auto** has only been tried with fake runs, and the send shortcut hasn't been tried with KovaaK's full screen. Expect a rough edge or two.
 
 Use the app, the website, or both. They share the same account and stay in step. (If all you want is your runs sent, there is also the much smaller **Cherry app**.)
 
 ## What it does
 
+- [Every benchmark](#every-benchmark)
 - [Your ladder, ready to share](#your-ladder-ready-to-share)
 - [One-click Play and Play Auto](#one-click-play-and-play-auto)
 - [Scores that tell you something](#scores-that-tell-you-something)
@@ -31,6 +32,26 @@ Use the app, the website, or both. They share the same account and stay in step.
 - [Every run, editable](#every-run-editable)
 - [Bring your old runs](#bring-your-old-runs)
 - [Runs log themselves](#runs-log-themselves)
+
+### Every benchmark
+
+Viscose, Voltaic and the four Jade Palace benchmarks, each with its own difficulties. The list comes from Cherry, so a new benchmark on the site shows up here without an update. Pick one from the sidebar, or add another: it keeps its own plan, runs, notes and rank, and nothing you did on the others is touched. Change it on the website and the app follows.
+
+<p align="center">
+  <img src="docs/switcher.png" width="800" alt="The benchmark switcher: your benchmarks with your rank on each, and the difficulty of the one you are on">
+</p>
+
+Voltaic can be trained two ways: **Cherry's splits**, or the **VDIM routines**. Both count towards the same runs, PBs and rank, and you can switch in the middle of a session: your runs stay, and any the new plan does not ask for wait under "From your other plan". A VDIM day shows the routine, its playlist code with a copy button, and its stages. VDIM practice scenarios have no ranks, so they show score, PB and average.
+
+<p align="center">
+  <img src="docs/vdim.png" width="800" alt="Today on a VDIM routine: the playlist code, stages, and practice scenarios shown as score only">
+</p>
+
+<p align="center">
+  <img src="docs/benchmark-plan.png" width="800" alt="Adding Voltaic Intermediate: pick a difficulty, then Cherry's splits or a VDIM routine">
+</p>
+
+If KovaaK's reports a run from another benchmark, the app holds it and offers **Switch to … and send**. It never switches on its own.
 
 ### Your ladder, ready to share
 
@@ -65,7 +86,7 @@ The website's **Ladder**, inside the app. Every benchmark scenario is a row of r
   <img src="docs/play-auto-on.png" width="800" alt="Play Auto running, waiting for a score, with a Stop button">
 </p>
 
-It follows the same playing order as the website, leaves out tasks cut for time, and stops when the required tasks are done or you press **Stop**.
+It plays every run of a scenario before the next one, so the game is not jumping around (a setting in **Settings** brings back the website's rotating order). It leaves out tasks cut for time, and stops when the required tasks are done or you press **Stop**.
 
 ### Scores that tell you something
 
@@ -81,7 +102,7 @@ PBs count the runs on your Cherry account, so [import your old runs](#bring-your
 
 ### Your day, your way
 
-Step back to fill in a day you missed, or look up to four days ahead. Swap the session type (reactive tracking, control tracking, flick tech, click timing, focus, light, test), set how long you have, pick your focus three, or build the whole session yourself.
+Step back to fill in a day you missed, or look up to four days ahead. Swap the session type (on Viscose: reactive tracking, control tracking, flick tech, click timing, focus, light, test), set how long you have, pick your focus three, or build the whole session yourself.
 
 <p align="center">
   <img src="docs/custom-session.png" width="800" alt="Building a custom session: three scenarios picked, with run counts and order">
@@ -123,7 +144,7 @@ Search and filter your history, fix a score, delete a bad run or add one by hand
 
 ### Bring your old runs
 
-KovaaK's has been keeping stats files all along. The app can add your old Viscose runs to your account with the dates you played them. You see what it found first, nothing is sent until you press **Import**, and you can remove them all again.
+KovaaK's has been keeping stats files all along. The app can add your old runs, from any benchmark, to your account with the dates you played them. You see what it found first, nothing is sent until you press **Import**, and you can remove them all again.
 
 <p align="center">
   <img src="docs/import.png" width="800" alt="Import old runs: 400 runs found, with what importing will change">
@@ -134,7 +155,7 @@ KovaaK's has been keeping stats files all along. The app can add your old Viscos
 KovaaK's writes a small file every time you finish a run. The app spots it and files the score into today's plan.
 
 - **Automatic**, with a short sound, or **only when you press a shortcut** (default `Ctrl+Alt+C`)
-- **Only Viscose** scenarios, and **only runs played while it is watching**
+- **Only benchmark** scenarios, and **only runs played while it is watching**
 - **Survives bad internet**: runs queue up, even across restarts
 - **Undo** any run you didn't mean to send
 
@@ -146,7 +167,7 @@ KovaaK's writes a small file every time you finish a run. The app spots it and f
 
 You need a free [Cherry](https://getcherry.xyz) account (you can make one while connecting) and KovaaK's on Steam.
 
-1. Get `CherryDesktop-0.1.3.zip` from the [Releases page](../../releases) and unpack it anywhere.
+1. Get `CherryDesktop-0.2.0.zip` from the [Releases page](../../releases) and unpack it anywhere.
 2. Run `CherryDesktop.exe` and click **Connect**.
 3. Approve the code in your browser. Nothing to type or paste into the app.
 4. Check the stats folder under **Settings** if it wasn't found, then go play.
@@ -164,7 +185,7 @@ Needs Windows 10 (1903 or newer) or Windows 11, 64-bit. If Microsoft's WebView2 
 To check your download, compare this with the line for the zip in `SHA256SUMS.txt` on the same release:
 
 ```powershell
-Get-FileHash .\CherryDesktop-0.1.3.zip -Algorithm SHA256
+Get-FileHash .\CherryDesktop-0.2.0.zip -Algorithm SHA256
 ```
 
 ## Why trust me?
@@ -229,7 +250,7 @@ go install github.com/wailsapp/wails/v2/cmd/wails@latest
 You need Go 1.26 or newer and Node 22.13 or newer. Then download this repository (**Code > Download ZIP**, or clone it), open PowerShell in its folder and run:
 
 ```powershell
-wails build -clean -trimpath -ldflags "-s -w -X main.version=0.1.3" -webview2 download -o CherryDesktop.exe
+wails build -clean -trimpath -ldflags "-s -w -X main.version=0.2.0" -webview2 download -o CherryDesktop.exe
 ```
 
 Your very own `CherryDesktop.exe` is in `build\bin`. Its checksum will not necessarily match the released one.
@@ -254,11 +275,12 @@ Go and [Wails](https://wails.io), with Svelte and TypeScript for the window.
 | `internal/picture` | The share image: fetching your avatar, checking the PNG before it is saved |
 | `internal/notify`, `internal/hotkey`, `internal/autostart` | Sounds and toasts, shortcut, start with Windows |
 | `frontend/src` | The window. `shared` is the website's plan and rank code; `site` is its Ladder page and share image, copied from the website |
+| `testdata` | Sample answers from the site, and a check that the app's Go copy of the planning code agrees with the website's |
 
 - `wails dev` gives a live-reloading window.
-- `go run ./cmd/fakerun -dir <folder> -scenario "Smoothsphere Viscose" -score 3412.5` writes a fake run, so you can test without playing.
+- `go run ./cmd/fakerun -dir <folder> -scenario "Smoothsphere Viscose Hard" -score 3412.5` writes a fake run, so you can test without playing.
 - `go run ./cmd/gensounds` and `go run ./cmd/genicon` regenerate the sounds and the icon.
-- Set `CHERRY_DESKTOP_DATA_DIR` to run a test copy with its own settings, cache and key.
+- Set `CHERRY_DESKTOP_DATA_DIR` to run a test copy with its own settings, cache and key. `CHERRY_DESKTOP_NO_BROWSER` stops it opening your browser or the game; add `CHERRY_DESKTOP_LAUNCH=1` to let Play start the game anyway.
 - Start with `--dev` to allow a plain `http://` server on your network.
 - Please test against your own copy of the site, not the live one.
 
@@ -266,4 +288,4 @@ Go and [Wails](https://wails.io), with Svelte and TypeScript for the window.
 
 IBM Plex Sans and Bricolage Grotesque, under the SIL Open Font License (see `frontend/public/fonts`).
 
-Not affiliated with KovaaK's, Steam or the makers of the Viscose Benchmarks.
+Not affiliated with KovaaK's, Steam or the makers of the Viscose, Voltaic and Jade Palace benchmarks.

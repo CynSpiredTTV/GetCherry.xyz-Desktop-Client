@@ -1,10 +1,10 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (shared/activity.js), commit 9eb7997. Do not edit here: copy it again.
+// Copied unchanged from the Cherry site (shared/activity.js), multi-benchmark build, uncommitted. Do not edit here: copy it again.
 // What a training history looks like day by day: the thread of sessions, per-session highlights, recent events.
 // Shared by the tracker in the browser and by the server (Community, profiles), so both tell the same story from the same runs.
 // env is the engine's { B, runs, settings, focus, practice }; notes is optional and only ever passed for your own tracker.
 import { bestsOf, computeRanks, pointsOf, rankInfo } from './ranks.js';
-import { buildSession, sessionDates, addDays, diffDays, defaultKind } from './engine.js';
+import { buildSession, sessionDates, addDays, diffDays, walker } from './engine.js';
 
 // seed: results from an earlier makeActivity to start from (the browser passes past days along when only today changed).
 export function makeActivity(env, today, notes = {}, seed = null) {
@@ -26,12 +26,12 @@ export function makeActivity(env, today, notes = {}, seed = null) {
       const first = dates()[0] && dates()[0] < today ? dates()[0] : today;
       const out = [];
       let n = 0;
+      const step = walker(B, env.settings); // the same types buildSession would give, without building the sessions
       for (let d = first; d <= today; d = addDays(d, 1)) {
-        // The counter matches sessionNo here, so this is the same type buildSession (kindFor) would give, without building the session.
-        if (ds.has(d) || d === today) { n++; out.push({ date: d, n, kind: (env.settings?.kinds || {})[d] || defaultKind(n), state: d === today ? 'today' : 'past' }); }
+        if (ds.has(d) || d === today) { n++; out.push({ date: d, n, kind: step(d).kind, state: d === today ? 'today' : 'past' }); }
         else out.push({ date: d, rest: true });
       }
-      for (let i = 1; i <= planned; i++) out.push({ date: addDays(today, i), n: n + i, kind: (env.settings?.kinds || {})[addDays(today, i)] || defaultKind(n + i), state: 'plan' });
+      for (let i = 1; i <= planned; i++) out.push({ date: addDays(today, i), n: n + i, kind: step(addDays(today, i)).kind, state: 'plan' });
       return out;
     });
   }

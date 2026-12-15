@@ -10,6 +10,8 @@ export function ArmTask(arg1:string,arg2:string,arg3:string):Promise<string>;
 
 export function Avatar():Promise<string>;
 
+export function BenchPlans(arg1:string):Promise<jsontext.Value>;
+
 export function Benchmarks():Promise<core.Catalog>;
 
 export function BrowseFolder():Promise<string>;
@@ -78,7 +80,11 @@ export function SendAll():Promise<string>;
 
 export function SendNow(arg1:string):Promise<string>;
 
+export function SetAutoRotate(arg1:boolean):Promise<string>;
+
 export function SetAutostart(arg1:boolean):Promise<string>;
+
+export function SetBench(arg1:string):Promise<string>;
 
 export function SetCustom(arg1:string,arg2:Array<core.CustomItem>):Promise<string>;
 
@@ -119,5 +125,9 @@ export function StopAuto():Promise<string>;
 export function StopImport():Promise<string>;
 
 export function Summary(arg1:number):Promise<core.Doc>;
+
+export function SwapPlan(arg1:string,arg2:string):Promise<core.Swapped>;
+
+export function SwitchAndSend(arg1:string):Promise<string>;
 
 export function Undo(arg1:string):Promise<string>;

@@ -1,0 +1,234 @@
+{
+ "bench": "voltaic_intermediate",
+ "benches": [
+  {
+   "key": "easier",
+   "label": "Easier",
+   "title": "Viscose Easier",
+   "family": "viscose",
+   "family_label": "Viscose",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "medium",
+   "label": "Medium",
+   "title": "Viscose Medium",
+   "family": "viscose",
+   "family_label": "Viscose",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "hard",
+   "label": "Hard",
+   "title": "Viscose Hard",
+   "family": "viscose",
+   "family_label": "Viscose",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "voltaic_novice",
+   "label": "Novice",
+   "title": "Voltaic Novice",
+   "family": "voltaic",
+   "family_label": "Voltaic",
+   "listed": false,
+   "plans": [
+    {
+     "key": "cherry",
+     "label": "Cherry's splits",
+     "note": ""
+    },
+    {
+     "key": "vdim_entry",
+     "label": "VDIM Entry",
+     "note": "For unranked players up to Bronze."
+    },
+    {
+     "key": "vdim_novice",
+     "label": "VDIM Novice",
+     "note": "For players from Bronze Complete up to Gold."
+    }
+   ],
+   "plan": "cherry"
+  },
+  {
+   "key": "voltaic_intermediate",
+   "label": "Intermediate",
+   "title": "Voltaic Intermediate",
+   "family": "voltaic",
+   "family_label": "Voltaic",
+   "listed": true,
+   "plans": [
+    {
+     "key": "cherry",
+     "label": "Cherry's splits",
+     "note": ""
+    },
+    {
+     "key": "vdim_adept",
+     "label": "VDIM Adept",
+     "note": "For players from Gold Complete up to Diamond."
+    },
+    {
+     "key": "vdim_intermediate",
+     "label": "VDIM Intermediate",
+     "note": "For players from Diamond Complete up to Master."
+    }
+   ],
+   "plan": "vdim_intermediate"
+  },
+  {
+   "key": "voltaic_advanced",
+   "label": "Advanced",
+   "title": "Voltaic Advanced",
+   "family": "voltaic",
+   "family_label": "Voltaic",
+   "listed": false,
+   "plans": [
+    {
+     "key": "cherry",
+     "label": "Cherry's splits",
+     "note": ""
+    },
+    {
+     "key": "vdim_advanced",
+     "label": "VDIM Advanced",
+     "note": "For players from Master Complete up to Nova."
+    },
+    {
+     "key": "vdim_elite",
+     "label": "VDIM Elite",
+     "note": "For players aspiring to get Astra or higher."
+    }
+   ],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeair_fundamentals",
+   "label": "Fundamentals",
+   "title": "Jade Palace Air Fundamentals",
+   "family": "jadeair",
+   "family_label": "Jade Palace Air",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeair_easy",
+   "label": "Easy",
+   "title": "Jade Palace Air Easy",
+   "family": "jadeair",
+   "family_label": "Jade Palace Air",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeair_hard",
+   "label": "Hard",
+   "title": "Jade Palace Air Hard",
+   "family": "jadeair",
+   "family_label": "Jade Palace Air",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadedynamic_fundamentals",
+   "label": "Fundamentals",
+   "title": "Jade Palace Dynamic Fundamentals",
+   "family": "jadedynamic",
+   "family_label": "Jade Palace Dynamic",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadedynamic_easy",
+   "label": "Easy",
+   "title": "Jade Palace Dynamic Easy",
+   "family": "jadedynamic",
+   "family_label": "Jade Palace Dynamic",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadedynamic_hard",
+   "label": "Hard",
+   "title": "Jade Palace Dynamic Hard",
+   "family": "jadedynamic",
+   "family_label": "Jade Palace Dynamic",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeground_fundamentals",
+   "label": "Fundamentals",
+   "title": "Jade Palace Ground Fundamentals",
+   "family": "jadeground",
+   "family_label": "Jade Palace Ground",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeground_easy",
+   "label": "Easy",
+   "title": "Jade Palace Ground Easy",
+   "family": "jadeground",
+   "family_label": "Jade Palace Ground",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeground_hard",
+   "label": "Hard",
+   "title": "Jade Palace Ground Hard",
+   "family": "jadeground",
+   "family_label": "Jade Palace Ground",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeprecise_fundamentals",
+   "label": "Fundamentals",
+   "title": "Jade Palace Precise Fundamentals",
+   "family": "jadeprecise",
+   "family_label": "Jade Palace Precise",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeprecise_easy",
+   "label": "Easy",
+   "title": "Jade Palace Precise Easy",
+   "family": "jadeprecise",
+   "family_label": "Jade Palace Precise",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  },
+  {
+   "key": "jadeprecise_hard",
+   "label": "Hard",
+   "title": "Jade Palace Precise Hard",
+   "family": "jadeprecise",
+   "family_label": "Jade Palace Precise",
+   "listed": false,
+   "plans": [],
+   "plan": "cherry"
+  }
+ ],
+ "rev": 22
+}

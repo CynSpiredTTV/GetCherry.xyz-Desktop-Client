@@ -1,4 +1,4 @@
-/* The website's ladder styles (public/css/site.css, commit 9eb7997), kept inside .site so they leave the rest of
+/* The website's ladder styles (public/css/site.css, multi-benchmark build, uncommitted), kept inside .site so they leave the rest of
    the app alone. The rules under "the app" at the end are the only ones that are not the site's. */
 
 /* the share image is drawn with the site's font names */
@@ -67,8 +67,13 @@
   .brow .info b { color: var(--ink-2); font-weight: 600; }
   .brow .info .good, .brow .info b.good { color: var(--good); }
   .brow .info .close, .brow .info .close b { color: var(--accent); }
+  .brow .info .ahead { color: var(--good); }
+  .brow .info .behind { color: var(--ink-2); }
   .brow.plan .nm::after { content: "in today's plan"; margin-left: 8px; font-size: 11px; font-weight: 500; color: var(--cherry-ink); border: 1px solid #e0314b55; border-radius: 99px; padding: 1px 7px; vertical-align: 2px; }
   .bbar { min-width: 0; }
+  .bmine { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: var(--g); height: 5px; margin-bottom: 4px; }
+  .bmine span { position: relative; overflow: hidden; border-radius: 2px; background: #ffffff0f; }
+  .bmine i { position: absolute; top: 0; bottom: 0; left: 0; background: var(--c); }
   .btags { position: relative; height: 19px; margin-bottom: 2px; }
   .btag { position: absolute; top: 0; transform: translateX(-50%); font-size: 11px; line-height: 1; font-weight: 600; padding: 3px 6px; border-radius: 4px; white-space: nowrap; color: var(--d); background: color-mix(in srgb, var(--d) 20%, var(--bg-2)); border: 1px solid color-mix(in srgb, var(--d) 60%, transparent); font-variant-numeric: tabular-nums; }
   /* the pills: a reached or started rank gets a dark base under its fill; one still ahead is just its number */

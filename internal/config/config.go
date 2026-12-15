@@ -50,6 +50,7 @@ type Config struct {
 	Toasts         bool   `json:"toasts"`
 	Autostart      bool   `json:"autostart"`
 	SendStats      bool   `json:"send_stats"`
+	AutoRotate     bool   `json:"auto_rotate"` // Play Auto rotates between a group's scenarios like the website; off plays each scenario's runs together
 	// the sensitivity to use on a scenario, as the player writes it; by scenario id, on this PC only
 	ScenarioSens  map[string]string `json:"scenario_sens,omitempty"`
 	ScenarioCache *ScenarioCache    `json:"scenario_cache,omitempty"`

@@ -113,15 +113,9 @@ func (c *Core) handleRun(gen int, run kovaak.Run) {
 		c.o.Log.Info("file %q: %s score %v, skipped", run.File, run.Scenario, run.Score)
 		c.add(l)
 	case names != nil && !contains(names, run.Scenario):
-		l.status, l.note = stQuiet, "Not in Viscose "+label+", not sent"
-		c.o.Log.Info("file %q: %s score %v, not in Viscose %s", run.File, run.Scenario, run.Score, label)
-		c.add(l)
-		if key := strings.ToLower(run.Scenario); !c.toldNotViscose[key] {
-			c.toldNotViscose[key] = true
-			c.toast(run.Scenario + " isn't part of Viscose " + label + ", so it wasn't sent.")
-		}
+		c.notHere(l, run, label)
 	default:
-		l.body = api.RunBody{Scenario: run.Scenario, Score: run.Score, PlayedAt: run.PlayedAt, ExtID: run.ExtID, Day: "auto"}
+		l.body = api.RunBody{Scenario: run.Scenario, Score: run.Score, PlayedAt: run.PlayedAt, ExtID: run.ExtID, Day: "auto", Bench: c.benchOfRun()}
 		if c.cfg.SendStats {
 			l.body.Stats = run.Stats
 		}
@@ -134,6 +128,43 @@ func (c *Core) handleRun(gen int, run kovaak.Run) {
 			c.o.Log.Info("file %q: %s score %v, queued", run.File, run.Scenario, run.Score)
 			c.enqueue(l)
 		}
+	}
+}
+
+// notHere handles a run whose scenario is not in the benchmark being trained. If another benchmark has it, the
+// line offers to switch there and send; the app never switches by itself. It needs c.mu held.
+func (c *Core) notHere(l *line, run kovaak.Run, label string) {
+	l.status = stQuiet
+	where := "Viscose " + label
+	if c.multi {
+		where = c.benchTitle(c.bench())
+		if m, ok := c.target(run.Scenario); ok && m.Bench != c.bench() {
+			other := c.benchTitle(m.Bench)
+			l.note = "From " + other + ", not sent"
+			l.switchTo = m.Bench
+			l.body = api.RunBody{Scenario: run.Scenario, Score: run.Score, PlayedAt: run.PlayedAt, ExtID: run.ExtID, Day: "auto", Bench: m.Bench}
+			if c.cfg.SendStats {
+				l.body.Stats = run.Stats
+			}
+			c.o.Log.Info("file %q: %s score %v, from %s while training on %s", run.File, run.Scenario, run.Score, other, where)
+			c.add(l)
+			c.tellOtherBench(run.Scenario, "is from "+other+", not "+where+". It wasn't sent. You can switch and send it from the app.")
+			return
+		}
+		l.note = "Not in " + where + ", not sent"
+	} else {
+		l.note = "Not in " + where + ", not sent"
+	}
+	c.o.Log.Info("file %q: %s score %v, not in %s", run.File, run.Scenario, run.Score, where)
+	c.add(l)
+	c.tellOtherBench(run.Scenario, "isn't part of "+where+", so it wasn't sent.")
+}
+
+// tellOtherBench says it once for each scenario.
+func (c *Core) tellOtherBench(scenario, text string) {
+	if key := strings.ToLower(scenario); !c.toldNotViscose[key] {
+		c.toldNotViscose[key] = true
+		c.toast(scenario + " " + text)
 	}
 }
 
@@ -512,13 +543,18 @@ func (c *Core) sendFailed(body api.RunBody, e *api.Error) {
 	case api.KindBug:
 		c.o.Log.Error("bug: the server rejected this request: %+v: %v", body, e)
 		refused("Not sent: "+e.Message, retryNone)
-	case api.KindNotViscose:
-		refused("Not in Viscose", retryNone)
+	case api.KindNotViscose, api.KindUnknownScenario:
+		refused("Not in "+c.benchTitle(c.bench()), retryNone)
 		c.lineFor(body).status = stQuiet
 		c.stateDue = now
 	case api.KindOtherBench:
-		_, mine, _ := c.scenarios()
-		refused(fmt.Sprintf("Not sent: this scenario is from Viscose %s and you are training on %s.", title(e.Bench), mine), retrySame)
+		mine := c.benchTitle(c.bench())
+		other := c.benchTitle(e.Bench)
+		refused(fmt.Sprintf("Not sent: this scenario is from %s and you are training on %s.", other, mine), retrySame)
+		if _, ok := c.data.Benchmarks[e.Bench]; ok && c.multi {
+			l := c.lineFor(body)
+			l.switchTo = e.Bench
+		}
 		announce()
 		c.stateDue = now
 	case api.KindRefused:

@@ -1,0 +1,3015 @@
+{
+ "bench": "voltaic_novice",
+ "plans": [
+  {
+   "key": "vdim_entry",
+   "label": "VDIM Entry",
+   "note": "For unranked players up to Bronze.",
+   "routines": [
+    {
+     "key": "C1",
+     "name": "Clicking I",
+     "color": "#c79be8",
+     "minutes": 80,
+     "code": "KovaaKsBobbingFlankedFlashbang",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-rawmousecontrol-reload-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w2ts-horizontal",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w2ts-vertical",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-1w2ts-perfected-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-reflex-flick-very-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-quadpulse-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-novice-s5-pokeball",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-entry-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-1w4ts-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-pokeball-frenzy-auto-wide-wall-4-targets",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w2ts-horizontal-wide",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-1w2ts-pasu-perfected-goated-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-aimerz-week-5-static-switching-30-larger",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-widepulse-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-novice-s5-pokeball",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-entry-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-ww5t-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-floatswitch-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-floating-heads-timing-entry-3-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-floating-heads-timing-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-skyshot-valorant-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-floatpoke-entry-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-floating-heads-entry-s5-3-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-floating-heads-entry-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-floating-heads-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-floating-heads-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "C2",
+     "name": "Clicking II",
+     "color": "#b184d6",
+     "minutes": 75,
+     "code": "KovaaKsBombingFlawlessChallenge",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-tamspeed-2bps",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-cat-purrclick-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-psalm-click-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-toonsclick-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-remclick-easy",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-pasuts-entry-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-pasu-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-pasu-entry-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-pasu-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-pasu-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-leapcorn-pure-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-bounceshot-novice-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-curveshot-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-poptrack-entry-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popswitch-entry-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popcorn-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popcorn-entry-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popcorn-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-popcorn-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-vpp-adjustswitch-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-cg-adjust-click-micro-2t-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-dev1t-static-click-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-star-clicking-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogswitch-entry-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogtagon-entry-s5-2-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogtagon-entry-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogtagon-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-frogtagon-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T1",
+     "name": "Tracking I",
+     "color": "#6fd0b0",
+     "minutes": 75,
+     "code": "KovaaKsBoomstickingFlawlessWall",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-syw-smooth-your-wrist-truly-fixed-easy",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-centering-ii-180-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-wide-angle-tracking-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-smooth-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-smoothsphere-initiate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-smoothbot-pauer-glider-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-snake-track-entry-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-snake-track-entry-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-snake-track-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-snake-track-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-smooth-your-vertical-altered-pov-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-b180ti-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-bouncesphere-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-curveswitch-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-pgt-entry-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-entry-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-entry-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-entry-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-entry-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-pgt-novice-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-cat-purrtrack-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-control-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-controlsphere-platinum",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-cloverrawcontrol-jumbo",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-silo-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-raw-control-entry-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-raw-control-entry-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-raw-control-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-raw-control-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T2",
+     "name": "Tracking II",
+     "color": "#57b898",
+     "minutes": 79,
+     "code": "KovaaKsBottingFlyNerf",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-midrange-long-strafes-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-midrange-short-strafes-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-closerange-long-strafes-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-closerange-short-strafes-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-prediction-cancelling-midrange-i-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-trackstop-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-mfsi-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-entry-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-entry-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-entry-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-entry-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-entry-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-ground-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-precisesphere-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-fuglaaxyz-voltaic-no-blinks-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-controlsphere-blink-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlsphere-entry-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlsphere-entry-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlsphere-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-controlsphere-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-long-strafes-far-entry-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-short-strafes-far-entry-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-long-strafes-close-entry-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-short-strafes-close-entry-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-ufo-entry-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vert-reactive-fixed-initiate",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-entry-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-entry-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-entry-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-entry-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-entry-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-aether-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S1",
+     "name": "Switching I",
+     "color": "#7fb4e8",
+     "minutes": 77,
+     "code": "KovaaKsBouncingForestgreenExitfragger",
+     "stages": [
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-speedswitch-90-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-speedswitch-180-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-pokevox-entry",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-staticswitchingvox",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-aimerz-week-5-static-switching-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-dotts-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-entry-s5-evasive",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-novice-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-dotts-novice-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-waldots-entry",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-patcircleswitch-v2-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-skyts-novice-varied",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-skyts-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-swayts-entry",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-entry-s5-static",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-novice-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-eddiets-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-popswitch-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-bouncets-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-trippez-smooth-switching-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-penta-bounce-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-penta-bounce-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S2",
+     "name": "Switching II",
+     "color": "#659bd0",
+     "minutes": 72,
+     "code": "KovaaKsBuffingFraggedCallout",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-cg-adjust-switch-micro-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-angleswitch-micro-valorant-entry",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vpp-adjustswitch-entry",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-aimerz-cheats-easy-s1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-whispherets-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-flyts-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-flyts-novice-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-flyts-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-flyts-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-cat-purrswitch-entry",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-toonsts-entry",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-fuglaaxyz-ts-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-smooth-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-control-entry",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-domiswitch-easy",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-controlswitch-entry",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlts-entry-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlts-novice-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlts-novice-s5-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-controlts-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vdim_novice",
+   "label": "VDIM Novice",
+   "note": "For players from Bronze Complete up to Gold.",
+   "routines": [
+    {
+     "key": "C1",
+     "name": "Clicking I",
+     "color": "#c79be8",
+     "minutes": 80,
+     "code": "KovaaKsCarryingGodlikeDink",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-rawmousecontrol-reload",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w2ts-horizontal",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w2ts-vertical",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-1w2ts-perfected-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-reflex-flick-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-quadpulse-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-novice-s5-pokeball-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-novice-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-1w4ts-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-1w4ts-novice-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-1w2ts-horizontal-wide",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-1w2ts-pasu-perfected-goated-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-aimerz-week-5-static-switching",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-widepulse-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-novice-s5-pokeball-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-novice-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-ww5t-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-ww5t-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-floatswitch-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-floating-heads-timing-novice-3-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-floating-heads-timing-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-skyshot-valorant-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-floatpoke-novice-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-floating-heads-novice-s5-3-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-floating-heads-novice-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-floating-heads-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-floating-heads-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "C2",
+     "name": "Clicking II",
+     "color": "#b184d6",
+     "minutes": 75,
+     "code": "KovaaKsChallengingGoldenochreBattlepass",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-tamspeed-2bps",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-cat-purrclick-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-psalm-click-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-toonsclick-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-remclick",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-pasuts-novice-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-pasu-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-pasu-novice-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-pasu-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-pasu-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-leapcorn-pure-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-bounceshot-novice-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-curveshot-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-poptrack-novice-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popswitch-novice-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popcorn-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popcorn-novice-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-popcorn-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-popcorn-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-vpp-adjustswitch-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-cg-adjust-click-micro-2t-easy-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-dev1t-static-click-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-star-clicking-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogswitch-novice-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogtagon-novice-s5-2-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogtagon-novice-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-frogtagon-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-frogtagon-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T1",
+     "name": "Tracking I",
+     "color": "#6fd0b0",
+     "minutes": 75,
+     "code": "KovaaKsChatfraggingGoldenochreRank",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-syw-smooth-your-wrist-truly-fixed-easy",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-centering-ii-180-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-wide-angle-tracking-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-smooth-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-smoothsphere-diamond",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-smoothbot-pauer-glider-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-snake-track-novice-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-snake-track-novice-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-snake-track-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-snake-track-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-smooth-your-vertical-altered-pov-easy-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-b180ti-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-bouncesphere-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-curveswitch-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-pgt-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-pgt-novice-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-cat-purrtrack-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-control-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-controlsphere-diamond",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-cloverrawcontrol-big",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-silo-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-raw-control-novice-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-raw-control-novice-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-raw-control-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-raw-control-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T2",
+     "name": "Tracking II",
+     "color": "#57b898",
+     "minutes": 79,
+     "code": "KovaaKsChattingGoldenrodGulag",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-midrange-long-strafes-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-midrange-short-strafes-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-closerange-long-strafes-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-closerange-short-strafes-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-prediction-cancelling-midrange-i-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-trackstop-gold",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-mfsi-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-ground-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-ground-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-precisesphere-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-fuglaaxyz-voltaic-easy-no-blinks",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-controlsphere-blink-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlsphere-novice-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlsphere-novice-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlsphere-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-controlsphere-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-long-strafes-far-novice-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-short-strafes-far-novice-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-long-strafes-close-novice-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-short-strafes-close-novice-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-air-ufo-novice-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vert-reactive-fixed-easy",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-aether-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-aether-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S1",
+     "name": "Switching I",
+     "color": "#7fb4e8",
+     "minutes": 77,
+     "code": "KovaaKsCheatingGoodContracts",
+     "stages": [
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-speedswitch-90-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-speedswitch-180-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-pokevox-novice",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-staticswitchingvox-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-aimerz-week-5-static-switching",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-dotts-30-larger",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-novice-s5-evasive",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-novice-s5-regen-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-dotts-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-dotts-novice-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-waldots-novice",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-patcircleswitch-v2-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-skyts-novice-varied",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-skyts-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-swayts-novice",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-novice-s5-static",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-novice-s5-regen-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-eddiets-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-eddiets-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-popswitch-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-bouncets-novice-lg56",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-trippez-smooth-switching-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-penta-bounce-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S2",
+     "name": "Switching II",
+     "color": "#659bd0",
+     "minutes": 72,
+     "code": "KovaaKsChokingGooshedAimbot",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-cg-adjust-switch-micro-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vt-angleswitch-micro-valorant-novice",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-vpp-adjustswitch-novice",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-aimerz-cheats-easy-s1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_novice/x-whispherets-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-flyts-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-flyts-novice-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-flyts-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-flyts-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-cat-purrswitch-novice",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-toonsts-novice",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-fuglaaxyz-ts-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-driftts-novice-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-smooth-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-tamtargetswitch-control-novice",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-domiswitch-easy",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_novice/x-controlswitch-novice",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlts-novice-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlts-novice-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/x-vt-controlts-novice-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_novice/vt-controlts-novice-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "id": "voltaic_novice/x-rawmousecontrol-reload-easy",
+   "name": "RawMouseControl Reload Easy"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w2ts-horizontal",
+   "name": "VT 1w2ts Horizontal"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w2ts-vertical",
+   "name": "VT 1w2ts Vertical"
+  },
+  {
+   "id": "voltaic_novice/x-1w2ts-perfected-30-larger",
+   "name": "1w2ts Perfected 30% Larger"
+  },
+  {
+   "id": "voltaic_novice/x-reflex-flick-very-easy",
+   "name": "Reflex Flick - Very Easy"
+  },
+  {
+   "id": "voltaic_novice/x-vt-quadpulse-entry",
+   "name": "VT Quadpulse Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-novice-s5-pokeball",
+   "name": "VT 1w4ts Novice S5 Pokeball"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-entry-s5-clusters",
+   "name": "VT 1w4ts Entry S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-entry-s5-speed",
+   "name": "VT 1w4ts Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-novice-s5-small",
+   "name": "VT 1w4ts Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-pokeball-frenzy-auto-wide-wall-4-targets",
+   "name": "Pokeball Frenzy Auto Wide Wall 4 Targets"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w2ts-horizontal-wide",
+   "name": "VT 1w2ts Horizontal Wide"
+  },
+  {
+   "id": "voltaic_novice/x-1w2ts-pasu-perfected-goated-entry",
+   "name": "1w2ts Pasu Perfected Goated Entry"
+  },
+  {
+   "id": "voltaic_novice/x-aimerz-week-5-static-switching-30-larger",
+   "name": "Aimerz+ Week #5 - Static Switching 30% Larger"
+  },
+  {
+   "id": "voltaic_novice/x-vt-widepulse-entry",
+   "name": "VT Widepulse Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-novice-s5-pokeball",
+   "name": "VT ww5t Novice S5 Pokeball"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-entry-s5-clusters",
+   "name": "VT ww5t Entry S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-entry-s5-speed",
+   "name": "VT ww5t Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-novice-s5-small",
+   "name": "VT ww5t Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-floatswitch-entry",
+   "name": "Floatswitch Entry"
+  },
+  {
+   "id": "voltaic_novice/x-floating-heads-timing-entry-3-click",
+   "name": "Floating Heads Timing Entry 3-Click"
+  },
+  {
+   "id": "voltaic_novice/x-floating-heads-timing-entry",
+   "name": "Floating Heads Timing Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-skyshot-valorant-entry",
+   "name": "VT Skyshot Valorant Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floatpoke-entry-s5",
+   "name": "VT Floatpoke Entry S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floating-heads-entry-s5-3-targets",
+   "name": "VT Floating Heads Entry S5 3 Targets"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floating-heads-entry-s5-clusters",
+   "name": "VT Floating Heads Entry S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floating-heads-novice-s5-small",
+   "name": "VT Floating Heads Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-tamspeed-2bps",
+   "name": "Tamspeed 2bps"
+  },
+  {
+   "id": "voltaic_novice/x-cat-purrclick-entry",
+   "name": "cAt purrClick Entry"
+  },
+  {
+   "id": "voltaic_novice/x-psalm-click-easy",
+   "name": "Psalm Click Easy"
+  },
+  {
+   "id": "voltaic_novice/x-toonsclick-entry",
+   "name": "ToonsClick Entry"
+  },
+  {
+   "id": "voltaic_novice/x-remclick-easy",
+   "name": "remClick - Easy"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasuts-entry-s5",
+   "name": "VT PasuTS Entry S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasu-entry-s5-speed",
+   "name": "VT Pasu Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasu-entry-s5-multi",
+   "name": "VT Pasu Entry S5 Multi"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasu-novice-s5-small",
+   "name": "VT Pasu Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-leapcorn-pure-easy",
+   "name": "Leapcorn Pure Easy"
+  },
+  {
+   "id": "voltaic_novice/x-vt-bounceshot-novice-lg56",
+   "name": "VT Bounceshot Novice LG56"
+  },
+  {
+   "id": "voltaic_novice/x-vt-curveshot-entry",
+   "name": "VT Curveshot Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-poptrack-entry-s5",
+   "name": "VT Poptrack Entry S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popswitch-entry-s5",
+   "name": "VT Popswitch Entry S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popcorn-entry-s5-speed",
+   "name": "VT Popcorn Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popcorn-entry-s5-multi",
+   "name": "VT Popcorn Entry S5 Multi"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popcorn-novice-s5-small",
+   "name": "VT Popcorn Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-vpp-adjustswitch-entry",
+   "name": "VPP AdjustSwitch Entry"
+  },
+  {
+   "id": "voltaic_novice/x-cg-adjust-click-micro-2t-easy",
+   "name": "CG Adjust Click Micro 2T Easy"
+  },
+  {
+   "id": "voltaic_novice/x-dev1t-static-click-easy",
+   "name": "dev1T Static Click Easy"
+  },
+  {
+   "id": "voltaic_novice/x-star-clicking-entry",
+   "name": "Star Clicking Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogswitch-entry-s5",
+   "name": "VT Frogswitch Entry S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogtagon-entry-s5-2-targets",
+   "name": "VT Frogtagon Entry S5 2 Targets"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogtagon-entry-s5-clusters",
+   "name": "VT Frogtagon Entry S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogtagon-novice-s5-small",
+   "name": "VT Frogtagon Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-syw-smooth-your-wrist-truly-fixed-easy",
+   "name": "SYW (Smooth Your Wrist) Truly FIXED Easy"
+  },
+  {
+   "id": "voltaic_novice/x-centering-ii-180-entry",
+   "name": "Centering II 180 Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-wide-angle-tracking-entry",
+   "name": "VT Wide Angle Tracking Entry"
+  },
+  {
+   "id": "voltaic_novice/x-tamtargetswitch-smooth-entry",
+   "name": "tamTargetSwitch Smooth Entry"
+  },
+  {
+   "id": "voltaic_novice/x-smoothsphere-initiate",
+   "name": "Smoothsphere Initiate"
+  },
+  {
+   "id": "voltaic_novice/x-smoothbot-pauer-glider-entry",
+   "name": "Smoothbot Pauer Glider Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-snake-track-entry-s5-precision-focus",
+   "name": "VT Snake Track Entry S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-snake-track-entry-s5-reactive-focus",
+   "name": "VT Snake Track Entry S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-snake-track-novice-s5-small",
+   "name": "VT Snake Track Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-smooth-your-vertical-altered-pov-entry",
+   "name": "Smooth Your Vertical Altered POV Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-b180ti-entry",
+   "name": "VT B180TI Entry"
+  },
+  {
+   "id": "voltaic_novice/x-bouncesphere-entry",
+   "name": "BounceSphere Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-curveswitch-entry",
+   "name": "VT Curveswitch Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-entry-s5-precision-focus",
+   "name": "VT PGT Entry S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-entry-s5-bot-1",
+   "name": "VT PGT Entry S5 Bot 1"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-entry-s5-bot-2",
+   "name": "VT PGT Entry S5 Bot 2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-entry-s5-bot-3",
+   "name": "VT PGT Entry S5 Bot 3"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-entry-s5-reactive-focus",
+   "name": "VT PGT Entry S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-small",
+   "name": "VT PGT Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-cat-purrtrack-entry",
+   "name": "cAt purrTrack Entry"
+  },
+  {
+   "id": "voltaic_novice/x-tamtargetswitch-control-entry",
+   "name": "tamTargetSwitch Control Entry"
+  },
+  {
+   "id": "voltaic_novice/x-controlsphere-platinum",
+   "name": "Controlsphere Platinum"
+  },
+  {
+   "id": "voltaic_novice/x-cloverrawcontrol-jumbo",
+   "name": "cloverRawControl Jumbo"
+  },
+  {
+   "id": "voltaic_novice/x-silo-entry",
+   "name": "Silo Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-raw-control-entry-s5-precision-focus",
+   "name": "VT Raw Control Entry S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-raw-control-entry-s5-reactive-focus",
+   "name": "VT Raw Control Entry S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-raw-control-novice-s5-small",
+   "name": "VT Raw Control Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-midrange-long-strafes-entry",
+   "name": "VT Midrange Long Strafes Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-midrange-short-strafes-entry",
+   "name": "VT Midrange Short Strafes Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-closerange-long-strafes-entry",
+   "name": "VT Closerange Long Strafes Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-closerange-short-strafes-entry",
+   "name": "VT Closerange Short Strafes Entry"
+  },
+  {
+   "id": "voltaic_novice/x-prediction-cancelling-midrange-i-entry",
+   "name": "Prediction Cancelling - Midrange I Entry"
+  },
+  {
+   "id": "voltaic_novice/x-trackstop-novice",
+   "name": "Trackstop Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-mfsi-entry",
+   "name": "VT MFSI Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-entry-s5-precision-focus",
+   "name": "VT Ground Entry S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-entry-s5-bot-1",
+   "name": "VT Ground Entry S5 Bot 1"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-entry-s5-bot-2",
+   "name": "VT Ground Entry S5 Bot 2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-entry-s5-bot-3",
+   "name": "VT Ground Entry S5 Bot 3"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-entry-s5-reactive-focus",
+   "name": "VT Ground Entry S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-small",
+   "name": "VT Ground Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-precisesphere-entry",
+   "name": "PreciseSphere Entry"
+  },
+  {
+   "id": "voltaic_novice/x-fuglaaxyz-voltaic-no-blinks-entry",
+   "name": "FuglaaXYZ Voltaic No Blinks Entry"
+  },
+  {
+   "id": "voltaic_novice/x-controlsphere-blink-entry",
+   "name": "Controlsphere Blink Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlsphere-entry-s5-precision-focus",
+   "name": "VT Controlsphere Entry S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlsphere-entry-s5-reactive-focus",
+   "name": "VT Controlsphere Entry S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlsphere-novice-s5-small",
+   "name": "VT Controlsphere Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-long-strafes-far-entry-v2",
+   "name": "VT Air Long Strafes Far Entry v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-short-strafes-far-entry-v2",
+   "name": "VT Air Short Strafes Far Entry v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-long-strafes-close-entry-v2",
+   "name": "VT Air Long Strafes Close Entry v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-short-strafes-close-entry-v2",
+   "name": "VT Air Short Strafes Close Entry v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-ufo-entry-v2",
+   "name": "VT Air UFO Entry v2"
+  },
+  {
+   "id": "voltaic_novice/x-vert-reactive-fixed-initiate",
+   "name": "Vert Reactive Fixed Initiate"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-entry-s5-precision-focus",
+   "name": "VT Aether Entry S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-entry-s5-bot-1",
+   "name": "VT Aether Entry S5 Bot 1"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-entry-s5-bot-2",
+   "name": "VT Aether Entry S5 Bot 2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-entry-s5-bot-3",
+   "name": "VT Aether Entry S5 Bot 3"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-entry-s5-reactive-focus",
+   "name": "VT Aether Entry S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-small",
+   "name": "VT Aether Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-speedswitch-90-entry",
+   "name": "VT Speedswitch 90 Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-speedswitch-180-entry",
+   "name": "VT Speedswitch 180 Entry"
+  },
+  {
+   "id": "voltaic_novice/x-pokevox-entry",
+   "name": "Pokevox Entry"
+  },
+  {
+   "id": "voltaic_novice/x-staticswitchingvox",
+   "name": "StaticSwitchingVox"
+  },
+  {
+   "id": "voltaic_novice/x-dotts-entry",
+   "name": "DotTS Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-entry-s5-speed",
+   "name": "VT DotTS Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-entry-s5-evasive",
+   "name": "VT DotTS Entry S5 Evasive"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-novice-s5-regen",
+   "name": "VT DotTS Novice S5 Regen"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-novice-s5-small",
+   "name": "VT DotTS Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-waldots-entry",
+   "name": "waldoTS Entry"
+  },
+  {
+   "id": "voltaic_novice/x-patcircleswitch-v2-entry",
+   "name": "patCircleSwitch V2 Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-skyts-novice-varied",
+   "name": "VT skyTS Novice Varied"
+  },
+  {
+   "id": "voltaic_novice/x-vt-skyts-novice",
+   "name": "VT skyTS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-swayts-entry",
+   "name": "swayTS Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-entry-s5-speed",
+   "name": "VT EddieTS Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-entry-s5-static",
+   "name": "VT EddieTS Entry S5 Static"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-novice-s5-regen",
+   "name": "VT EddieTS Novice S5 Regen"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-novice-s5-small",
+   "name": "VT EddieTS Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-popswitch-entry",
+   "name": "Popswitch Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-bouncets-novice",
+   "name": "VT bounceTS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-trippez-smooth-switching-entry",
+   "name": "Trippez Smooth Switching Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-penta-bounce-entry-s5-speed",
+   "name": "VT Penta Bounce Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-smooth",
+   "name": "VT Penta Bounce Novice S5 Smooth"
+  },
+  {
+   "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-small",
+   "name": "VT Penta Bounce Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-cg-adjust-switch-micro-entry",
+   "name": "CG Adjust Switch Micro Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-angleswitch-micro-valorant-entry",
+   "name": "VT Angleswitch Micro Valorant Entry"
+  },
+  {
+   "id": "voltaic_novice/x-aimerz-cheats-easy-s1",
+   "name": "Aimerz+ cheaTS Easy S1"
+  },
+  {
+   "id": "voltaic_novice/x-whispherets-entry",
+   "name": "WhisphereTS Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-flyts-entry-s5-speed",
+   "name": "VT FlyTS Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-flyts-novice-s5-smooth",
+   "name": "VT FlyTS Novice S5 Smooth"
+  },
+  {
+   "id": "voltaic_novice/x-vt-flyts-novice-s5-small",
+   "name": "VT FlyTS Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-cat-purrswitch-entry",
+   "name": "cAt purrSwitch Entry"
+  },
+  {
+   "id": "voltaic_novice/x-toonsts-entry",
+   "name": "ToonsTS Entry"
+  },
+  {
+   "id": "voltaic_novice/x-fuglaaxyz-ts-entry",
+   "name": "FuglaaXYZ TS Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-entry-s5-speed",
+   "name": "VT DriftTS Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-novice-s5-smooth",
+   "name": "VT DriftTS Novice S5 Smooth"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-novice-s5-small",
+   "name": "VT DriftTS Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-novice-s5",
+   "name": "VT DriftTS Novice S5"
+  },
+  {
+   "id": "voltaic_novice/x-domiswitch-easy",
+   "name": "domiSwitch Easy"
+  },
+  {
+   "id": "voltaic_novice/x-controlswitch-entry",
+   "name": "Controlswitch Entry"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlts-entry-s5-speed",
+   "name": "VT ControlTS Entry S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlts-novice-s5-smooth",
+   "name": "VT ControlTS Novice S5 Smooth"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlts-novice-s5-small",
+   "name": "VT ControlTS Novice S5 Small"
+  },
+  {
+   "id": "voltaic_novice/x-rawmousecontrol-reload",
+   "name": "RawMouseControl Reload"
+  },
+  {
+   "id": "voltaic_novice/x-reflex-flick-easy",
+   "name": "Reflex Flick - Easy"
+  },
+  {
+   "id": "voltaic_novice/x-vt-quadpulse-novice",
+   "name": "VT Quadpulse Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-novice-s5-pokeball-small",
+   "name": "VT 1w4ts Novice S5 Pokeball Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-novice-s5-clusters",
+   "name": "VT 1w4ts Novice S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-novice-s5-speed",
+   "name": "VT 1w4ts Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-1w4ts-novice-s5-hard",
+   "name": "VT 1w4ts Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+   "name": "Pokeball Frenzy Auto Wide Wall 4 Targets Small"
+  },
+  {
+   "id": "voltaic_novice/x-1w2ts-pasu-perfected-goated-novice",
+   "name": "1w2ts Pasu Perfected Goated Novice"
+  },
+  {
+   "id": "voltaic_novice/x-aimerz-week-5-static-switching",
+   "name": "Aimerz+ Week #5 - Static Switching"
+  },
+  {
+   "id": "voltaic_novice/x-vt-widepulse-novice",
+   "name": "VT Widepulse Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-novice-s5-pokeball-small",
+   "name": "VT ww5t Novice S5 Pokeball Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-novice-s5-clusters",
+   "name": "VT ww5t Novice S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-novice-s5-speed",
+   "name": "VT ww5t Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ww5t-novice-s5-hard",
+   "name": "VT ww5t Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-floatswitch-novice",
+   "name": "Floatswitch Novice"
+  },
+  {
+   "id": "voltaic_novice/x-floating-heads-timing-novice-3-click",
+   "name": "Floating Heads Timing Novice 3-Click"
+  },
+  {
+   "id": "voltaic_novice/x-floating-heads-timing-novice",
+   "name": "Floating Heads Timing Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-skyshot-valorant-novice",
+   "name": "VT Skyshot Valorant Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floatpoke-novice-s5",
+   "name": "VT Floatpoke Novice S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floating-heads-novice-s5-3-targets",
+   "name": "VT Floating Heads Novice S5 3 Targets"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floating-heads-novice-s5-clusters",
+   "name": "VT Floating Heads Novice S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-floating-heads-novice-s5-hard",
+   "name": "VT Floating Heads Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-cat-purrclick-easy",
+   "name": "cAt purrClick Easy"
+  },
+  {
+   "id": "voltaic_novice/x-toonsclick-novice",
+   "name": "ToonsClick Novice"
+  },
+  {
+   "id": "voltaic_novice/x-remclick",
+   "name": "remClick"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasuts-novice-s5",
+   "name": "VT PasuTS Novice S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasu-novice-s5-speed",
+   "name": "VT Pasu Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasu-novice-s5-multi",
+   "name": "VT Pasu Novice S5 Multi"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pasu-novice-s5-hard",
+   "name": "VT Pasu Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-vt-curveshot-novice",
+   "name": "VT Curveshot Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-poptrack-novice-s5",
+   "name": "VT Poptrack Novice S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popswitch-novice-s5",
+   "name": "VT Popswitch Novice S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popcorn-novice-s5-speed",
+   "name": "VT Popcorn Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popcorn-novice-s5-multi",
+   "name": "VT Popcorn Novice S5 Multi"
+  },
+  {
+   "id": "voltaic_novice/x-vt-popcorn-novice-s5-hard",
+   "name": "VT Popcorn Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-vpp-adjustswitch-novice",
+   "name": "VPP AdjustSwitch Novice"
+  },
+  {
+   "id": "voltaic_novice/x-cg-adjust-click-micro-2t-easy-small",
+   "name": "CG Adjust Click Micro 2T Easy Small"
+  },
+  {
+   "id": "voltaic_novice/x-star-clicking-novice",
+   "name": "Star Clicking Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogswitch-novice-s5",
+   "name": "VT Frogswitch Novice S5"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogtagon-novice-s5-2-targets",
+   "name": "VT Frogtagon Novice S5 2 Targets"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogtagon-novice-s5-clusters",
+   "name": "VT Frogtagon Novice S5 Clusters"
+  },
+  {
+   "id": "voltaic_novice/x-vt-frogtagon-novice-s5-hard",
+   "name": "VT Frogtagon Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-centering-ii-180-novice",
+   "name": "Centering II 180 Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-wide-angle-tracking-novice",
+   "name": "VT Wide Angle Tracking Novice"
+  },
+  {
+   "id": "voltaic_novice/x-tamtargetswitch-smooth-novice",
+   "name": "tamTargetSwitch Smooth Novice"
+  },
+  {
+   "id": "voltaic_novice/x-smoothsphere-diamond",
+   "name": "Smoothsphere Diamond"
+  },
+  {
+   "id": "voltaic_novice/x-smoothbot-pauer-glider-novice",
+   "name": "Smoothbot Pauer Glider Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-snake-track-novice-s5-precision-focus",
+   "name": "VT Snake Track Novice S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-snake-track-novice-s5-reactive-focus",
+   "name": "VT Snake Track Novice S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-snake-track-novice-s5-hard",
+   "name": "VT Snake Track Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-smooth-your-vertical-altered-pov-easy-v2",
+   "name": "Smooth Your Vertical Altered POV Easy v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-b180ti-novice",
+   "name": "VT B180TI Novice"
+  },
+  {
+   "id": "voltaic_novice/x-bouncesphere-novice",
+   "name": "BounceSphere Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-curveswitch-novice",
+   "name": "VT Curveswitch Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-precision-focus",
+   "name": "VT PGT Novice S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-bot-1",
+   "name": "VT PGT Novice S5 Bot 1"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-bot-2",
+   "name": "VT PGT Novice S5 Bot 2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-bot-3",
+   "name": "VT PGT Novice S5 Bot 3"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-reactive-focus",
+   "name": "VT PGT Novice S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-pgt-novice-s5-hard",
+   "name": "VT PGT Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-cat-purrtrack-novice",
+   "name": "cAt purrTrack Novice"
+  },
+  {
+   "id": "voltaic_novice/x-tamtargetswitch-control-novice",
+   "name": "tamTargetSwitch Control Novice"
+  },
+  {
+   "id": "voltaic_novice/x-controlsphere-diamond",
+   "name": "Controlsphere Diamond"
+  },
+  {
+   "id": "voltaic_novice/x-cloverrawcontrol-big",
+   "name": "cloverRawControl Big"
+  },
+  {
+   "id": "voltaic_novice/x-silo-novice",
+   "name": "Silo Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-raw-control-novice-s5-precision-focus",
+   "name": "VT Raw Control Novice S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-raw-control-novice-s5-reactive-focus",
+   "name": "VT Raw Control Novice S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-raw-control-novice-s5-hard",
+   "name": "VT Raw Control Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-vt-midrange-long-strafes-novice",
+   "name": "VT Midrange Long Strafes Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-midrange-short-strafes-novice",
+   "name": "VT Midrange Short Strafes Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-closerange-long-strafes-novice",
+   "name": "VT Closerange Long Strafes Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-closerange-short-strafes-novice",
+   "name": "VT Closerange Short Strafes Novice"
+  },
+  {
+   "id": "voltaic_novice/x-prediction-cancelling-midrange-i-novice",
+   "name": "Prediction Cancelling - Midrange I Novice"
+  },
+  {
+   "id": "voltaic_novice/x-trackstop-gold",
+   "name": "Trackstop Gold"
+  },
+  {
+   "id": "voltaic_novice/x-vt-mfsi-novice",
+   "name": "VT MFSI Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-precision-focus",
+   "name": "VT Ground Novice S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-bot-1",
+   "name": "VT Ground Novice S5 Bot 1"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-bot-2",
+   "name": "VT Ground Novice S5 Bot 2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-bot-3",
+   "name": "VT Ground Novice S5 Bot 3"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-reactive-focus",
+   "name": "VT Ground Novice S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-ground-novice-s5-hard",
+   "name": "VT Ground Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-precisesphere-novice",
+   "name": "PreciseSphere Novice"
+  },
+  {
+   "id": "voltaic_novice/x-fuglaaxyz-voltaic-easy-no-blinks",
+   "name": "FuglaaXYZ Voltaic Easy No Blinks"
+  },
+  {
+   "id": "voltaic_novice/x-controlsphere-blink-novice",
+   "name": "Controlsphere Blink Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlsphere-novice-s5-precision-focus",
+   "name": "VT Controlsphere Novice S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlsphere-novice-s5-reactive-focus",
+   "name": "VT Controlsphere Novice S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlsphere-novice-s5-hard",
+   "name": "VT Controlsphere Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-long-strafes-far-novice-v2",
+   "name": "VT Air Long Strafes Far Novice v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-short-strafes-far-novice-v2",
+   "name": "VT Air Short Strafes Far Novice v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-long-strafes-close-novice-v2",
+   "name": "VT Air Long Strafes Close Novice v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-short-strafes-close-novice-v2",
+   "name": "VT Air Short Strafes Close Novice v2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-air-ufo-novice-v2",
+   "name": "VT Air UFO Novice v2"
+  },
+  {
+   "id": "voltaic_novice/x-vert-reactive-fixed-easy",
+   "name": "Vert Reactive Fixed Easy"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-precision-focus",
+   "name": "VT Aether Novice S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-bot-1",
+   "name": "VT Aether Novice S5 Bot 1"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-bot-2",
+   "name": "VT Aether Novice S5 Bot 2"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-bot-3",
+   "name": "VT Aether Novice S5 Bot 3"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-reactive-focus",
+   "name": "VT Aether Novice S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_novice/x-vt-aether-novice-s5-hard",
+   "name": "VT Aether Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-vt-speedswitch-90-novice",
+   "name": "VT Speedswitch 90 Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-speedswitch-180-novice",
+   "name": "VT Speedswitch 180 Novice"
+  },
+  {
+   "id": "voltaic_novice/x-pokevox-novice",
+   "name": "Pokevox Novice"
+  },
+  {
+   "id": "voltaic_novice/x-staticswitchingvox-small",
+   "name": "StaticSwitchingVox Small"
+  },
+  {
+   "id": "voltaic_novice/x-dotts-30-larger",
+   "name": "DotTS 30% Larger"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-novice-s5-speed",
+   "name": "VT DotTS Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-novice-s5-evasive",
+   "name": "VT DotTS Novice S5 Evasive"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-novice-s5-regen-small",
+   "name": "VT DotTS Novice S5 Regen Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-dotts-novice-s5-hard",
+   "name": "VT DotTS Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-waldots-novice",
+   "name": "waldoTS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-patcircleswitch-v2-novice",
+   "name": "patCircleSwitch V2 Novice"
+  },
+  {
+   "id": "voltaic_novice/x-swayts-novice",
+   "name": "swayTS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-novice-s5-speed",
+   "name": "VT EddieTS Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-novice-s5-static",
+   "name": "VT EddieTS Novice S5 Static"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-novice-s5-regen-small",
+   "name": "VT EddieTS Novice S5 Regen Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-eddiets-novice-s5-hard",
+   "name": "VT EddieTS Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-popswitch-novice",
+   "name": "Popswitch Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-bouncets-novice-lg56",
+   "name": "VT bounceTS Novice LG56"
+  },
+  {
+   "id": "voltaic_novice/x-trippez-smooth-switching-novice",
+   "name": "Trippez Smooth Switching Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-speed",
+   "name": "VT Penta Bounce Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-smooth-small",
+   "name": "VT Penta Bounce Novice S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-penta-bounce-novice-s5-hard",
+   "name": "VT Penta Bounce Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-cg-adjust-switch-micro-novice",
+   "name": "CG Adjust Switch Micro Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-angleswitch-micro-valorant-novice",
+   "name": "VT Angleswitch Micro Valorant Novice"
+  },
+  {
+   "id": "voltaic_novice/x-whispherets-novice",
+   "name": "WhisphereTS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-flyts-novice-s5-speed",
+   "name": "VT FlyTS Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-flyts-novice-s5-smooth-small",
+   "name": "VT FlyTS Novice S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-flyts-novice-s5-hard",
+   "name": "VT FlyTS Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-cat-purrswitch-novice",
+   "name": "cAt purrSwitch Novice"
+  },
+  {
+   "id": "voltaic_novice/x-toonsts-novice",
+   "name": "ToonsTS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-fuglaaxyz-ts-novice",
+   "name": "FuglaaXYZ TS Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-novice-s5-speed",
+   "name": "VT DriftTS Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-novice-s5-smooth-small",
+   "name": "VT DriftTS Novice S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-driftts-novice-s5-hard",
+   "name": "VT DriftTS Novice S5 Hard"
+  },
+  {
+   "id": "voltaic_novice/x-controlswitch-novice",
+   "name": "Controlswitch Novice"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlts-novice-s5-speed",
+   "name": "VT ControlTS Novice S5 Speed"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlts-novice-s5-smooth-small",
+   "name": "VT ControlTS Novice S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_novice/x-vt-controlts-novice-s5-hard",
+   "name": "VT ControlTS Novice S5 Hard"
+  }
+ ]
+}

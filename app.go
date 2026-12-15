@@ -138,6 +138,7 @@ func (a *App) SetSound(on bool) string       { return a.core.SetSound(on) }
 func (a *App) SetToasts(on bool) string      { return a.core.SetToasts(on) }
 func (a *App) SetAutostart(on bool) string   { return a.core.SetAutostart(on) }
 func (a *App) SetSendStats(on bool) string   { return a.core.SetSendStats(on) }
+func (a *App) SetAutoRotate(on bool) string  { return a.core.SetAutoRotate(on) }
 func (a *App) SetServer(url string) string   { return a.core.SetServer(url) }
 func (a *App) Pause() string                 { return a.core.Pause() }
 func (a *App) Resume() string                { return a.core.Resume() }
@@ -157,14 +158,18 @@ func (a *App) SetDay(choice string) string { return a.core.SetDay(choice) }
 func (a *App) ArmTask(key, scenario, label string) string {
 	return a.core.ArmTask(key, scenario, label)
 }
-func (a *App) DisarmTask() string                { return a.core.DisarmTask() }
-func (a *App) StartNewDay() string               { return a.core.StartNewDay() }
-func (a *App) SetTime(date string, m int) string { return a.core.SetTime(date, m) }
-func (a *App) Plan(date string) core.Doc         { return a.core.Plan(date) }
-func (a *App) Summary(days int) core.Doc         { return a.core.Summary(days) }
-func (a *App) Benchmarks() core.Catalog          { return a.core.Benchmarks() }
-func (a *App) Note(date string) string           { return a.core.Note(date) }
-func (a *App) SaveNote(date, text string) string { return a.core.SaveNote(date, text) }
+func (a *App) DisarmTask() string                    { return a.core.DisarmTask() }
+func (a *App) StartNewDay() string                   { return a.core.StartNewDay() }
+func (a *App) SetTime(date string, m int) string     { return a.core.SetTime(date, m) }
+func (a *App) Plan(date string) core.Doc             { return a.core.Plan(date) }
+func (a *App) Summary(days int) core.Doc             { return a.core.Summary(days) }
+func (a *App) Benchmarks() core.Catalog              { return a.core.Benchmarks() }
+func (a *App) BenchPlans(key string) json.RawMessage { return a.core.BenchPlans(key) }
+func (a *App) SetBench(key string) string            { return a.core.SetBench(key) }
+func (a *App) SwapPlan(date, to string) core.Swapped { return a.core.SwapPlan(date, to) }
+func (a *App) SwitchAndSend(id string) string        { return a.core.SwitchAndSend(id) }
+func (a *App) Note(date string) string               { return a.core.Note(date) }
+func (a *App) SaveNote(date, text string) string     { return a.core.SaveNote(date, text) }
 
 // ---------- changing a day ----------
 

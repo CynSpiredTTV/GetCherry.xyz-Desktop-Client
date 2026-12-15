@@ -43,7 +43,8 @@
     return out;
   });
   const best = $derived(runs.length ? Math.max(...runs.map((r) => r.score)) : null);
-  const idx = $derived(best && selected ? rankIdx(selected.thresholds, best) : 0);
+  const ranked = $derived(!!selected?.thresholds.length); // a practice scenario has a score, a best and an average, never a rank
+  const idx = $derived(best && selected && ranked ? rankIdx(selected.thresholds, best) : 0);
   const levels = $derived(bench && selected ? selected.thresholds.map((y, i) => ({ y, label: bench.ranks[i], color: bench.colors[i + 1] })) : []);
   const shown = $derived.by(() => {
     if (period === 'all') return runs;
@@ -73,8 +74,7 @@
       <div>
         <h1>{selected.name}</h1>
         <div class="muted">
-          <span style="color:{rankColor(bench, idx)}">{rankName(bench, idx)}</span>
-          · {runs.length} {runs.length === 1 ? 'run' : 'runs'}{runs.length ? ` · last played ${shortDay(runs[runs.length - 1].date)}` : ''}
+          {#if ranked}<span style="color:{rankColor(bench, idx)}">{rankName(bench, idx)}</span> · {:else}Score only · {/if}{runs.length} {runs.length === 1 ? 'run' : 'runs'}{runs.length ? ` · last played ${shortDay(runs[runs.length - 1].date)}` : ''}
         </div>
       </div>
       <div class="tiles" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
@@ -82,11 +82,11 @@
         <div class="card"><div class="label">Last 5 average</div><div class="big">{info?.recent_avg ? score(info.recent_avg) : '–'}</div></div>
         <div class="card"><div class="label">Trend</div><div class="big {(info?.trend_pct ?? 0) > 0 ? 'good' : (info?.trend_pct ?? 0) < 0 ? 'bad' : ''}">{info?.trend_pct != null ? `${info.trend_pct > 0 ? '+' : ''}${info.trend_pct}%` : '–'}</div><div class="label">per run, last 10</div></div>
         <div class="card"><div class="label">Spread</div><div class="big">{info?.spread_pct != null ? `${info.spread_pct}%` : '–'}</div><div class="label">lower is steadier</div></div>
-        <div class="card">
+        {#if ranked}<div class="card">
           <div class="label">{idx < bench.ranks.length ? `To ${bench.ranks[idx]}` : 'Top rank'}</div>
           <div class="big" style="color:{rankColor(bench, idx + 1)}">{best && idx < selected.thresholds.length ? score(selected.thresholds[idx] - best) : '–'}</div>
           {#if idx < selected.thresholds.length}<div class="label">at {score(selected.thresholds[idx])}</div>{/if}
-        </div>
+        </div>{/if}
       </div>
 
       <section class="card">

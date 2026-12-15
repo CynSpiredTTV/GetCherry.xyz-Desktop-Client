@@ -15,21 +15,11 @@ import (
 	"cherry-desktop/internal/store"
 )
 
-// the website's weekly cycle; session 1 is a baseline Test
-var cycle = []string{"Reactive", "Tracking", "Flick", "Click", "Focus", "Light", "Test"}
-
 const (
 	kindCustom = "Custom"
 	maxRunNo   = 30
 	daysAhead  = 4 // how far ahead the website plans
 )
-
-func defaultKind(n int) string {
-	if n <= 1 {
-		return "Test"
-	}
-	return cycle[(n-2)%len(cycle)]
-}
 
 // sessionDates are the days trained on, oldest first. Practice-only days do not count.
 func sessionDates(runs []store.Run) []string {
@@ -48,29 +38,21 @@ func sessionNo(dates []string, date string) int {
 	return i + 1
 }
 
-// keepKinds: filling in or emptying a day renumbers every session after it, and the type follows the number, so
-// each session (and today) whose type would change keeps the one it had.
-func keepKinds(before, after []string, kinds map[string]string, today string) (map[string]string, bool) {
-	dates := slices.Clone(before)
-	if today != "" && !slices.Contains(dates, today) {
-		dates = append(dates, today)
-	}
-	out := maps.Clone(kinds)
-	if out == nil {
-		out = map[string]string{}
-	}
-	changed := false
-	for _, d := range dates {
-		if out[d] != "" {
-			continue
-		}
-		was := defaultKind(sessionNo(before, d))
-		if defaultKind(sessionNo(after, d)) != was {
-			out[d] = was
-			changed = true
+// sched is the week of a benchmark with the player's plan choices, for working out each day's type. It needs c.mu held.
+func (c *Core) sched(bench string) schedule {
+	b := c.data.Benchmarks[bench]
+	s := schedule{cycle: b.CycleKinds(), routines: map[string][]string{}, plan: map[string]string{}, kinds: map[string]string{}}
+	for _, p := range b.PlanList {
+		if r := c.data.Routines(bench, p.Key); len(r) > 0 {
+			s.routines[p.Key] = r
 		}
 	}
-	return out, changed
+	c.setting(bench, "plan", &s.plan)
+	c.setting(bench, "kinds", &s.kinds)
+	if raw := c.data.Plans[bench].Settings["plan"]; len(raw) > 0 && string(raw) != "null" && len(s.routines) > 0 {
+		s.hasPlan = true
+	}
+	return s
 }
 
 // CustomItem is one line of a self-built session.
@@ -85,8 +67,9 @@ type DayInfo struct {
 	Today   string       `json:"today"`
 	Last    string       `json:"last"` // the furthest day the plan looks to
 	N       int          `json:"n"`
-	Base    string       `json:"base"` // the type the week would give this session
+	Base    string       `json:"base"` // the type the plan would give this session
 	Kind    string       `json:"kind"`
+	Plan    string       `json:"plan"` // "cherry" (Cherry's splits) or a set plan such as "vdim_adept"
 	HasRuns bool         `json:"hasRuns"`
 	Custom  []CustomItem `json:"custom"`
 	// the newest other custom session, to copy
@@ -113,6 +96,7 @@ func (c *Core) setting(bench, name string, into any) {
 
 // Day describes a date; "" is the day runs are going to.
 func (c *Core) Day(date string) DayInfo {
+	c.loadPlans(c.activeBench()) // the schedule of a set plan needs its routines
 	c.mu.Lock()
 	defer c.mu.Unlock()
 	today := c.days().Today
@@ -121,31 +105,11 @@ func (c *Core) Day(date string) DayInfo {
 	}
 	bench := c.bench()
 	runs := c.benchRuns(bench)
-	dates := sessionDates(runs)
 	out := DayInfo{Date: date, Today: today, Custom: []CustomItem{}, LastCustom: []CustomItem{}, Practice: []string{}}
 	if t, err := time.Parse("2006-01-02", today); err == nil {
 		out.Last = t.AddDate(0, 0, daysAhead).Format("2006-01-02")
 	}
-
-	if date > today {
-		// as the website counts it: today is a session whether or not it has runs yet, then one a day
-		n := sessionNo(dates, today)
-		a, errA := time.Parse("2006-01-02", today)
-		b, errB := time.Parse("2006-01-02", date)
-		if errA == nil && errB == nil {
-			n += int(b.Sub(a).Hours() / 24)
-		}
-		out.N = n
-	} else {
-		out.N = sessionNo(dates, date)
-	}
-	out.Base = defaultKind(out.N)
-	kinds := map[string]string{}
-	c.setting(bench, "kinds", &kinds)
-	out.Kind = out.Base
-	if k := kinds[date]; k != "" {
-		out.Kind = k
-	}
+	out.N, out.Base, out.Kind, out.Plan = c.sched(bench).dayFacts(runs, today, date)
 	out.HasRuns = slices.ContainsFunc(runs, func(r store.Run) bool { return r.Date == date })
 
 	custom := map[string][]CustomItem{}
@@ -210,18 +174,21 @@ func (c *Core) putPlan(bench string, patch map[string]any) string {
 
 // SetKind picks a day's session type. The week's own type is stored as no choice at all.
 func (c *Core) SetKind(date, kind string) string {
-	if kind != "" && kind != kindCustom && !slices.Contains(cycle, kind) {
-		return "Unknown session type."
-	}
 	bench, problem := c.fresh()
 	if problem != "" {
 		return problem
 	}
 	info := c.Day(date)
 	c.mu.Lock()
-	kinds := map[string]string{}
-	c.setting(bench, "kinds", &kinds)
+	s := c.sched(bench)
+	kinds := maps.Clone(s.kinds)
 	c.mu.Unlock()
+	if kind != "" && !slices.Contains(s.kindsOf(info.Plan), kind) {
+		return "That session type isn't on this day's plan."
+	}
+	if kinds == nil {
+		kinds = map[string]string{}
+	}
 	if kind == "" || kind == info.Base {
 		delete(kinds, info.Date)
 	} else {
@@ -244,6 +211,9 @@ func (c *Core) SetCustom(date string, list []CustomItem) string {
 	bench, problem := c.fresh()
 	if problem != "" {
 		return problem
+	}
+	if c.Day(date).Plan != cherryPlan {
+		return "Custom sessions are only on Cherry's splits."
 	}
 	c.mu.Lock()
 	custom := map[string][]CustomItem{}
@@ -278,14 +248,33 @@ func (c *Core) planOf(date string) (planDoc, bool) {
 	return p, true
 }
 
-// SetFocus picks a day's three focus subcategories; none goes back to Cherry's own pick.
+// SetFocus picks a day's focus subcategories, three or fewer where the benchmark has fewer; none goes back to
+// Cherry's own pick. A set plan has no focus.
 func (c *Core) SetFocus(date string, subs []string) string {
-	if len(subs) != 0 && (len(subs) != 3 || subs[0] == subs[1] || subs[1] == subs[2] || subs[0] == subs[2]) {
-		return "Pick three different subcategories."
-	}
 	bench, problem := c.fresh()
 	if problem != "" {
 		return problem
+	}
+	if len(subs) != 0 {
+		c.mu.Lock()
+		have := map[string]bool{}
+		for _, s := range c.data.Benchmarks[bench].Scenarios {
+			have[s.Category+"|"+s.Subcategory] = true
+		}
+		c.mu.Unlock()
+		seen := map[string]bool{}
+		for _, k := range subs {
+			if !have[k] || seen[k] {
+				return "Pick different subcategories from this benchmark."
+			}
+			seen[k] = true
+		}
+		if len(subs) > 3 {
+			return "Pick three subcategories at most."
+		}
+	}
+	if c.Day(date).Plan != cherryPlan {
+		return "A set plan has no focus."
 	}
 	p, ok := c.planOf(date)
 	if !ok {
@@ -296,7 +285,7 @@ func (c *Core) SetFocus(date string, subs []string) string {
 	}
 	_ = json.Unmarshal(p.Focus.Rec, &rec)
 	choice := map[string]any{"auto": p.Focus.Auto, "manual": false}
-	if len(subs) == 3 && !slices.Equal(subs, p.Focus.Auto) {
+	if len(subs) > 0 && !slices.Equal(subs, p.Focus.Auto) {
 		choice = map[string]any{"auto": p.Focus.Auto, "subs": subs, "manual": true, "ranks": rec.Ranks}
 	}
 	return c.putPlan(bench, map[string]any{"focus": map[string]any{date: choice}})
@@ -325,6 +314,9 @@ func (c *Core) SetTime(date string, minutes int) string {
 	bench, problem := c.fresh()
 	if problem != "" {
 		return problem
+	}
+	if c.Day(date).Plan != cherryPlan {
+		return "Choosing your time is only on Cherry's splits."
 	}
 	c.mu.Lock()
 	times := map[string]int{}
@@ -366,11 +358,10 @@ func (c *Core) changeRuns(bench string, dates []string, change func() string) st
 
 	c.mu.Lock()
 	after := c.benchRuns(bench)
-	kinds := map[string]string{}
-	c.setting(bench, "kinds", &kinds)
+	sc := c.sched(bench)
 	c.mu.Unlock()
 	patch := map[string]any{}
-	if held, changed := keepKinds(sessionDates(before), sessionDates(after), kinds, today); changed {
+	if held, changed := sc.keepKinds(before, after, today); changed {
 		patch["settings"] = map[string]any{"kinds": held}
 	}
 	focus := map[string]any{}

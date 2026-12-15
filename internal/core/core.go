@@ -132,6 +132,7 @@ type line struct {
 	retry    int
 	body     api.RunBody
 	undoFrom string  // status to go back to if an undo fails
+	switchTo string  // the benchmark this run is from, when it is not the one being trained: the player may switch and send
 	record   float64 // how far it beat the best before it, when it did
 }
 
@@ -203,7 +204,11 @@ type Core struct {
 	lastUI  string
 
 	data       *store.Store // the local copy of the account
-	dataRev    int          // raised whenever it changes, so screens reload
+	multi      bool         // the site knows more than Viscose; false makes the app behave as 0.1.3 did
+	benchList  []api.BenchInfo
+	plansMu    sync.Mutex // one fetch of set plans at a time
+	plansTried map[string]time.Time
+	dataRev    int // raised whenever it changes, so screens reload
 	limits     map[string]any
 	importing  Importing
 	importStop context.CancelFunc
@@ -227,7 +232,7 @@ type Core struct {
 // New loads what was remembered. Start begins the work.
 func New(o Options) *Core {
 	o.defaults()
-	c := &Core{o: o, toldNotViscose: map[string]bool{}, wake: make(chan struct{}, 1)}
+	c := &Core{o: o, toldNotViscose: map[string]bool{}, wake: make(chan struct{}, 1), multi: true, plansTried: map[string]time.Time{}}
 	c.ctx, c.cancel = context.WithCancel(context.Background())
 
 	c.cfgPath = filepath.Join(o.DataDir, "config.json")
@@ -267,6 +272,7 @@ func (c *Core) openServer() {
 		c.o.Log.Error("cache could not be read, it will be fetched again: %v", err)
 	}
 	c.data, c.limits, c.scopes, c.syncState = data, nil, nil, ""
+	c.multi, c.benchList, c.plansTried = true, nil, map[string]time.Time{}
 	c.stopImport()
 	c.importing, c.importCap = Importing{}, nil
 	c.dataRev++
@@ -714,6 +720,12 @@ func (c *Core) CloseWarning() string {
 // SetSendStats chooses whether accuracy and other run numbers go with each run.
 func (c *Core) SetSendStats(on bool) string {
 	return c.setFlag(func(cfg *config.Config) { cfg.SendStats = on })
+}
+
+// SetAutoRotate chooses how Play Auto and Up next order a group of scenarios: rotating, as the website does, or every run of a
+// scenario before the next one (the default).
+func (c *Core) SetAutoRotate(on bool) string {
+	return c.setFlag(func(cfg *config.Config) { cfg.AutoRotate = on })
 }
 
 // SetSens notes the sensitivity to use on a scenario, written however the player thinks of it ("43cm",

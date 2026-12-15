@@ -24,8 +24,8 @@ import (
 //go:embed all:frontend/dist
 var assets embed.FS
 
-// version must stay a var: the release build sets it with -ldflags "-X main.version=0.1.3".
-var version = "0.1.3"
+// version must stay a var: the release build sets it with -ldflags "-X main.version=0.2.0".
+var version = "0.2.0"
 
 func main() {
 	flag := func(name string) bool {
@@ -50,7 +50,8 @@ func main() {
 
 	app := &App{log: logger, dataDir: dataDir, minimized: flag("minimized")}
 	var launch func(string) error                     // nil opens the link
-	if os.Getenv("CHERRY_DESKTOP_NO_BROWSER") != "" { // set by test runs, which must not start the game
+	// set by test runs, which must not start the game; CHERRY_DESKTOP_LAUNCH=1 lets a test copy start it for hand testing
+	if os.Getenv("CHERRY_DESKTOP_NO_BROWSER") != "" && os.Getenv("CHERRY_DESKTOP_LAUNCH") == "" {
 		launch = func(link string) error { logger.Info("would open %s", link); return nil }
 	}
 	app.core = core.New(core.Options{

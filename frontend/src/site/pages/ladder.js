@@ -1,5 +1,5 @@
 // @ts-nocheck
-// Copied unchanged from the Cherry site (public/js/pages/ladder.js), commit 9eb7997, plus the two lines marked APP at the end. To update: copy it again and keep those.
+// Copied unchanged from the Cherry site (public/js/pages/ladder.js), multi-benchmark build, uncommitted, plus the two lines marked APP at the end. To update: copy it again and keep those.
 // Aim Tracker, Ladder. Every scenario as a row of rank pills that fill as the best climbs, either as high scores
 // or day by day, plus the session-by-session grid.
 import { h, fmt, signed, shortDate, seg } from '../h.js';
@@ -7,6 +7,7 @@ import * as store from '../store.js';
 import { rankChip, subnav, cx, redraw } from '../parts.js';
 import { ladderBoard, boardControls, defaultRange, clampRange } from '../board.js';
 import { buildSession } from '../../shared/engine.js';
+import { shortName } from '../../shared/ranks.js';
 import { openShare } from '../shot.js';
 
 const S = store.S;
@@ -96,7 +97,13 @@ function gridView(R, match) {
     const scs = sub.scen.map((id) => B.scById[id]).filter(match);
     if (!scs.length) continue;
     body.push(h('tr', { class: 'subrow' }, h('th', { colspan: cols.length + 1 }, `${sub.cat}, ${sub.sub} `, rankChip(R.subByKey[sub.key].idx))));
-    for (const sc of scs) body.push(h('tr', null, h('th', { class: 'nm', scope: 'row' }, sc.name.replace(/ Viscose.*$/, ''), h('small', null, store.rname(R.scen[sc.id].idx))), rowsFor(sc)));
+    for (const sc of scs) body.push(h('tr', null, h('th', { class: 'nm', scope: 'row' }, shortName(B, sc.name), h('small', null, store.rname(R.scen[sc.id].idx))), rowsFor(sc)));
+  }
+  // scenarios a set plan adds (VDIM): no rank, but their scores belong on the grid once you have played them
+  const extras = Object.values(B.extras).filter((sc) => cat === 'all' && match(sc) && (bestBefore.has(sc.id) || cols.some((c) => c.runs?.some((r) => r.scenario_id === sc.id))));
+  if (extras.length) {
+    body.push(h('tr', { class: 'subrow' }, h('th', { colspan: cols.length + 1 }, 'VDIM practice, score only')));
+    for (const sc of extras) body.push(h('tr', null, h('th', { class: 'nm', scope: 'row' }, shortName(B, sc.name)), rowsFor(sc)));
   }
   return [
     h('p', { class: 'mute small', style: { 'margin-top': '10px' } }, 'Each pill is your best on that scenario in that session. Green is a new best, a filled pill is a rank-up, an empty slot means it was not in the plan.'),

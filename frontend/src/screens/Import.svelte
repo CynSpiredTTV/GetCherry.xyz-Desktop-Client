@@ -57,7 +57,7 @@
         <p class="bad">{scan.error}</p>
       {:else if scan}
         <div class="tiles" style="margin-top:8px">
-          <div><div class="big">{whole(scan.total)}</div><div class="label">Viscose runs</div></div>
+          <div><div class="big">{whole(scan.total)}</div><div class="label">runs</div></div>
           <div><div class="big">{scan.days}</div><div class="label">days{scan.since ? `, since ${shortDay(scan.since)}` : ''}</div></div>
           <div><div class="big">{whole(scan.total - scan.new)}</div><div class="label">already on Cherry, will be skipped</div></div>
         </div>

@@ -1,0 +1,6399 @@
+{
+ "bench": "hard",
+ "benches": {
+  "easier": {
+   "family": "viscose",
+   "familyLabel": "Viscose",
+   "familyOrder": 1,
+   "familyBlurb": "What Cherry is built around. Four kinds of aim, each with its own training day.",
+   "credit": "Benchmarks by Viscose.",
+   "level": "Easier",
+   "blurb": "Bigger, slower targets. The place to start if aim training is new to you.",
+   "label": "Easier",
+   "ranks": [
+    "Lemming",
+    "Hare",
+    "Ermine",
+    "Puffin",
+    "Penguin",
+    "Fox",
+    "Mammoth",
+    "Orca",
+    "Seal"
+   ],
+   "colors": [
+    "#5b6472",
+    "#8a94a6",
+    "#b9835b",
+    "#e2c275",
+    "#a3d977",
+    "#45c48a",
+    "#f59e42",
+    "#e8665a",
+    "#7c8cf8",
+    "#c77dff"
+   ],
+   "enabled": true,
+   "playlistCode": "KovaaKsScreamingPulledEgg",
+   "scenarios": [
+    {
+     "id": "easier/smoothsphere-viscose-easier",
+     "name": "Smoothsphere Viscose Easier",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      5500,
+      6500,
+      8050,
+      9200,
+      10200,
+      11400,
+      12300,
+      13050,
+      13600
+     ],
+     "sort": 0
+    },
+    {
+     "id": "easier/whisphere-viscose-easier",
+     "name": "Whisphere Viscose Easier",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      6800,
+      9400,
+      10300,
+      11100,
+      12800,
+      14500,
+      16200,
+      17500,
+      18500
+     ],
+     "sort": 1
+    },
+    {
+     "id": "easier/smoothbot-perfected-easier",
+     "name": "SmoothBot Perfected Easier",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      2000,
+      2500,
+      3000,
+      3350,
+      3650,
+      4100,
+      4500,
+      4775,
+      5025
+     ],
+     "sort": 2
+    },
+    {
+     "id": "easier/leapstrafes-control-wobin-easier",
+     "name": "Leapstrafes Control wobin Easier",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      1200,
+      1600,
+      2025,
+      2250,
+      2450,
+      2750,
+      3000,
+      3250,
+      3450
+     ],
+     "sort": 3
+    },
+    {
+     "id": "easier/controlsphere-superbaim-viscose-easier",
+     "name": "Controlsphere SuperbAim Viscose Easier",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      4200,
+      5100,
+      6200,
+      7050,
+      7975,
+      9050,
+      10000,
+      10800,
+      11750
+     ],
+     "sort": 4
+    },
+    {
+     "id": "easier/vt-controlsphere-viscose-easier",
+     "name": "VT Controlsphere Viscose Easier",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      1100,
+      1600,
+      2100,
+      2450,
+      2750,
+      3175,
+      3500,
+      3800,
+      4100
+     ],
+     "sort": 5
+    },
+    {
+     "id": "easier/air-angelic-4-voltaic-easy-70",
+     "name": "Air Angelic 4 Voltaic Easy 70%",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      2600,
+      3050,
+      3575,
+      3950,
+      4175,
+      4475,
+      4700,
+      4850,
+      5100
+     ],
+     "sort": 6
+    },
+    {
+     "id": "easier/cloverrawcontrol-viscose-easier-50cm",
+     "name": "cloverRawControl Viscose Easier 50cm",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      5000,
+      5850,
+      6400,
+      7100,
+      7800,
+      9200,
+      10000,
+      10700,
+      11500
+     ],
+     "sort": 7
+    },
+    {
+     "id": "easier/flower-easier-50cm",
+     "name": "Flower Easier 50cm",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      1050,
+      1350,
+      1650,
+      2000,
+      2350,
+      2575,
+      2875,
+      3200,
+      3475
+     ],
+     "sort": 8
+    },
+    {
+     "id": "easier/pgti-voltaic-easy-smoother",
+     "name": "PGTI Voltaic Easy Smoother",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      550,
+      700,
+      1050,
+      1200,
+      1375,
+      1675,
+      1950,
+      2250,
+      2500
+     ],
+     "sort": 9
+    },
+    {
+     "id": "easier/air-celestial-no-ufo-easier",
+     "name": "Air CELESTIAL No UFO Easier",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      800,
+      817,
+      842,
+      852,
+      862,
+      873,
+      883,
+      889,
+      896
+     ],
+     "sort": 10
+    },
+    {
+     "id": "easier/rawcontrolsphere-easier",
+     "name": "RawControlSphere Easier",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      4700,
+      5900,
+      7400,
+      8200,
+      8900,
+      10400,
+      11000,
+      12300,
+      13200
+     ],
+     "sort": 11
+    },
+    {
+     "id": "easier/ground-plaza-sparky-v3-easy",
+     "name": "Ground Plaza Sparky v3 Easy",
+     "category": "Reactive Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      780,
+      805,
+      833,
+      845,
+      854,
+      866,
+      876,
+      884,
+      889
+     ],
+     "sort": 12
+    },
+    {
+     "id": "easier/air-spectral-easy-85",
+     "name": "Air Spectral Easy 85%",
+     "category": "Reactive Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      870,
+      895,
+      907,
+      913,
+      917,
+      922,
+      926,
+      929,
+      932
+     ],
+     "sort": 13
+    },
+    {
+     "id": "easier/vt-aether-bot-1-easier",
+     "name": "VT Aether Bot 1 Easier",
+     "category": "Reactive Tracking",
+     "subcategory": "Speed",
+     "thresholds": [
+      1200,
+      1600,
+      1850,
+      2100,
+      2400,
+      2700,
+      3000,
+      3250,
+      3475
+     ],
+     "sort": 14
+    },
+    {
+     "id": "easier/plink-palace-easy-less-blinks",
+     "name": "Plink Palace Easy Less Blinks",
+     "category": "Reactive Tracking",
+     "subcategory": "Speed",
+     "thresholds": [
+      1300,
+      1600,
+      2000,
+      2175,
+      2300,
+      2525,
+      2775,
+      2925,
+      3100
+     ],
+     "sort": 15
+    },
+    {
+     "id": "easier/air-pure-easier-no-ufo",
+     "name": "Air Pure Easier No UFO",
+     "category": "Reactive Tracking",
+     "subcategory": "Reading",
+     "thresholds": [
+      875,
+      895,
+      912,
+      919,
+      923,
+      928,
+      933,
+      937,
+      940
+     ],
+     "sort": 16
+    },
+    {
+     "id": "easier/air-voltaic-invincible-4-easier",
+     "name": "Air Voltaic Invincible 4 Easier",
+     "category": "Reactive Tracking",
+     "subcategory": "Reading",
+     "thresholds": [
+      1750,
+      2350,
+      2800,
+      3050,
+      3200,
+      3500,
+      3900,
+      4100,
+      4250
+     ],
+     "sort": 17
+    },
+    {
+     "id": "easier/ww5t-voltaic-slightly-larger",
+     "name": "ww5t Voltaic Slightly Larger",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      70,
+      80,
+      92,
+      97,
+      101,
+      108,
+      113,
+      119,
+      125
+     ],
+     "sort": 18
+    },
+    {
+     "id": "easier/voxtargetswitch-2-large",
+     "name": "voxTargetSwitch 2 Large",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      59,
+      68,
+      78,
+      84,
+      92,
+      99,
+      106,
+      113,
+      120
+     ],
+     "sort": 19
+    },
+    {
+     "id": "easier/aimerz-static-switching-6-bot-slightly-larger",
+     "name": "aimerz+ Static Switching 6 Bot Slightly Larger",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      78,
+      89,
+      98,
+      103,
+      109,
+      115,
+      121,
+      126,
+      131
+     ],
+     "sort": 20
+    },
+    {
+     "id": "easier/1w6ts-reload-v2-20-bigger",
+     "name": "1w6ts reload v2 20% bigger",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      64,
+      71,
+      78,
+      85,
+      91,
+      97,
+      103,
+      109,
+      115
+     ],
+     "sort": 21
+    },
+    {
+     "id": "easier/beants-larger",
+     "name": "beanTS Larger",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      53,
+      64,
+      75,
+      86,
+      96,
+      106,
+      116,
+      126,
+      137
+     ],
+     "sort": 22
+    },
+    {
+     "id": "easier/staticswitchingvox",
+     "name": "StaticSwitchingVox",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      67,
+      76,
+      86,
+      91,
+      96,
+      101,
+      108,
+      114,
+      119
+     ],
+     "sort": 23
+    },
+    {
+     "id": "easier/1w2ts-reload-smallflicks-larger",
+     "name": "1w2ts reload smallflicks larger",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      76,
+      85,
+      93,
+      100,
+      106,
+      112,
+      118,
+      124,
+      130
+     ],
+     "sort": 24
+    },
+    {
+     "id": "easier/eth-pasu-micro-easier",
+     "name": "eth Pasu Micro Easier",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      600,
+      700,
+      775,
+      850,
+      925,
+      1000,
+      1075,
+      1150,
+      1225
+     ],
+     "sort": 25
+    },
+    {
+     "id": "easier/waldots-novice",
+     "name": "waldoTS Novice",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      51,
+      63,
+      74,
+      85,
+      96,
+      107,
+      118,
+      129,
+      140
+     ],
+     "sort": 26
+    },
+    {
+     "id": "easier/kints-voltaic-easy-85",
+     "name": "kinTS Voltaic Easy 85%",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      35,
+      38,
+      44,
+      49,
+      54,
+      59,
+      63,
+      67,
+      72
+     ],
+     "sort": 27
+    },
+    {
+     "id": "easier/domiswitch-easier",
+     "name": "domiSwitch Easier",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      3000,
+      3600,
+      4200,
+      4800,
+      5400,
+      6000,
+      6500,
+      7000,
+      7500
+     ],
+     "sort": 28
+    },
+    {
+     "id": "easier/b180t-voltaic-easy-slower",
+     "name": "B180T Voltaic Easy Slower",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      32,
+      37,
+      42,
+      47,
+      52,
+      57,
+      62,
+      67,
+      72
+     ],
+     "sort": 29
+    },
+    {
+     "id": "easier/pasu-voltaic-reload-easier",
+     "name": "Pasu Voltaic Reload Easier",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      38,
+      46,
+      52,
+      59,
+      65,
+      72,
+      78,
+      84,
+      91
+     ],
+     "sort": 30
+    },
+    {
+     "id": "easier/vt-bounceshot-viscose-easier",
+     "name": "VT Bounceshot Viscose Easier",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      300,
+      380,
+      460,
+      540,
+      610,
+      690,
+      750,
+      810,
+      870
+     ],
+     "sort": 31
+    },
+    {
+     "id": "easier/catclick-easier",
+     "name": "CatClick Easier",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      27,
+      35,
+      42,
+      49,
+      56,
+      63,
+      69,
+      75,
+      80
+     ],
+     "sort": 32
+    },
+    {
+     "id": "easier/1w3ts-pasu-perfected-micro-goated-larger-80",
+     "name": "1w3ts Pasu Perfected Micro Goated Larger 80%",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      420,
+      530,
+      640,
+      750,
+      860,
+      970,
+      1080,
+      1190,
+      1300
+     ],
+     "sort": 33
+    },
+    {
+     "id": "easier/popcorn-mv-easier",
+     "name": "Popcorn MV Easier",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      90,
+      150,
+      200,
+      240,
+      280,
+      320,
+      360,
+      390,
+      420
+     ],
+     "sort": 34
+    },
+    {
+     "id": "easier/skyclick-goated-easier",
+     "name": "skyClick Goated Easier",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      60,
+      71,
+      80,
+      89,
+      95,
+      102,
+      107,
+      112,
+      117
+     ],
+     "sort": 35
+    },
+    {
+     "id": "easier/voxts-click-easier",
+     "name": "VoxTS Click Easier",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      48,
+      57,
+      64,
+      72,
+      79,
+      86,
+      93,
+      99,
+      105
+     ],
+     "sort": 36
+    },
+    {
+     "id": "easier/vt-floating-heads-viscose-easier",
+     "name": "VT Floating Heads Viscose Easier",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      400,
+      500,
+      580,
+      645,
+      700,
+      790,
+      870,
+      930,
+      1015
+     ],
+     "sort": 37
+    },
+    {
+     "id": "easier/psalmts-viscose-click-easier",
+     "name": "psalmTS Viscose Click Easier",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      31,
+      39,
+      45,
+      51,
+      57,
+      63,
+      69,
+      74,
+      80
+     ],
+     "sort": 38
+    }
+   ]
+  },
+  "medium": {
+   "family": "viscose",
+   "familyLabel": "Viscose",
+   "familyOrder": 1,
+   "familyBlurb": "What Cherry is built around. Four kinds of aim, each with its own training day.",
+   "credit": "Benchmarks by Viscose.",
+   "level": "Medium",
+   "blurb": "For players who have trained for a while and want a steady climb.",
+   "label": "Medium",
+   "ranks": [
+    "Cinnabar",
+    "Vermillion",
+    "Saffron",
+    "Celadon",
+    "Viridian",
+    "Cerulean",
+    "Lavender",
+    "Indigo",
+    "Fuchsia"
+   ],
+   "colors": [
+    "#5b6472",
+    "#e5484d",
+    "#f2622c",
+    "#f0c53a",
+    "#6fcf6f",
+    "#2fb59c",
+    "#38c3ea",
+    "#b79cf5",
+    "#7a5af0",
+    "#ee5fb7"
+   ],
+   "enabled": true,
+   "playlistCode": "KovaaKsPeakingNarrowImpact",
+   "scenarios": [
+    {
+     "id": "medium/smoothsphere-viscose",
+     "name": "Smoothsphere Viscose",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      6000,
+      7700,
+      8900,
+      10100,
+      11200,
+      12050,
+      12800,
+      13700,
+      14400
+     ],
+     "sort": 0
+    },
+    {
+     "id": "medium/whisphere-viscose",
+     "name": "Whisphere Viscose",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      8600,
+      11000,
+      13000,
+      14750,
+      16750,
+      18250,
+      19750,
+      21350,
+      22750
+     ],
+     "sort": 1
+    },
+    {
+     "id": "medium/smoothbot-perfected",
+     "name": "SmoothBot Perfected",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      2450,
+      3225,
+      3725,
+      4200,
+      4600,
+      4950,
+      5300,
+      5650,
+      5950
+     ],
+     "sort": 2
+    },
+    {
+     "id": "medium/leapstrafes-control-wobin",
+     "name": "Leapstrafes Control wobin",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      1750,
+      2200,
+      2500,
+      2850,
+      3200,
+      3425,
+      3700,
+      4000,
+      4300
+     ],
+     "sort": 3
+    },
+    {
+     "id": "medium/controlsphere-superbaim-viscose",
+     "name": "Controlsphere SuperbAim Viscose",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      6500,
+      8050,
+      9150,
+      10000,
+      11000,
+      11900,
+      12750,
+      13600,
+      14500
+     ],
+     "sort": 4
+    },
+    {
+     "id": "medium/vt-controlsphere-viscose",
+     "name": "VT Controlsphere Viscose",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      1450,
+      1975,
+      2350,
+      2725,
+      3075,
+      3400,
+      3700,
+      4050,
+      4390
+     ],
+     "sort": 5
+    },
+    {
+     "id": "medium/air-angelic-4-voltaic-easy-90",
+     "name": "Air Angelic 4 Voltaic Easy 90%",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      2375,
+      2825,
+      3150,
+      3450,
+      3700,
+      3925,
+      4125,
+      4360,
+      4550
+     ],
+     "sort": 6
+    },
+    {
+     "id": "medium/cloverrawcontrol-viscose-50cm",
+     "name": "cloverRawControl Viscose 50cm",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      4950,
+      6250,
+      7350,
+      8500,
+      9500,
+      10400,
+      11300,
+      12100,
+      13050
+     ],
+     "sort": 7
+    },
+    {
+     "id": "medium/flower-50cm",
+     "name": "Flower 50cm",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      1400,
+      1875,
+      2200,
+      2500,
+      2825,
+      3175,
+      3500,
+      3900,
+      4275
+     ],
+     "sort": 8
+    },
+    {
+     "id": "medium/vt-preciseorb-intermediate-15-slower",
+     "name": "VT PreciseOrb Intermediate 15% Slower",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      1000,
+      1400,
+      1700,
+      1975,
+      2225,
+      2500,
+      2725,
+      3000,
+      3250
+     ],
+     "sort": 9
+    },
+    {
+     "id": "medium/air-celestial-no-ufo-medium",
+     "name": "Air CELESTIAL No UFO Medium",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      817,
+      847,
+      863,
+      877,
+      886,
+      893,
+      900,
+      906,
+      911
+     ],
+     "sort": 10
+    },
+    {
+     "id": "medium/rawcontrolsphere",
+     "name": "RawControlSphere",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      6600,
+      8150,
+      9300,
+      10500,
+      11300,
+      12100,
+      13100,
+      14075,
+      14900
+     ],
+     "sort": 11
+    },
+    {
+     "id": "medium/ground-plaza-sparky-v3",
+     "name": "Ground Plaza Sparky V3",
+     "category": "Reactive Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      850,
+      860,
+      870,
+      879,
+      886,
+      892.5,
+      899,
+      904.5,
+      909
+     ],
+     "sort": 12
+    },
+    {
+     "id": "medium/air-spectral-easy",
+     "name": "Air Spectral Easy",
+     "category": "Reactive Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      890,
+      903,
+      910,
+      916,
+      921,
+      925,
+      929,
+      932.5,
+      935
+     ],
+     "sort": 13
+    },
+    {
+     "id": "medium/vt-aether-novice-s5-hard-bot-1-90",
+     "name": "VT Aether Novice S5 Hard Bot 1 90%",
+     "category": "Reactive Tracking",
+     "subcategory": "Speed",
+     "thresholds": [
+      1575,
+      2150,
+      2500,
+      2800,
+      3075,
+      3350,
+      3575,
+      3825,
+      4025
+     ],
+     "sort": 14
+    },
+    {
+     "id": "medium/plink-palace-easy",
+     "name": "Plink Palace Easy",
+     "category": "Reactive Tracking",
+     "subcategory": "Speed",
+     "thresholds": [
+      1825,
+      2250,
+      2500,
+      2675,
+      2875,
+      3025,
+      3250,
+      3450,
+      3625
+     ],
+     "sort": 15
+    },
+    {
+     "id": "medium/air-pure-medium",
+     "name": "Air Pure Medium",
+     "category": "Reactive Tracking",
+     "subcategory": "Reading",
+     "thresholds": [
+      870,
+      888,
+      898,
+      904,
+      910.5,
+      915.5,
+      921,
+      926,
+      930
+     ],
+     "sort": 16
+    },
+    {
+     "id": "medium/air-voltaic-invincible-4-medium",
+     "name": "Air Voltaic Invincible 4 Medium",
+     "category": "Reactive Tracking",
+     "subcategory": "Reading",
+     "thresholds": [
+      2275,
+      2700,
+      3025,
+      3300,
+      3575,
+      3850,
+      4075,
+      4375,
+      4600
+     ],
+     "sort": 17
+    },
+    {
+     "id": "medium/ww4t-voltaic",
+     "name": "ww4t Voltaic",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      90,
+      102,
+      112,
+      118,
+      126,
+      133,
+      141,
+      152,
+      160
+     ],
+     "sort": 18
+    },
+    {
+     "id": "medium/voxtargetswitch-2",
+     "name": "voxTargetSwitch 2",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      69,
+      78,
+      87,
+      96,
+      105,
+      115,
+      122,
+      129,
+      135
+     ],
+     "sort": 19
+    },
+    {
+     "id": "medium/aimerz-static-switching-5-bot-slightly-larger",
+     "name": "aimerz+ Static Switching 5 Bot Slightly Larger",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      101,
+      111,
+      120,
+      126,
+      133,
+      139,
+      145,
+      153,
+      161
+     ],
+     "sort": 20
+    },
+    {
+     "id": "medium/1w6ts-reload-v2",
+     "name": "1w6ts reload v2",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      70,
+      82,
+      94,
+      105,
+      116,
+      123,
+      130,
+      138,
+      146
+     ],
+     "sort": 21
+    },
+    {
+     "id": "medium/beants",
+     "name": "beanTS",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      80,
+      91,
+      102,
+      113,
+      125,
+      134,
+      142,
+      148,
+      155
+     ],
+     "sort": 22
+    },
+    {
+     "id": "medium/staticswitchingvox-small",
+     "name": "StaticSwitchingVox Small",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      91,
+      101,
+      111,
+      119,
+      126,
+      133,
+      138,
+      142,
+      147
+     ],
+     "sort": 23
+    },
+    {
+     "id": "medium/1w2ts-reload-smallflicks-slightly-larger",
+     "name": "1w2ts reload smallflicks slightly larger",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      99,
+      109,
+      119,
+      127,
+      135,
+      142,
+      150,
+      161,
+      169
+     ],
+     "sort": 24
+    },
+    {
+     "id": "medium/eth-pasu-micro-medium",
+     "name": "eth Pasu Micro Medium",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      850,
+      975,
+      1050,
+      1150,
+      1250,
+      1300,
+      1400,
+      1525,
+      1650
+     ],
+     "sort": 25
+    },
+    {
+     "id": "medium/waldots-intermediate",
+     "name": "waldoTS Intermediate",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      92,
+      104,
+      115,
+      126,
+      136,
+      144,
+      154,
+      163,
+      171
+     ],
+     "sort": 26
+    },
+    {
+     "id": "medium/kints-voltaic-easy",
+     "name": "kinTS Voltaic Easy",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      42,
+      49,
+      55,
+      61,
+      67,
+      72,
+      76,
+      81,
+      86
+     ],
+     "sort": 27
+    },
+    {
+     "id": "medium/domiswitch-easy",
+     "name": "domiSwitch Easy",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      3600,
+      4200,
+      4700,
+      5200,
+      5700,
+      6200,
+      6700,
+      7200,
+      7700
+     ],
+     "sort": 28
+    },
+    {
+     "id": "medium/b180t-voltaic-easy",
+     "name": "B180T Voltaic Easy",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      40,
+      49,
+      56,
+      63,
+      69,
+      75,
+      81,
+      86,
+      91
+     ],
+     "sort": 29
+    },
+    {
+     "id": "medium/pasu-voltaic-reload-easy",
+     "name": "Pasu Voltaic Reload Easy",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      51,
+      64,
+      72,
+      80,
+      88,
+      96,
+      103,
+      112,
+      121
+     ],
+     "sort": 30
+    },
+    {
+     "id": "medium/vt-bounceshot-viscose-medium",
+     "name": "VT Bounceshot Viscose Medium",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      420,
+      540,
+      600,
+      690,
+      770,
+      850,
+      920,
+      1010,
+      1100
+     ],
+     "sort": 31
+    },
+    {
+     "id": "medium/catclick-medium",
+     "name": "CatClick Medium",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      39,
+      49,
+      56,
+      63,
+      70,
+      77,
+      84,
+      95,
+      103
+     ],
+     "sort": 32
+    },
+    {
+     "id": "medium/1w3ts-pasu-perfected-micro-goated-larger",
+     "name": "1w3ts Pasu Perfected Micro Goated Larger",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      790,
+      850,
+      975,
+      1075,
+      1175,
+      1275,
+      1400,
+      1550,
+      1650
+     ],
+     "sort": 33
+    },
+    {
+     "id": "medium/popcorn-mv-medium",
+     "name": "Popcorn MV Medium",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      160,
+      220,
+      260,
+      310,
+      350,
+      390,
+      440,
+      490,
+      540
+     ],
+     "sort": 34
+    },
+    {
+     "id": "medium/skyclick-goated-medium",
+     "name": "skyClick Goated Medium",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      83,
+      91,
+      100,
+      109,
+      117,
+      125,
+      132,
+      143,
+      152
+     ],
+     "sort": 35
+    },
+    {
+     "id": "medium/voxts-click-medium",
+     "name": "VoxTS Click Medium",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      62,
+      74,
+      81,
+      89,
+      96,
+      103,
+      110,
+      119,
+      127
+     ],
+     "sort": 36
+    },
+    {
+     "id": "medium/vt-floating-heads-viscose-medium",
+     "name": "VT Floating Heads Viscose Medium",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      475,
+      575,
+      650,
+      750,
+      825,
+      900,
+      975,
+      1085,
+      1200
+     ],
+     "sort": 37
+    },
+    {
+     "id": "medium/psalmts-viscose-click",
+     "name": "psalmTS Viscose Click",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      46,
+      56,
+      62,
+      69,
+      75,
+      81,
+      88,
+      96,
+      104
+     ],
+     "sort": 38
+    }
+   ]
+  },
+  "hard": {
+   "family": "viscose",
+   "familyLabel": "Viscose",
+   "familyOrder": 1,
+   "familyBlurb": "What Cherry is built around. Four kinds of aim, each with its own training day.",
+   "credit": "Benchmarks by Viscose.",
+   "level": "Hard",
+   "blurb": "Small, fast targets for experienced aimers.",
+   "label": "Hard",
+   "ranks": [
+    "Wool",
+    "Rayon",
+    "Linen",
+    "Velvet",
+    "Chiffon",
+    "Tricot",
+    "Satin",
+    "Silk"
+   ],
+   "colors": [
+    "#5b6472",
+    "#9aa3b2",
+    "#c9b79c",
+    "#d9a441",
+    "#e8854a",
+    "#e5484d",
+    "#c2418f",
+    "#8e5cf0",
+    "#38c3ea"
+   ],
+   "enabled": true,
+   "playlistCode": "KovaaKsPlunderingOlivegreenClutch",
+   "scenarios": [
+    {
+     "id": "hard/smoothsphere-viscose-hard",
+     "name": "Smoothsphere Viscose Hard",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      9000,
+      9700,
+      10350,
+      11050,
+      11625,
+      12050,
+      12850,
+      13400
+     ],
+     "sort": 0
+    },
+    {
+     "id": "hard/whisphere-viscose-hard",
+     "name": "Whisphere Viscose Hard",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      14750,
+      15850,
+      16750,
+      18000,
+      18750,
+      19750,
+      21250,
+      22250
+     ],
+     "sort": 1
+    },
+    {
+     "id": "hard/smoothbot-perfected-hard",
+     "name": "SmoothBot Perfected Hard",
+     "category": "Control Tracking",
+     "subcategory": "Arm",
+     "thresholds": [
+      4050,
+      4325,
+      4550,
+      4800,
+      5000,
+      5350,
+      5550,
+      5725
+     ],
+     "sort": 2
+    },
+    {
+     "id": "hard/leapstrafes-control-wobin-hard",
+     "name": "Leapstrafes Control wobin Hard",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      2875,
+      3100,
+      3275,
+      3525,
+      3675,
+      3875,
+      4075,
+      4225
+     ],
+     "sort": 3
+    },
+    {
+     "id": "hard/controlsphere-superbaim-viscose-hard",
+     "name": "Controlsphere SuperbAim Viscose Hard",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      9650,
+      10450,
+      11000,
+      11600,
+      12200,
+      13000,
+      13500,
+      14000
+     ],
+     "sort": 4
+    },
+    {
+     "id": "hard/vt-controlsphere-viscose-hard",
+     "name": "VT Controlsphere Viscose Hard",
+     "category": "Control Tracking",
+     "subcategory": "Wrist",
+     "thresholds": [
+      2700,
+      2975,
+      3225,
+      3450,
+      3625,
+      3875,
+      4200,
+      4475
+     ],
+     "sort": 5
+    },
+    {
+     "id": "hard/air-angelic-4-voltaic-90",
+     "name": "Air Angelic 4 Voltaic 90%",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      3375,
+      3635,
+      3825,
+      4025,
+      4180,
+      4375,
+      4540,
+      4660
+     ],
+     "sort": 6
+    },
+    {
+     "id": "hard/cloverrawcontrol-viscose-hard-50cm",
+     "name": "cloverRawControl Viscose Hard 50cm",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      7800,
+      8375,
+      8950,
+      9600,
+      10400,
+      11100,
+      11650,
+      12200
+     ],
+     "sort": 7
+    },
+    {
+     "id": "hard/flower-hard-50cm",
+     "name": "Flower Hard 50cm",
+     "category": "Control Tracking",
+     "subcategory": "Fingertip",
+     "thresholds": [
+      2650,
+      2950,
+      3100,
+      3400,
+      3600,
+      3925,
+      4125,
+      4325
+     ],
+     "sort": 8
+    },
+    {
+     "id": "hard/pgti-voltaic-slower-80",
+     "name": "PGTI Voltaic Slower - 80%",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      1800,
+      2100,
+      2375,
+      2650,
+      2900,
+      3150,
+      3400,
+      3625
+     ],
+     "sort": 9
+    },
+    {
+     "id": "hard/air-celestial-harder",
+     "name": "Air CELESTIAL Harder",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      853,
+      865,
+      871,
+      879,
+      884,
+      889,
+      894,
+      897.5
+     ],
+     "sort": 10
+    },
+    {
+     "id": "hard/rawcontrolsphere-hard",
+     "name": "RawControlSphere Hard",
+     "category": "Control Tracking",
+     "subcategory": "Blending",
+     "thresholds": [
+      10775,
+      11400,
+      12000,
+      12650,
+      13300,
+      13950,
+      14650,
+      15200
+     ],
+     "sort": 11
+    },
+    {
+     "id": "hard/ground-plaza-sparky-v3-viscose-hard",
+     "name": "Ground Plaza Sparky V3 Viscose Hard",
+     "category": "Reactive Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      889,
+      892.5,
+      896.5,
+      900,
+      903,
+      906.5,
+      909,
+      911.5
+     ],
+     "sort": 12
+    },
+    {
+     "id": "hard/air-spectral",
+     "name": "Air Spectral",
+     "category": "Reactive Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      898,
+      909,
+      913,
+      917,
+      921,
+      924,
+      927,
+      929.5
+     ],
+     "sort": 13
+    },
+    {
+     "id": "hard/vt-aether-intermediate-s5-hard-bot-1",
+     "name": "VT Aether Intermediate S5 Hard Bot 1",
+     "category": "Reactive Tracking",
+     "subcategory": "Speed",
+     "thresholds": [
+      2300,
+      2550,
+      2800,
+      3050,
+      3235,
+      3375,
+      3565,
+      3725
+     ],
+     "sort": 14
+    },
+    {
+     "id": "hard/plink-palace",
+     "name": "Plink Palace",
+     "category": "Reactive Tracking",
+     "subcategory": "Speed",
+     "thresholds": [
+      2775,
+      2925,
+      3025,
+      3175,
+      3325,
+      3435,
+      3510,
+      3600
+     ],
+     "sort": 15
+    },
+    {
+     "id": "hard/air-pure-hard",
+     "name": "Air Pure Hard",
+     "category": "Reactive Tracking",
+     "subcategory": "Reading",
+     "thresholds": [
+      892,
+      897,
+      901,
+      905,
+      908,
+      912,
+      915,
+      916.5
+     ],
+     "sort": 16
+    },
+    {
+     "id": "hard/air-voltaic-invincible-4-slightly-slower",
+     "name": "Air Voltaic Invincible 4 Slightly Slower",
+     "category": "Reactive Tracking",
+     "subcategory": "Reading",
+     "thresholds": [
+      3125,
+      3325,
+      3475,
+      3675,
+      3850,
+      4025,
+      4175,
+      4300
+     ],
+     "sort": 17
+    },
+    {
+     "id": "hard/ww3t-voltaic",
+     "name": "ww3t Voltaic",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      131,
+      138,
+      144,
+      150,
+      157,
+      163,
+      170,
+      175
+     ],
+     "sort": 18
+    },
+    {
+     "id": "hard/voxtargetswitch-2-10-smaller",
+     "name": "voxTargetSwitch 2 10% Smaller",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      109,
+      115,
+      119,
+      123,
+      126,
+      130,
+      135,
+      140
+     ],
+     "sort": 19
+    },
+    {
+     "id": "hard/aimerz-static-switching-5-bot",
+     "name": "aimerz+ Static Switching 5 Bot",
+     "category": "Flick Tech",
+     "subcategory": "Speed",
+     "thresholds": [
+      131,
+      136,
+      142,
+      146,
+      150,
+      154,
+      158,
+      162
+     ],
+     "sort": 20
+    },
+    {
+     "id": "hard/1w5ts-reload",
+     "name": "1w5ts reload",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      117,
+      123,
+      130,
+      137,
+      144,
+      149,
+      156,
+      162
+     ],
+     "sort": 21
+    },
+    {
+     "id": "hard/beants-200",
+     "name": "beanTS 200%",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      123,
+      128,
+      134,
+      139,
+      144,
+      149,
+      155,
+      159
+     ],
+     "sort": 22
+    },
+    {
+     "id": "hard/staticswitchingvox-xsmall",
+     "name": "StaticSwitchingVox xSmall",
+     "category": "Flick Tech",
+     "subcategory": "Stability",
+     "thresholds": [
+      110,
+      118,
+      124,
+      130,
+      136,
+      142,
+      146,
+      151
+     ],
+     "sort": 23
+    },
+    {
+     "id": "hard/1w2ts-reload-smallflicks",
+     "name": "1w2ts reload smallflicks",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      145,
+      151,
+      157,
+      163,
+      168,
+      173,
+      179,
+      184
+     ],
+     "sort": 24
+    },
+    {
+     "id": "hard/eth-pasu-micro-hard",
+     "name": "eth Pasu Micro Hard",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      1260,
+      1350,
+      1420,
+      1500,
+      1575,
+      1650,
+      1750,
+      1800
+     ],
+     "sort": 25
+    },
+    {
+     "id": "hard/waldots",
+     "name": "waldoTS",
+     "category": "Flick Tech",
+     "subcategory": "Micro",
+     "thresholds": [
+      135,
+      142,
+      149,
+      155,
+      161,
+      167,
+      174,
+      178
+     ],
+     "sort": 26
+    },
+    {
+     "id": "hard/kints-voltaic",
+     "name": "kinTS Voltaic",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      65,
+      69,
+      74,
+      79,
+      83,
+      87,
+      90,
+      93
+     ],
+     "sort": 27
+    },
+    {
+     "id": "hard/domiswitch",
+     "name": "domiSwitch",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      5100,
+      5500,
+      5900,
+      6400,
+      6700,
+      7000,
+      7200,
+      7400
+     ],
+     "sort": 28
+    },
+    {
+     "id": "hard/b180t-voltaic",
+     "name": "B180T Voltaic",
+     "category": "Flick Tech",
+     "subcategory": "Post-Flick",
+     "thresholds": [
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      94,
+      98
+     ],
+     "sort": 29
+    },
+    {
+     "id": "hard/pasu-voltaic-reload",
+     "name": "Pasu Voltaic Reload",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      81,
+      88,
+      94,
+      100,
+      104,
+      109,
+      116,
+      122
+     ],
+     "sort": 30
+    },
+    {
+     "id": "hard/vt-bounceshot-viscose-hard",
+     "name": "VT Bounceshot Viscose Hard",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      720,
+      800,
+      850,
+      910,
+      960,
+      1020,
+      1100,
+      1190
+     ],
+     "sort": 31
+    },
+    {
+     "id": "hard/catclick",
+     "name": "CatClick",
+     "category": "Click Timing",
+     "subcategory": "Reading",
+     "thresholds": [
+      70,
+      76,
+      81,
+      86,
+      91,
+      99,
+      107,
+      112
+     ],
+     "sort": 32
+    },
+    {
+     "id": "hard/1w3ts-pasu-perfected-micro-goated",
+     "name": "1w3ts Pasu Perfected Micro Goated",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      980,
+      1060,
+      1140,
+      1230,
+      1320,
+      1420,
+      1510,
+      1580
+     ],
+     "sort": 33
+    },
+    {
+     "id": "hard/popcorn-mv-hard",
+     "name": "Popcorn MV Hard",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      340,
+      380,
+      410,
+      440,
+      480,
+      510,
+      560,
+      610
+     ],
+     "sort": 34
+    },
+    {
+     "id": "hard/skyclick-goated-hard",
+     "name": "skyClick Goated Hard",
+     "category": "Click Timing",
+     "subcategory": "Precision",
+     "thresholds": [
+      119,
+      127,
+      132,
+      140,
+      144,
+      148,
+      156,
+      164
+     ],
+     "sort": 35
+    },
+    {
+     "id": "hard/voxts-click-medium-10-smaller",
+     "name": "VoxTS Click Medium 10% Smaller",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      101,
+      107,
+      113,
+      118,
+      122,
+      127,
+      135,
+      142
+     ],
+     "sort": 36
+    },
+    {
+     "id": "hard/vt-floating-heads-viscose-hard",
+     "name": "VT Floating Heads Viscose Hard",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      780,
+      875,
+      930,
+      1000,
+      1080,
+      1150,
+      1200,
+      1260
+     ],
+     "sort": 37
+    },
+    {
+     "id": "hard/psalmts-viscose-click-hard",
+     "name": "psalmTS Viscose Click Hard",
+     "category": "Click Timing",
+     "subcategory": "Stability",
+     "thresholds": [
+      72,
+      79,
+      85,
+      88,
+      93,
+      99,
+      108,
+      114
+     ],
+     "sort": 38
+    }
+   ]
+  },
+  "voltaic_novice": {
+   "family": "voltaic",
+   "familyLabel": "Voltaic",
+   "days": [
+    {
+     "key": "Clicking",
+     "cats": [
+      "Clicking"
+     ],
+     "color": "#c79be8"
+    },
+    {
+     "key": "Tracking",
+     "cats": [
+      "Tracking"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Switching",
+     "cats": [
+      "Switching"
+     ],
+     "color": "#7fb4e8"
+    }
+   ],
+   "warm": [
+    [
+     "Tracking"
+    ],
+    [
+     "Switching"
+    ],
+    [
+     "Clicking"
+    ]
+   ],
+   "cut": "",
+   "rankNote": "Your rank here needs every scenario, like Voltaic's Complete ranks. Voltaic's own rank counts your best scenario in each subcategory, so it can be higher.",
+   "familyOrder": 2,
+   "familyBlurb": "The Voltaic Season 5.5 benchmarks, 21 scenarios at each difficulty.",
+   "credit": "Benchmarks by Voltaic. VDIM by Lowgravity56 and 4rk.",
+   "links": [
+    [
+     "Voltaic",
+     "https://voltaic.gg"
+    ]
+   ],
+   "planNote": "Six set routines from Voltaic, played in order.",
+   "label": "Novice",
+   "blurb": "Iron to Gold. Start here if you have not played Voltaic before.",
+   "ranks": [
+    "Iron",
+    "Bronze",
+    "Silver",
+    "Gold"
+   ],
+   "colors": [
+    "#5b6472",
+    "#9d8e7f",
+    "#cb7a3a",
+    "#b6bcc6",
+    "#e4ac2c"
+   ],
+   "enabled": true,
+   "planList": [
+    {
+     "key": "vdim_entry",
+     "label": "VDIM Entry",
+     "note": "For unranked players up to Bronze."
+    },
+    {
+     "key": "vdim_novice",
+     "label": "VDIM Novice",
+     "note": "For players from Bronze Complete up to Gold."
+    }
+   ],
+   "scenarios": [
+    {
+     "id": "voltaic_novice/vt-pasu-novice-s5",
+     "name": "VT Pasu Novice S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      555,
+      660,
+      745,
+      800
+     ],
+     "sort": 0
+    },
+    {
+     "id": "voltaic_novice/vt-popcorn-novice-s5",
+     "name": "VT Popcorn Novice S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      390,
+      500,
+      600,
+      720
+     ],
+     "sort": 1
+    },
+    {
+     "id": "voltaic_novice/vt-domiclick-novice-s5",
+     "name": "VT domiClick Novice S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      530,
+      640,
+      750,
+      860
+     ],
+     "sort": 2
+    },
+    {
+     "id": "voltaic_novice/vt-1w4ts-novice-s5",
+     "name": "VT 1w4ts Novice S5",
+     "category": "Clicking",
+     "subcategory": "Static",
+     "thresholds": [
+      820,
+      915,
+      1010,
+      1110
+     ],
+     "sort": 3
+    },
+    {
+     "id": "voltaic_novice/vt-ww5t-novice-s5",
+     "name": "VT ww5t Novice S5",
+     "category": "Clicking",
+     "subcategory": "Static",
+     "thresholds": [
+      990,
+      1090,
+      1190,
+      1290
+     ],
+     "sort": 4
+    },
+    {
+     "id": "voltaic_novice/vt-frogtagon-novice-s5",
+     "name": "VT Frogtagon Novice S5",
+     "category": "Clicking",
+     "subcategory": "Linear",
+     "thresholds": [
+      620,
+      740,
+      850,
+      980
+     ],
+     "sort": 5
+    },
+    {
+     "id": "voltaic_novice/vt-floating-heads-novice-s5",
+     "name": "VT Floating Heads Novice S5",
+     "category": "Clicking",
+     "subcategory": "Linear",
+     "thresholds": [
+      375,
+      460,
+      540,
+      640
+     ],
+     "sort": 6
+    },
+    {
+     "id": "voltaic_novice/vt-pgt-novice-s5",
+     "name": "VT PGT Novice S5",
+     "category": "Tracking",
+     "subcategory": "Precise",
+     "thresholds": [
+      1900,
+      2325,
+      2775,
+      3050
+     ],
+     "sort": 7
+    },
+    {
+     "id": "voltaic_novice/vt-snake-track-novice-s5",
+     "name": "VT Snake Track Novice S5",
+     "category": "Tracking",
+     "subcategory": "Precise",
+     "thresholds": [
+      2400,
+      2750,
+      3125,
+      3425
+     ],
+     "sort": 8
+    },
+    {
+     "id": "voltaic_novice/vt-aether-novice-s5",
+     "name": "VT Aether Novice S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      1525,
+      1900,
+      2250,
+      2650
+     ],
+     "sort": 9
+    },
+    {
+     "id": "voltaic_novice/vt-air-angelic-novice-s5",
+     "name": "VT Air Angelic Novice S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      2550,
+      3000,
+      3450,
+      3850
+     ],
+     "sort": 10
+    },
+    {
+     "id": "voltaic_novice/vt-ground-novice-s5",
+     "name": "VT Ground Novice S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      2100,
+      2500,
+      2825,
+      3100
+     ],
+     "sort": 11
+    },
+    {
+     "id": "voltaic_novice/vt-raw-control-novice-s5",
+     "name": "VT Raw Control Novice S5",
+     "category": "Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      2125,
+      2550,
+      2975,
+      3450
+     ],
+     "sort": 12
+    },
+    {
+     "id": "voltaic_novice/vt-controlsphere-novice-s5",
+     "name": "VT Controlsphere Novice S5",
+     "category": "Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      1575,
+      1950,
+      2400,
+      2900
+     ],
+     "sort": 13
+    },
+    {
+     "id": "voltaic_novice/vt-dotts-novice-s5",
+     "name": "VT DotTS Novice S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      845,
+      940,
+      1030,
+      1090
+     ],
+     "sort": 14
+    },
+    {
+     "id": "voltaic_novice/vt-voxts-novice-s5",
+     "name": "VT voxTS Novice S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      750,
+      860,
+      950,
+      1060
+     ],
+     "sort": 15
+    },
+    {
+     "id": "voltaic_novice/vt-eddiets-novice-s5",
+     "name": "VT EddieTS Novice S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      640,
+      730,
+      810,
+      890
+     ],
+     "sort": 16
+    },
+    {
+     "id": "voltaic_novice/vt-avasivets-novice-s5",
+     "name": "VT AvasiveTS Novice S5",
+     "category": "Switching",
+     "subcategory": "Evasive",
+     "thresholds": [
+      420,
+      490,
+      550,
+      600
+     ],
+     "sort": 17
+    },
+    {
+     "id": "voltaic_novice/vt-flyts-novice-s5",
+     "name": "VT FlyTS Novice S5",
+     "category": "Switching",
+     "subcategory": "Evasive",
+     "thresholds": [
+      420,
+      460,
+      500,
+      535
+     ],
+     "sort": 18
+    },
+    {
+     "id": "voltaic_novice/vt-controlts-novice-s5",
+     "name": "VT ControlTS Novice S5",
+     "category": "Switching",
+     "subcategory": "Stability",
+     "thresholds": [
+      340,
+      380,
+      420,
+      450
+     ],
+     "sort": 19
+    },
+    {
+     "id": "voltaic_novice/vt-penta-bounce-novice-s5",
+     "name": "VT Penta Bounce Novice S5",
+     "category": "Switching",
+     "subcategory": "Stability",
+     "thresholds": [
+      290,
+      340,
+      390,
+      445
+     ],
+     "sort": 20
+    }
+   ]
+  },
+  "voltaic_intermediate": {
+   "family": "voltaic",
+   "familyLabel": "Voltaic",
+   "days": [
+    {
+     "key": "Clicking",
+     "cats": [
+      "Clicking"
+     ],
+     "color": "#c79be8"
+    },
+    {
+     "key": "Tracking",
+     "cats": [
+      "Tracking"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Switching",
+     "cats": [
+      "Switching"
+     ],
+     "color": "#7fb4e8"
+    }
+   ],
+   "warm": [
+    [
+     "Tracking"
+    ],
+    [
+     "Switching"
+    ],
+    [
+     "Clicking"
+    ]
+   ],
+   "cut": "",
+   "rankNote": "Your rank here needs every scenario, like Voltaic's Complete ranks. Voltaic's own rank counts your best scenario in each subcategory, so it can be higher.",
+   "familyOrder": 2,
+   "familyBlurb": "The Voltaic Season 5.5 benchmarks, 21 scenarios at each difficulty.",
+   "credit": "Benchmarks by Voltaic. VDIM by Lowgravity56 and 4rk.",
+   "links": [
+    [
+     "Voltaic",
+     "https://voltaic.gg"
+    ]
+   ],
+   "planNote": "Six set routines from Voltaic, played in order.",
+   "label": "Intermediate",
+   "blurb": "Platinum to Master. For when Novice is mostly Gold.",
+   "ranks": [
+    "Platinum",
+    "Diamond",
+    "Jade",
+    "Master"
+   ],
+   "colors": [
+    "#5b6472",
+    "#2fcfc2",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb"
+   ],
+   "enabled": true,
+   "planList": [
+    {
+     "key": "vdim_adept",
+     "label": "VDIM Adept",
+     "note": "For players from Gold Complete up to Diamond."
+    },
+    {
+     "key": "vdim_intermediate",
+     "label": "VDIM Intermediate",
+     "note": "For players from Diamond Complete up to Master."
+    }
+   ],
+   "scenarios": [
+    {
+     "id": "voltaic_intermediate/vt-pasu-intermediate-s5",
+     "name": "VT Pasu Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      770,
+      850,
+      930,
+      980
+     ],
+     "sort": 0
+    },
+    {
+     "id": "voltaic_intermediate/vt-popcorn-intermediate-s5",
+     "name": "VT Popcorn Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      600,
+      690,
+      780,
+      860
+     ],
+     "sort": 1
+    },
+    {
+     "id": "voltaic_intermediate/vt-domiclick-intermediate-s5",
+     "name": "VT domiClick Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      700,
+      800,
+      920,
+      1010
+     ],
+     "sort": 2
+    },
+    {
+     "id": "voltaic_intermediate/vt-1w3ts-intermediate-s5",
+     "name": "VT 1w3ts Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Static",
+     "thresholds": [
+      1120,
+      1220,
+      1300,
+      1380
+     ],
+     "sort": 3
+    },
+    {
+     "id": "voltaic_intermediate/vt-ww5t-intermediate-s5",
+     "name": "VT ww5t Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Static",
+     "thresholds": [
+      1310,
+      1400,
+      1490,
+      1560
+     ],
+     "sort": 4
+    },
+    {
+     "id": "voltaic_intermediate/vt-frogtagon-intermediate-s5",
+     "name": "VT Frogtagon Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Linear",
+     "thresholds": [
+      940,
+      1040,
+      1140,
+      1230
+     ],
+     "sort": 5
+    },
+    {
+     "id": "voltaic_intermediate/vt-floating-heads-intermediate-s5",
+     "name": "VT Floating Heads Intermediate S5",
+     "category": "Clicking",
+     "subcategory": "Linear",
+     "thresholds": [
+      610,
+      690,
+      770,
+      860
+     ],
+     "sort": 6
+    },
+    {
+     "id": "voltaic_intermediate/vt-pgt-intermediate-s5",
+     "name": "VT PGT Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Precise",
+     "thresholds": [
+      2275,
+      2675,
+      3050,
+      3325
+     ],
+     "sort": 7
+    },
+    {
+     "id": "voltaic_intermediate/vt-snake-track-intermediate-s5",
+     "name": "VT Snake Track Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Precise",
+     "thresholds": [
+      2800,
+      3175,
+      3500,
+      3750
+     ],
+     "sort": 8
+    },
+    {
+     "id": "voltaic_intermediate/vt-aether-intermediate-s5",
+     "name": "VT Aether Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      2175,
+      2550,
+      2900,
+      3175
+     ],
+     "sort": 9
+    },
+    {
+     "id": "voltaic_intermediate/vt-air-angelic-intermediate-s5",
+     "name": "VT Air Angelic Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      3750,
+      4200,
+      4500,
+      4725
+     ],
+     "sort": 10
+    },
+    {
+     "id": "voltaic_intermediate/vt-ground-intermediate-s5",
+     "name": "VT Ground Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      2550,
+      2850,
+      3100,
+      3350
+     ],
+     "sort": 11
+    },
+    {
+     "id": "voltaic_intermediate/vt-raw-control-intermediate-s5",
+     "name": "VT Raw Control Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      2775,
+      3200,
+      3550,
+      3875
+     ],
+     "sort": 12
+    },
+    {
+     "id": "voltaic_intermediate/vt-controlsphere-intermediate-s5",
+     "name": "VT Controlsphere Intermediate S5",
+     "category": "Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      2750,
+      3175,
+      3525,
+      3825
+     ],
+     "sort": 13
+    },
+    {
+     "id": "voltaic_intermediate/vt-dotts-intermediate-s5",
+     "name": "VT DotTS Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      1110,
+      1180,
+      1230,
+      1280
+     ],
+     "sort": 14
+    },
+    {
+     "id": "voltaic_intermediate/vt-voxts-intermediate-s5",
+     "name": "VT voxTS Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      1000,
+      1090,
+      1170,
+      1240
+     ],
+     "sort": 15
+    },
+    {
+     "id": "voltaic_intermediate/vt-eddiets-intermediate-s5",
+     "name": "VT EddieTS Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      880,
+      950,
+      1020,
+      1080
+     ],
+     "sort": 16
+    },
+    {
+     "id": "voltaic_intermediate/vt-avasivets-intermediate-s5",
+     "name": "VT AvasiveTS Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Evasive",
+     "thresholds": [
+      380,
+      440,
+      500,
+      560
+     ],
+     "sort": 17
+    },
+    {
+     "id": "voltaic_intermediate/vt-flyts-intermediate-s5",
+     "name": "VT FlyTS Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Evasive",
+     "thresholds": [
+      520,
+      570,
+      610,
+      650
+     ],
+     "sort": 18
+    },
+    {
+     "id": "voltaic_intermediate/vt-controlts-intermediate-s5",
+     "name": "VT ControlTS Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Stability",
+     "thresholds": [
+      420,
+      460,
+      485,
+      520
+     ],
+     "sort": 19
+    },
+    {
+     "id": "voltaic_intermediate/vt-penta-bounce-intermediate-s5",
+     "name": "VT Penta Bounce Intermediate S5",
+     "category": "Switching",
+     "subcategory": "Stability",
+     "thresholds": [
+      450,
+      490,
+      540,
+      580
+     ],
+     "sort": 20
+    }
+   ]
+  },
+  "voltaic_advanced": {
+   "family": "voltaic",
+   "familyLabel": "Voltaic",
+   "days": [
+    {
+     "key": "Clicking",
+     "cats": [
+      "Clicking"
+     ],
+     "color": "#c79be8"
+    },
+    {
+     "key": "Tracking",
+     "cats": [
+      "Tracking"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Switching",
+     "cats": [
+      "Switching"
+     ],
+     "color": "#7fb4e8"
+    }
+   ],
+   "warm": [
+    [
+     "Tracking"
+    ],
+    [
+     "Switching"
+    ],
+    [
+     "Clicking"
+    ]
+   ],
+   "cut": "",
+   "rankNote": "Your rank here needs every scenario, like Voltaic's Complete ranks. Voltaic's own rank counts your best scenario in each subcategory, so it can be higher.",
+   "familyOrder": 2,
+   "familyBlurb": "The Voltaic Season 5.5 benchmarks, 21 scenarios at each difficulty.",
+   "credit": "Benchmarks by Voltaic. VDIM by Lowgravity56 and 4rk.",
+   "links": [
+    [
+     "Voltaic",
+     "https://voltaic.gg"
+    ]
+   ],
+   "planNote": "Six set routines from Voltaic, played in order.",
+   "label": "Advanced",
+   "blurb": "Grandmaster to Celestial. For players at or near Master.",
+   "ranks": [
+    "Grandmaster",
+    "Nova",
+    "Astra",
+    "Celestial"
+   ],
+   "colors": [
+    "#5b6472",
+    "#f2c230",
+    "#9a6bff",
+    "#f0475c",
+    "#4fd8f5"
+   ],
+   "enabled": true,
+   "planList": [
+    {
+     "key": "vdim_advanced",
+     "label": "VDIM Advanced",
+     "note": "For players from Master Complete up to Nova."
+    },
+    {
+     "key": "vdim_elite",
+     "label": "VDIM Elite",
+     "note": "For players aspiring to get Astra or higher."
+    }
+   ],
+   "scenarios": [
+    {
+     "id": "voltaic_advanced/vt-pasu-advanced-s5",
+     "name": "VT Pasu Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      910,
+      1020,
+      1110,
+      1230
+     ],
+     "sort": 0
+    },
+    {
+     "id": "voltaic_advanced/vt-popcorn-advanced-s5",
+     "name": "VT Popcorn Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      660,
+      770,
+      870,
+      980
+     ],
+     "sort": 1
+    },
+    {
+     "id": "voltaic_advanced/vt-domiclick-advanced-s5",
+     "name": "VT domiClick Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Dynamic",
+     "thresholds": [
+      870,
+      980,
+      1080,
+      1175
+     ],
+     "sort": 2
+    },
+    {
+     "id": "voltaic_advanced/vt-1w2ts-advanced-s5",
+     "name": "VT 1w2ts Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Static",
+     "thresholds": [
+      1310,
+      1420,
+      1500,
+      1600
+     ],
+     "sort": 3
+    },
+    {
+     "id": "voltaic_advanced/vt-ww5t-advanced-s5",
+     "name": "VT ww5t Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Static",
+     "thresholds": [
+      1480,
+      1590,
+      1690,
+      1780
+     ],
+     "sort": 4
+    },
+    {
+     "id": "voltaic_advanced/vt-frogtagon-advanced-s5",
+     "name": "VT Frogtagon Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Linear",
+     "thresholds": [
+      1080,
+      1200,
+      1310,
+      1450
+     ],
+     "sort": 5
+    },
+    {
+     "id": "voltaic_advanced/vt-floating-heads-advanced-s5",
+     "name": "VT Floating Heads Advanced S5",
+     "category": "Clicking",
+     "subcategory": "Linear",
+     "thresholds": [
+      740,
+      840,
+      930,
+      1050
+     ],
+     "sort": 6
+    },
+    {
+     "id": "voltaic_advanced/vt-pgt-advanced-s5",
+     "name": "VT PGT Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Precise",
+     "thresholds": [
+      2800,
+      3225,
+      3660,
+      4075
+     ],
+     "sort": 7
+    },
+    {
+     "id": "voltaic_advanced/vt-snake-track-advanced-s5",
+     "name": "VT Snake Track Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Precise",
+     "thresholds": [
+      3100,
+      3500,
+      3800,
+      4100
+     ],
+     "sort": 8
+    },
+    {
+     "id": "voltaic_advanced/vt-aether-advanced-s5",
+     "name": "VT Aether Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      2750,
+      3200,
+      3550,
+      3875
+     ],
+     "sort": 9
+    },
+    {
+     "id": "voltaic_advanced/vt-air-angelic-advanced-s5",
+     "name": "VT Air Angelic Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      4400,
+      4625,
+      4800,
+      4950
+     ],
+     "sort": 10
+    },
+    {
+     "id": "voltaic_advanced/vt-ground-advanced-s5",
+     "name": "VT Ground Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Reactive",
+     "thresholds": [
+      2900,
+      3200,
+      3500,
+      3725
+     ],
+     "sort": 11
+    },
+    {
+     "id": "voltaic_advanced/vt-raw-control-advanced-s5",
+     "name": "VT Raw Control Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      3175,
+      3575,
+      3900,
+      4225
+     ],
+     "sort": 12
+    },
+    {
+     "id": "voltaic_advanced/vt-controlsphere-advanced-s5",
+     "name": "VT Controlsphere Advanced S5",
+     "category": "Tracking",
+     "subcategory": "Control",
+     "thresholds": [
+      3100,
+      3500,
+      3800,
+      4100
+     ],
+     "sort": 13
+    },
+    {
+     "id": "voltaic_advanced/vt-dotts-advanced-s5",
+     "name": "VT DotTS Advanced S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      1270,
+      1340,
+      1400,
+      1470
+     ],
+     "sort": 14
+    },
+    {
+     "id": "voltaic_advanced/vt-voxts-advanced-s5",
+     "name": "VT voxTS Advanced S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      1170,
+      1250,
+      1320,
+      1400
+     ],
+     "sort": 15
+    },
+    {
+     "id": "voltaic_advanced/vt-eddiets-advanced-s5",
+     "name": "VT EddieTS Advanced S5",
+     "category": "Switching",
+     "subcategory": "Speed",
+     "thresholds": [
+      980,
+      1090,
+      1190,
+      1280
+     ],
+     "sort": 16
+    },
+    {
+     "id": "voltaic_advanced/vt-avasivets-advanced-s5",
+     "name": "VT AvasiveTS Advanced S5",
+     "category": "Switching",
+     "subcategory": "Evasive",
+     "thresholds": [
+      510,
+      560,
+      610,
+      670
+     ],
+     "sort": 17
+    },
+    {
+     "id": "voltaic_advanced/vt-flyts-advanced-s5",
+     "name": "VT FlyTS Advanced S5",
+     "category": "Switching",
+     "subcategory": "Evasive",
+     "thresholds": [
+      540,
+      600,
+      650,
+      690
+     ],
+     "sort": 18
+    },
+    {
+     "id": "voltaic_advanced/vt-controlts-advanced-s5",
+     "name": "VT ControlTS Advanced S5",
+     "category": "Switching",
+     "subcategory": "Stability",
+     "thresholds": [
+      450,
+      490,
+      520,
+      550
+     ],
+     "sort": 19
+    },
+    {
+     "id": "voltaic_advanced/vt-penta-bounce-advanced-s5",
+     "name": "VT Penta Bounce Advanced S5",
+     "category": "Switching",
+     "subcategory": "Stability",
+     "thresholds": [
+      520,
+      580,
+      620,
+      660
+     ],
+     "sort": 20
+    }
+   ]
+  },
+  "jadeair_fundamentals": {
+   "family": "jadeair",
+   "familyLabel": "Jade Palace Air",
+   "cut": "",
+   "days": [
+    {
+     "key": "Everything",
+     "cats": [
+      "Fundamentals"
+     ],
+     "color": "#6fd0b0"
+    }
+   ],
+   "warm": [],
+   "familyOrder": 3,
+   "familyBlurb": "Tracking and reading targets in the air.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Fundamentals",
+   "blurb": "Iron to Master on a few scenarios. Every one is in every session.",
+   "ranks": [
+    "Iron",
+    "Bronze",
+    "Silver",
+    "Gold",
+    "Platinum",
+    "Diamond",
+    "Jade",
+    "Master"
+   ],
+   "cycle": [
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Test"
+   ],
+   "colors": [
+    "#5b6472",
+    "#9d8e7f",
+    "#cb7a3a",
+    "#b6bcc6",
+    "#e4ac2c",
+    "#2fcfc2",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeair_fundamentals/air-angelic-invincible-2-80",
+     "name": "Air Angelic Invincible 2 80%",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      2300,
+      2500,
+      2700,
+      2900,
+      3100,
+      3300,
+      3500,
+      3700
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeair_fundamentals/air-voltaic-easy-invincible-4-80",
+     "name": "Air Voltaic Easy Invincible 4 80%",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      1700,
+      2000,
+      2300,
+      2650,
+      3000,
+      3350,
+      3700,
+      4000
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeair_fundamentals/vt-aether-novice-s5-bot-2",
+     "name": "VT Aether Novice S5 Bot 2",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      1750,
+      2150,
+      2550,
+      2950,
+      3350,
+      3750,
+      4150,
+      4450
+     ],
+     "sort": 2
+    }
+   ]
+  },
+  "jadeair_easy": {
+   "family": "jadeair",
+   "familyLabel": "Jade Palace Air",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Hybrid",
+     "cats": [
+      "Hybrid"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Technique",
+     "cats": [
+      "Technique",
+      "Underaim"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Hybrid"
+    ],
+    [
+     "Technique",
+     "Underaim"
+    ]
+   ],
+   "familyOrder": 3,
+   "familyBlurb": "Tracking and reading targets in the air.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Easy",
+   "blurb": "Diamond to Nova across 20 scenarios.",
+   "ranks": [
+    "Diamond",
+    "Jade",
+    "Master",
+    "Grandmaster",
+    "Nova"
+   ],
+   "colors": [
+    "#5b6472",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb",
+    "#f2c230",
+    "#9a6bff"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeair_easy/air-palace",
+     "name": "Air Palace",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      877,
+      886,
+      894,
+      901,
+      907
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeair_easy/air-pure-perfected-easy",
+     "name": "Air Pure Perfected Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      898,
+      905,
+      911,
+      916,
+      920
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeair_easy/air-angelic-easier",
+     "name": "Air Angelic Easier",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      921,
+      927,
+      932,
+      936,
+      939
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadeair_easy/air-voltaic-easy",
+     "name": "Air Voltaic Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      872,
+      881,
+      889,
+      896,
+      902
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadeair_easy/air-voltaic-easy-invincible-4",
+     "name": "Air Voltaic Easy Invincible 4",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3100,
+      3500,
+      3900,
+      4200,
+      4500
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadeair_easy/air-voltaic-invincible-7-easy",
+     "name": "Air Voltaic Invincible 7 Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2800,
+      3150,
+      3450,
+      3700,
+      3900
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadeair_easy/hizkuairpalace-easy",
+     "name": "hizkuAirPalace Easy",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      2700,
+      3000,
+      3300,
+      3600,
+      3900
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadeair_easy/air-celestial-no-ufo-medium",
+     "name": "Air CELESTIAL No UFO Medium",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      889,
+      895,
+      901,
+      907,
+      913
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadeair_easy/air-spectral-easy",
+     "name": "Air Spectral Easy",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      917,
+      922,
+      927,
+      932,
+      936
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadeair_easy/air-palace-smooth",
+     "name": "Air Palace Smooth",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      887,
+      894,
+      900,
+      905,
+      909
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadeair_easy/air-smooth-revosect-int",
+     "name": "Air Smooth Revosect Int",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      879,
+      888,
+      896,
+      903,
+      909
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadeair_easy/air-pure-revosect-int",
+     "name": "Air Pure Revosect Int",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      872,
+      881,
+      889,
+      896,
+      902
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadeair_easy/leisphere-easy",
+     "name": "Leisphere Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3400,
+      3750,
+      4050,
+      4300,
+      4500
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadeair_easy/aa4v-ow-easy",
+     "name": "AA4V OW Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3300,
+      3650,
+      3950,
+      4200,
+      4450
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadeair_easy/pasutrack-rct-evo-easy",
+     "name": "Pasutrack RCT Evo Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      2800,
+      3200,
+      3600,
+      3900,
+      4150
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadeair_easy/controlsphere-ow",
+     "name": "Controlsphere OW",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      7000,
+      8250,
+      9250,
+      10000,
+      10500
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadeair_easy/air-angelic-invincible-2",
+     "name": "Air Angelic Invincible 2",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3300,
+      3600,
+      3900,
+      4250,
+      4500
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadeair_easy/vt-aether-novice-s5-hard-bot-1",
+     "name": "VT Aether Novice S5 Hard Bot 1",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3000,
+      3250,
+      3500,
+      3750,
+      4000
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadeair_easy/air-angelic-4-voltaic-easy",
+     "name": "Air Angelic 4 Voltaic Easy",
+     "category": "Underaim",
+     "subcategory": "Underaim",
+     "thresholds": [
+      3500,
+      3800,
+      4100,
+      4400,
+      4700
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadeair_easy/vt-aether-intermediate-s5-bot-2",
+     "name": "VT Aether Intermediate S5 Bot 2",
+     "category": "Underaim",
+     "subcategory": "Underaim",
+     "thresholds": [
+      2900,
+      3200,
+      3500,
+      3800,
+      4100
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadeair_hard": {
+   "family": "jadeair",
+   "familyLabel": "Jade Palace Air",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Hybrid",
+     "cats": [
+      "Hybrid"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Technique",
+     "cats": [
+      "Technique",
+      "Underaim"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Hybrid"
+    ],
+    [
+     "Technique",
+     "Underaim"
+    ]
+   ],
+   "familyOrder": 3,
+   "familyBlurb": "Tracking and reading targets in the air.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Hard",
+   "blurb": "Grandmaster to Transcendent across 20 scenarios.",
+   "ranks": [
+    "Grandmaster",
+    "Nova",
+    "Astra",
+    "Celestial",
+    "Transcendent"
+   ],
+   "colors": [
+    "#5b6472",
+    "#f2c230",
+    "#9a6bff",
+    "#f0475c",
+    "#4fd8f5",
+    "#f5a3f2"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeair_hard/air-palace-advanced",
+     "name": "Air Palace Advanced",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      885,
+      893,
+      901,
+      908,
+      915
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeair_hard/air-pure-perfected",
+     "name": "Air Pure Perfected",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      906,
+      910,
+      914,
+      918,
+      924
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeair_hard/air-angelic",
+     "name": "Air Angelic",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      922,
+      926,
+      930,
+      934,
+      940
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadeair_hard/air-voltaic",
+     "name": "Air Voltaic",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      882,
+      887,
+      892,
+      897,
+      904
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadeair_hard/air-voltaic-invincible-4",
+     "name": "Air Voltaic Invincible 4",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3350,
+      3700,
+      4000,
+      4250,
+      4650
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadeair_hard/air-voltaic-invincible-7",
+     "name": "Air Voltaic Invincible 7",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2850,
+      3150,
+      3550,
+      3825,
+      4200
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadeair_hard/hizkuairpalace",
+     "name": "hizkuAirPalace",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      2850,
+      3150,
+      3400,
+      3675,
+      4000
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadeair_hard/air-celestial-harder",
+     "name": "Air CELESTIAL Harder",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      883,
+      891,
+      897,
+      901,
+      906
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadeair_hard/air-spectral",
+     "name": "Air Spectral",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      918,
+      925,
+      930,
+      934,
+      939
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadeair_hard/air-palace-smooth-advanced",
+     "name": "Air Palace Smooth Advanced",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      892,
+      900,
+      907,
+      912,
+      919
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadeair_hard/air-smooth-revosect",
+     "name": "Air Smooth Revosect",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      884,
+      892,
+      900,
+      907,
+      915
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadeair_hard/air-pure-revosect",
+     "name": "Air Pure Revosect",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      882,
+      890,
+      898,
+      905,
+      912
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadeair_hard/leisphere",
+     "name": "Leisphere",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3450,
+      3800,
+      4100,
+      4350,
+      4700
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadeair_hard/aa4v-ow",
+     "name": "AA4V OW",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3600,
+      3900,
+      4150,
+      4400,
+      4750
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadeair_hard/pasutrack-rct-evo",
+     "name": "Pasutrack RCT Evo",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3200,
+      3500,
+      3800,
+      4100,
+      4425
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadeair_hard/controlsphere-ow-150",
+     "name": "Controlsphere OW 150%",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      8400,
+      9000,
+      9600,
+      10200,
+      11200
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadeair_hard/air-angelic-invincible-6",
+     "name": "Air Angelic invincible 6",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      4200,
+      4400,
+      4600,
+      4800,
+      5025
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadeair_hard/vt-aether-intermediate-s5-hard-bot-1",
+     "name": "VT Aether Intermediate S5 Hard Bot 1",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      3000,
+      3275,
+      3550,
+      3825,
+      4200
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadeair_hard/air-angelic-4-voltaic",
+     "name": "Air Angelic 4 Voltaic",
+     "category": "Underaim",
+     "subcategory": "Underaim",
+     "thresholds": [
+      3600,
+      3900,
+      4150,
+      4400,
+      4825
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadeair_hard/vt-aether-advanced-s5-bot-2",
+     "name": "VT Aether Advanced S5 bot 2",
+     "category": "Underaim",
+     "subcategory": "Underaim",
+     "thresholds": [
+      3250,
+      3600,
+      3900,
+      4150,
+      4500
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadedynamic_fundamentals": {
+   "family": "jadedynamic",
+   "familyLabel": "Jade Palace Dynamic",
+   "cut": "",
+   "days": [
+    {
+     "key": "Everything",
+     "cats": [
+      "Fundamentals"
+     ],
+     "color": "#6fd0b0"
+    }
+   ],
+   "warm": [],
+   "familyOrder": 4,
+   "familyBlurb": "Clicking targets that move.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Fundamentals",
+   "blurb": "Iron to Master on a few scenarios. Every one is in every session.",
+   "ranks": [
+    "Iron",
+    "Bronze",
+    "Silver",
+    "Gold",
+    "Platinum",
+    "Diamond",
+    "Jade",
+    "Master"
+   ],
+   "cycle": [
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Test"
+   ],
+   "colors": [
+    "#5b6472",
+    "#9d8e7f",
+    "#cb7a3a",
+    "#b6bcc6",
+    "#e4ac2c",
+    "#2fcfc2",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadedynamic_fundamentals/pasu-viscose-entry-small",
+     "name": "Pasu Viscose Entry Small",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      470,
+      600,
+      730,
+      860,
+      990,
+      1120,
+      1250,
+      1380
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadedynamic_fundamentals/voxts-click-easier",
+     "name": "VoxTS Click Easier",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadedynamic_fundamentals/popcorn-palace-easier",
+     "name": "Popcorn Palace Easier",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      330,
+      420,
+      510,
+      590,
+      670,
+      740,
+      810,
+      870
+     ],
+     "sort": 2
+    }
+   ]
+  },
+  "jadedynamic_easy": {
+   "family": "jadedynamic",
+   "familyLabel": "Jade Palace Dynamic",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Arc",
+     "cats": [
+      "Arc"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Evasive",
+     "cats": [
+      "Evasive",
+      "Linear"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Arc"
+    ],
+    [
+     "Evasive",
+     "Linear"
+    ]
+   ],
+   "familyOrder": 4,
+   "familyBlurb": "Clicking targets that move.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Easy",
+   "blurb": "Diamond to Nova across 20 scenarios.",
+   "ranks": [
+    "Diamond",
+    "Jade",
+    "Master",
+    "Grandmaster",
+    "Nova"
+   ],
+   "colors": [
+    "#5b6472",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb",
+    "#f2c230",
+    "#9a6bff"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadedynamic_easy/pasu-palace-easy",
+     "name": "Pasu Palace Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      90,
+      101,
+      112,
+      122,
+      132
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadedynamic_easy/pasu-voltaic-easy",
+     "name": "Pasu Voltaic Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      80,
+      89,
+      98,
+      107,
+      115
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadedynamic_easy/pasu-reload-goated",
+     "name": "Pasu Reload Goated",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      103,
+      114,
+      125,
+      136,
+      147
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadedynamic_easy/combinedclick-easy",
+     "name": "CombinedClick Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      76,
+      88,
+      98,
+      107,
+      116
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadedynamic_easy/controlswitch-click-easy",
+     "name": "Controlswitch Click Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      75,
+      85,
+      94,
+      104,
+      113
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadedynamic_easy/pasu-vp-easy",
+     "name": "Pasu VP Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      910,
+      1000,
+      1090,
+      1180,
+      1260
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadedynamic_easy/popcorn-palace-easy",
+     "name": "Popcorn Palace Easy",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      570,
+      720,
+      860,
+      980,
+      1100
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadedynamic_easy/popcorn-mv-easier",
+     "name": "Popcorn MV Easier",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      400,
+      480,
+      560,
+      640,
+      720
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadedynamic_easy/aimerz-hopclick-easy-s1",
+     "name": "Aimerz+ hopClick Easy S1",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      870,
+      1010,
+      1140,
+      1260,
+      1370
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadedynamic_easy/leapcorn-pure-easy",
+     "name": "Leapcorn Pure Easy",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      60,
+      70,
+      80,
+      90,
+      100
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadedynamic_easy/b180-voltaic",
+     "name": "B180 Voltaic",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      78,
+      87,
+      96,
+      104,
+      112
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadedynamic_easy/leap-180-avasive-easy",
+     "name": "Leap 180 Avasive Easy",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      70,
+      82,
+      92,
+      102,
+      112
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadedynamic_easy/flow-easy",
+     "name": "Flow Easy",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      950,
+      1050,
+      1150,
+      1240,
+      1330
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadedynamic_easy/1w4t-pasu-raspberry-jade",
+     "name": "1w4t Pasu Raspberry Jade",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      76,
+      88,
+      100,
+      112,
+      124
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadedynamic_easy/cat-purrclick-easy",
+     "name": "cAt purrClick Easy",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      1040,
+      1120,
+      1200,
+      1280,
+      1360
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadedynamic_easy/snowclick-revosect-int",
+     "name": "SnowClick Revosect Int",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      740,
+      820,
+      900,
+      980,
+      1060
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadedynamic_easy/beanclick-wide-8-bots-easy",
+     "name": "BeanClick Wide 8 Bots Easy",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      138,
+      150,
+      165,
+      174,
+      186
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadedynamic_easy/beanclick-euphoric-novice",
+     "name": "beanClick Euphoric Novice",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      132,
+      144,
+      156,
+      168,
+      180
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadedynamic_easy/psalmts-viscose-click",
+     "name": "psalmTS Viscose Click",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      80,
+      88,
+      96,
+      104,
+      112
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadedynamic_easy/vt-floating-heads-intermediate-s5-hard",
+     "name": "VT Floating Heads Intermediate S5 Hard",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      550,
+      650,
+      740,
+      830,
+      920
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadedynamic_hard": {
+   "family": "jadedynamic",
+   "familyLabel": "Jade Palace Dynamic",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Arc",
+     "cats": [
+      "Arc"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Evasive",
+     "cats": [
+      "Evasive",
+      "Linear"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Arc"
+    ],
+    [
+     "Evasive",
+     "Linear"
+    ]
+   ],
+   "familyOrder": 4,
+   "familyBlurb": "Clicking targets that move.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Hard",
+   "blurb": "Grandmaster to Transcendent across 20 scenarios.",
+   "ranks": [
+    "Grandmaster",
+    "Nova",
+    "Astra",
+    "Celestial",
+    "Transcendent"
+   ],
+   "colors": [
+    "#5b6472",
+    "#f2c230",
+    "#9a6bff",
+    "#f0475c",
+    "#4fd8f5",
+    "#f5a3f2"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadedynamic_hard/pasu-palace",
+     "name": "Pasu Palace",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      101,
+      113,
+      124,
+      135,
+      157
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadedynamic_hard/pasu-voltaic",
+     "name": "Pasu Voltaic",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      92,
+      104,
+      115,
+      126,
+      144
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadedynamic_hard/pasu-small-reload",
+     "name": "pasu small reload",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      98,
+      112,
+      124,
+      136,
+      156
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadedynamic_hard/combinedclick",
+     "name": "CombinedClick",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      78,
+      94,
+      108,
+      120,
+      142
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadedynamic_hard/controlswitch-click",
+     "name": "Controlswitch Click",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      80,
+      92,
+      104,
+      115,
+      138
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadedynamic_hard/pasu-vp",
+     "name": "Pasu VP",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      1000,
+      1120,
+      1230,
+      1340,
+      1560
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadedynamic_hard/popcorn-palace",
+     "name": "Popcorn Palace",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      620,
+      740,
+      840,
+      940,
+      1140
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadedynamic_hard/popcorn-mv-advanced",
+     "name": "Popcorn MV Advanced",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      350,
+      440,
+      520,
+      600,
+      740
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadedynamic_hard/aimerz-hopclick-hard-s1",
+     "name": "Aimerz+ hopClick Hard S1",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      970,
+      1070,
+      1160,
+      1240,
+      1520
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadedynamic_hard/leapcorn-pure",
+     "name": "Leapcorn Pure",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      68,
+      78,
+      88,
+      98,
+      120
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadedynamic_hard/vt-bounceshot-viscose-expert",
+     "name": "VT Bounceshot Viscose Expert",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      840,
+      960,
+      1080,
+      1200,
+      1440
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadedynamic_hard/leap-180-avasive",
+     "name": "Leap 180 Avasive",
+     "category": "Arc",
+     "subcategory": "Arc",
+     "thresholds": [
+      76,
+      88,
+      98,
+      108,
+      135
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadedynamic_hard/flow",
+     "name": "Flow",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      1100,
+      1220,
+      1350,
+      1470,
+      1680
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadedynamic_hard/1w4t-pasu-raspberry-master",
+     "name": "1w4t Pasu Raspberry Master",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      86,
+      102,
+      118,
+      132,
+      162
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadedynamic_hard/cat-purrclick-hard",
+     "name": "cAt purrClick Hard",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      950,
+      1100,
+      1250,
+      1390,
+      1610
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadedynamic_hard/snowclick-revosect",
+     "name": "SnowClick Revosect",
+     "category": "Evasive",
+     "subcategory": "Evasive",
+     "thresholds": [
+      750,
+      880,
+      1000,
+      1120,
+      1330
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadedynamic_hard/beanclick-wide-8-bots",
+     "name": "BeanClick Wide 8 Bots",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      145,
+      160,
+      175,
+      188,
+      220
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadedynamic_hard/beanclick-euphoric",
+     "name": "beanClick Euphoric",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      148,
+      162,
+      172,
+      182,
+      206
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadedynamic_hard/psalmts-viscose-click-expert",
+     "name": "psalmTS Viscose Click Expert",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      76,
+      88,
+      100,
+      112,
+      135
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadedynamic_hard/vt-floating-heads-advanced-s5-hard",
+     "name": "VT Floating Heads Advanced S5 Hard",
+     "category": "Linear",
+     "subcategory": "Linear",
+     "thresholds": [
+      580,
+      700,
+      800,
+      900,
+      1070
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadeground_fundamentals": {
+   "family": "jadeground",
+   "familyLabel": "Jade Palace Ground",
+   "cut": "",
+   "days": [
+    {
+     "key": "Everything",
+     "cats": [
+      "Fundamentals"
+     ],
+     "color": "#6fd0b0"
+    }
+   ],
+   "warm": [],
+   "familyOrder": 5,
+   "familyBlurb": "Tracking targets that strafe on the ground.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Fundamentals",
+   "blurb": "Iron to Master on a few scenarios. Every one is in every session.",
+   "ranks": [
+    "Iron",
+    "Bronze",
+    "Silver",
+    "Gold",
+    "Platinum",
+    "Diamond",
+    "Jade",
+    "Master"
+   ],
+   "cycle": [
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Test"
+   ],
+   "colors": [
+    "#5b6472",
+    "#9d8e7f",
+    "#cb7a3a",
+    "#b6bcc6",
+    "#e4ac2c",
+    "#2fcfc2",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeground_fundamentals/close-long-strafes-invincible",
+     "name": "Close Long Strafes Invincible",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      6000,
+      8000,
+      10000,
+      12000,
+      14000,
+      15500,
+      17000,
+      18000
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeground_fundamentals/ground-plaza-sparky-v3-invincible-5",
+     "name": "Ground Plaza Sparky v3 Invincible 5",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      2500,
+      2900,
+      3300,
+      3700,
+      4000,
+      4200,
+      4400,
+      4600
+     ],
+     "sort": 1
+    }
+   ]
+  },
+  "jadeground_easy": {
+   "family": "jadeground",
+   "familyLabel": "Jade Palace Ground",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Hybrid",
+     "cats": [
+      "Hybrid"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Technique",
+     "cats": [
+      "Technique",
+      "Prediction Cancelling"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Hybrid"
+    ],
+    [
+     "Technique",
+     "Prediction Cancelling"
+    ]
+   ],
+   "familyOrder": 5,
+   "familyBlurb": "Tracking targets that strafe on the ground.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Easy",
+   "blurb": "Diamond to Nova across 20 scenarios.",
+   "ranks": [
+    "Diamond",
+    "Jade",
+    "Master",
+    "Grandmaster",
+    "Nova"
+   ],
+   "colors": [
+    "#5b6472",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb",
+    "#f2c230",
+    "#9a6bff"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeground_easy/plaza-palace-easy",
+     "name": "Plaza Palace Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      893,
+      899,
+      904,
+      910,
+      916
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeground_easy/ground-plaza-voltaic-goated-easy",
+     "name": "Ground Plaza Voltaic Goated Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      880,
+      886,
+      892,
+      898,
+      905
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeground_easy/hizkurawground-easy",
+     "name": "hizkuRawGround Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2350,
+      2550,
+      2750,
+      2950,
+      3150
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadeground_easy/close-fast-strafes-easy-invincible-thin",
+     "name": "Close Fast Strafes Easy Invincible - Thin",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      7100,
+      8600,
+      10100,
+      11600,
+      12600
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadeground_easy/midrange-fast-strafes-easy-invincible-thin",
+     "name": "Midrange Fast Strafes Easy Invincible Thin",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      7500,
+      9000,
+      10500,
+      12000,
+      13500
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadeground_easy/mssi-raspberry-easy",
+     "name": "MSSI Raspberry Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      6100,
+      7100,
+      8100,
+      9100,
+      10100
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadeground_easy/plaza-pure-revosect-int",
+     "name": "Plaza Pure Revosect Int",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      893,
+      898,
+      903,
+      908,
+      913
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadeground_easy/mfsi-v3-raspberry-easy",
+     "name": "MFSI v3 Raspberry Easy",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      7200,
+      7900,
+      8600,
+      9300,
+      10000
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadeground_easy/ground-plaza-sparky-v3-ow",
+     "name": "Ground Plaza Sparky v3 OW",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      880,
+      884,
+      888,
+      892,
+      896
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadeground_easy/ground-plaza-sparky-v3",
+     "name": "Ground Plaza Sparky V3",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      893,
+      897,
+      901,
+      905,
+      909
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadeground_easy/vt-plaza-viscose-thin",
+     "name": "VT Plaza Viscose Thin",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      3200,
+      3500,
+      3800,
+      4100,
+      4400
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadeground_easy/plaza-pure-perfected-easy",
+     "name": "Plaza Pure Perfected Easy",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      2950,
+      3200,
+      3450,
+      3700,
+      3950
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadeground_easy/smooth-thin-strafes-raspberry-easy",
+     "name": "Smooth Thin Strafes Raspberry Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      8400,
+      9200,
+      10000,
+      10800,
+      11600
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadeground_easy/close-needle-thin-easy",
+     "name": "Close Needle Thin Easy+",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      1650,
+      1850,
+      2050,
+      2250,
+      2450
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadeground_easy/mlsi-demotori-easy-thin",
+     "name": "MLSI Demotori Easy Thin",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      9200,
+      10000,
+      10800,
+      11600,
+      12400
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadeground_easy/mlsi-demotori-easy",
+     "name": "MLSI Demotori Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      8700,
+      9500,
+      10300,
+      11100,
+      11900
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadeground_easy/controlstrafes-midrange-easy",
+     "name": "controlstrafes midrange easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      8600,
+      9300,
+      10000,
+      10700,
+      11400
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadeground_easy/close-fast-strafes-invincible-precise-easy",
+     "name": "Close Fast Strafes Invincible Precise+ Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      9900,
+      10800,
+      11700,
+      12500,
+      13400
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadeground_easy/plaza-smooth-2-easy",
+     "name": "Plaza Smooth 2 Easy",
+     "category": "Prediction Cancelling",
+     "subcategory": "Prediction Cancelling",
+     "thresholds": [
+      3350,
+      3650,
+      3950,
+      4250,
+      4550
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadeground_easy/vt-ground-intermediate-s5-bot-3-invincible",
+     "name": "VT Ground Intermediate S5 Bot 3 Invincible",
+     "category": "Prediction Cancelling",
+     "subcategory": "Prediction Cancelling",
+     "thresholds": [
+      3100,
+      3400,
+      3700,
+      4000,
+      4300
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadeground_hard": {
+   "family": "jadeground",
+   "familyLabel": "Jade Palace Ground",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Hybrid",
+     "cats": [
+      "Hybrid"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Technique",
+     "cats": [
+      "Technique",
+      "Prediction Cancelling"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Hybrid"
+    ],
+    [
+     "Technique",
+     "Prediction Cancelling"
+    ]
+   ],
+   "familyOrder": 5,
+   "familyBlurb": "Tracking targets that strafe on the ground.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Hard",
+   "blurb": "Grandmaster to Transcendent across 20 scenarios.",
+   "ranks": [
+    "Grandmaster",
+    "Nova",
+    "Astra",
+    "Celestial",
+    "Transcendent"
+   ],
+   "colors": [
+    "#5b6472",
+    "#f2c230",
+    "#9a6bff",
+    "#f0475c",
+    "#4fd8f5",
+    "#f5a3f2"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeground_hard/plaza-palace",
+     "name": "Plaza Palace",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      899,
+      906,
+      911,
+      916,
+      921
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeground_hard/ground-plaza-voltaic-goated",
+     "name": "Ground Plaza Voltaic Goated",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      885,
+      890,
+      895,
+      901,
+      908
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeground_hard/hizkurawground",
+     "name": "hizkuRawGround",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2150,
+      2400,
+      2650,
+      2900,
+      3250
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadeground_hard/close-fast-strafes-invincible-thin",
+     "name": "Close Fast Strafes Invincible - Thin",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      9800,
+      11200,
+      12400,
+      13700,
+      15000
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadeground_hard/midrange-fast-strafes-invincible-thin",
+     "name": "Midrange Fast Strafes Invincible Thin",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      9400,
+      10400,
+      11400,
+      12500,
+      13700
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadeground_hard/midrange-short-strafes-invincible-raspberry",
+     "name": "Midrange Short Strafes Invincible Raspberry",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      8100,
+      8750,
+      9450,
+      10100,
+      11400
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadeground_hard/plaza-pure-revosect",
+     "name": "Plaza Pure Revosect",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      897,
+      904,
+      910,
+      915,
+      921
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadeground_hard/mfsi-v3-raspberry",
+     "name": "MFSI v3 Raspberry",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      8000,
+      8650,
+      9350,
+      10000,
+      11300
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadeground_hard/ground-plaza-sparky-v3-ow-thin",
+     "name": "Ground Plaza Sparky v3 OW Thin",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      874,
+      881,
+      888,
+      894,
+      901
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadeground_hard/ground-plaza-sparky-v3-thin",
+     "name": "Ground Plaza Sparky V3 Thin",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      892,
+      897,
+      902,
+      907,
+      912
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadeground_hard/vt-plaza-viscose-elite",
+     "name": "VT Plaza Viscose Elite",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      3800,
+      4000,
+      4250,
+      4450,
+      4750
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadeground_hard/plaza-pure-perfected",
+     "name": "Plaza Pure Perfected",
+     "category": "Hybrid",
+     "subcategory": "Hybrid",
+     "thresholds": [
+      2900,
+      3200,
+      3500,
+      3750,
+      4000
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadeground_hard/smooth-thin-strafes-raspberry",
+     "name": "Smooth Thin Strafes Raspberry",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      7000,
+      7750,
+      8450,
+      9250,
+      10500
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadeground_hard/close-needle-thin-easy",
+     "name": "Close Needle Thin Easy",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      1800,
+      2000,
+      2250,
+      2500,
+      2800
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadeground_hard/midrange-long-strafe-invincible-demotori-edition",
+     "name": "midrange long strafe invincible demotori edition",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      9000,
+      10000,
+      11000,
+      12000,
+      13200
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadeground_hard/midrange-long-strafes-invincible-demotori-edit",
+     "name": "midrange long strafes invincible demotori edit",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      8700,
+      9700,
+      10700,
+      11600,
+      12600
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadeground_hard/controlstrafes-midrange",
+     "name": "controlstrafes midrange",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      8700,
+      9600,
+      10500,
+      11400,
+      12500
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadeground_hard/close-fast-strafes-invincible-precise",
+     "name": "Close Fast Strafes Invincible Precise+",
+     "category": "Technique",
+     "subcategory": "Technique",
+     "thresholds": [
+      10000,
+      10950,
+      12000,
+      13150,
+      14700
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadeground_hard/plaza-smooth-2",
+     "name": "Plaza Smooth 2",
+     "category": "Prediction Cancelling",
+     "subcategory": "Prediction Cancelling",
+     "thresholds": [
+      3450,
+      3800,
+      4050,
+      4400,
+      4800
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadeground_hard/vt-ground-advanced-s5-bot-3",
+     "name": "VT Ground Advanced S5 Bot 3",
+     "category": "Prediction Cancelling",
+     "subcategory": "Prediction Cancelling",
+     "thresholds": [
+      3225,
+      3500,
+      3725,
+      3950,
+      4200
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadeprecise_fundamentals": {
+   "family": "jadeprecise",
+   "familyLabel": "Jade Palace Precise",
+   "cut": "",
+   "days": [
+    {
+     "key": "Everything",
+     "cats": [
+      "Fundamentals"
+     ],
+     "color": "#6fd0b0"
+    }
+   ],
+   "warm": [],
+   "familyOrder": 6,
+   "familyBlurb": "Small targets and precise tracking.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Fundamentals",
+   "blurb": "Iron to Master on a few scenarios. Every one is in every session.",
+   "ranks": [
+    "Iron",
+    "Bronze",
+    "Silver",
+    "Gold",
+    "Platinum",
+    "Diamond",
+    "Jade",
+    "Master"
+   ],
+   "cycle": [
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Everything",
+    "Test"
+   ],
+   "colors": [
+    "#5b6472",
+    "#9d8e7f",
+    "#cb7a3a",
+    "#b6bcc6",
+    "#e4ac2c",
+    "#2fcfc2",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeprecise_fundamentals/smoothbot-perfected-close-entry",
+     "name": "SmoothBot Perfected Close Entry",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      2200,
+      2950,
+      3650,
+      4300,
+      4950,
+      5550,
+      6150,
+      6700
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeprecise_fundamentals/bouncesphere-goated-entry",
+     "name": "BounceSphere Goated Entry",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      1000,
+      1600,
+      2200,
+      2750,
+      3300,
+      3800,
+      4300,
+      4800
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeprecise_fundamentals/cents-entry",
+     "name": "CenTS Entry",
+     "category": "Fundamentals",
+     "subcategory": "Fundamentals",
+     "thresholds": [
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100
+     ],
+     "sort": 2
+    }
+   ]
+  },
+  "jadeprecise_easy": {
+   "family": "jadeprecise",
+   "familyLabel": "Jade Palace Precise",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Control",
+     "cats": [
+      "Control"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Smoothness",
+     "cats": [
+      "Smoothness",
+      "Stability"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Control"
+    ],
+    [
+     "Smoothness",
+     "Stability"
+    ]
+   ],
+   "familyOrder": 6,
+   "familyBlurb": "Small targets and precise tracking.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Easy",
+   "blurb": "Diamond to Nova across 20 scenarios.",
+   "ranks": [
+    "Diamond",
+    "Jade",
+    "Master",
+    "Grandmaster",
+    "Nova"
+   ],
+   "colors": [
+    "#5b6472",
+    "#8fd3f5",
+    "#85e08a",
+    "#d45ccb",
+    "#f2c230",
+    "#9a6bff"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeprecise_easy/smoothbot-invincible-goated-easy",
+     "name": "Smoothbot Invincible Goated Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      4250,
+      4650,
+      5050,
+      5400,
+      5750
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeprecise_easy/deceptive-tracking-xyz-easy",
+     "name": "Deceptive Tracking XYZ Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2200,
+      2700,
+      3150,
+      3600,
+      4000
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeprecise_easy/whisphere-med-60s",
+     "name": "Whisphere Med 60s",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      18000,
+      20000,
+      21750,
+      23250,
+      24500
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadeprecise_easy/vt-raw-control-novice-s5-hard",
+     "name": "VT Raw Control Novice S5 Hard",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3300,
+      3700,
+      4100,
+      4500,
+      4900
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadeprecise_easy/silo-easy",
+     "name": "Silo Easy",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2100,
+      2850,
+      3550,
+      4200,
+      4800
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadeprecise_easy/precisetrack-avasive-medium",
+     "name": "PreciseTrack Avasive Medium",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3500,
+      3825,
+      4150,
+      4450,
+      4750
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadeprecise_easy/controlsphere",
+     "name": "Controlsphere",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      10700,
+      11400,
+      12100,
+      12800,
+      13500
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadeprecise_easy/cloverrawcontrol-big",
+     "name": "cloverRawControl Big",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      8000,
+      10000,
+      12000,
+      14000,
+      15500
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadeprecise_easy/leaptrack-goated-easy",
+     "name": "Leaptrack Goated Easy",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      3200,
+      3425,
+      3700,
+      4000,
+      4300
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadeprecise_easy/leapstrafes-control-wobin",
+     "name": "Leapstrafes Control wobin",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      3200,
+      3425,
+      3700,
+      4000,
+      4300
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadeprecise_easy/ac-driftsphere-harder",
+     "name": "AC Driftsphere Harder",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      8200,
+      9400,
+      10600,
+      11800,
+      13000
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadeprecise_easy/avasive-buketrack",
+     "name": "Avasive bukeTrack",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      8250,
+      9250,
+      10250,
+      11250,
+      12250
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadeprecise_easy/smoothbot-voltaic-easy",
+     "name": "Smoothbot Voltaic Easy",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      3100,
+      3350,
+      3600,
+      3850,
+      4100
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadeprecise_easy/aimerz-smoothbot-normal",
+     "name": "aimerz+ Smoothbot Normal",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      4700,
+      5000,
+      5300,
+      5600,
+      5900
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadeprecise_easy/pgti-voltaic-easy",
+     "name": "PGTI Voltaic Easy",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      2100,
+      2400,
+      2750,
+      3100,
+      3400
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadeprecise_easy/prvl-boingsphere-easy",
+     "name": "PRVL Boingsphere Easy",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      3050,
+      3500,
+      3950,
+      4400,
+      4800
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadeprecise_easy/suavetrack-control-wobin-easy",
+     "name": "Suavetrack Control wobin Easy",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      2400,
+      2700,
+      3000,
+      3300,
+      3600
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadeprecise_easy/smoothsphere-glider-ow-easier",
+     "name": "Smoothsphere Glider OW Easier",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      3750,
+      4050,
+      4300,
+      4500,
+      4700
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadeprecise_easy/floatsphere-intermediate",
+     "name": "Floatsphere Intermediate",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      3300,
+      3650,
+      3950,
+      4250,
+      4500
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadeprecise_easy/vt-pgt-advanced-s5-bot-2-30-larger",
+     "name": "VT PGT Advanced S5 Bot 2 30% Larger",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      2600,
+      3050,
+      3450,
+      3850,
+      4200
+     ],
+     "sort": 19
+    }
+   ]
+  },
+  "jadeprecise_hard": {
+   "family": "jadeprecise",
+   "familyLabel": "Jade Palace Precise",
+   "cut": "",
+   "days": [
+    {
+     "key": "Reading",
+     "cats": [
+      "Reading"
+     ],
+     "color": "#7fb4e8"
+    },
+    {
+     "key": "Control",
+     "cats": [
+      "Control"
+     ],
+     "color": "#6fd0b0"
+    },
+    {
+     "key": "Smoothness",
+     "cats": [
+      "Smoothness",
+      "Stability"
+     ],
+     "color": "#e8a25c"
+    }
+   ],
+   "warm": [
+    [
+     "Reading"
+    ],
+    [
+     "Control"
+    ],
+    [
+     "Smoothness",
+     "Stability"
+    ]
+   ],
+   "familyOrder": 6,
+   "familyBlurb": "Small targets and precise tracking.",
+   "credit": "Benchmarks by Jade Palace.",
+   "links": [],
+   "label": "Hard",
+   "blurb": "Grandmaster to Transcendent across 20 scenarios.",
+   "ranks": [
+    "Grandmaster",
+    "Nova",
+    "Astra",
+    "Celestial",
+    "Transcendent"
+   ],
+   "colors": [
+    "#5b6472",
+    "#f2c230",
+    "#9a6bff",
+    "#f0475c",
+    "#4fd8f5",
+    "#f5a3f2"
+   ],
+   "enabled": true,
+   "scenarios": [
+    {
+     "id": "jadeprecise_hard/smoothbot-invincible-goated",
+     "name": "SmoothBot Invincible Goated",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      4800,
+      5100,
+      5375,
+      5650,
+      6300
+     ],
+     "sort": 0
+    },
+    {
+     "id": "jadeprecise_hard/deceptive-tracking-xyz",
+     "name": "Deceptive Tracking XYZ",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      2900,
+      3150,
+      3400,
+      3650,
+      4150
+     ],
+     "sort": 1
+    },
+    {
+     "id": "jadeprecise_hard/whisphere",
+     "name": "Whisphere",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      19750,
+      21250,
+      22750,
+      24000,
+      26000
+     ],
+     "sort": 2
+    },
+    {
+     "id": "jadeprecise_hard/vt-raw-control-intermediate-s5-hard",
+     "name": "VT Raw Control Intermediate S5 Hard",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3500,
+      3800,
+      4100,
+      4400,
+      4900
+     ],
+     "sort": 3
+    },
+    {
+     "id": "jadeprecise_hard/silo",
+     "name": "Silo",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3100,
+      3400,
+      3700,
+      4000,
+      4600
+     ],
+     "sort": 4
+    },
+    {
+     "id": "jadeprecise_hard/precisetrack-avasive",
+     "name": "PreciseTrack Avasive",
+     "category": "Reading",
+     "subcategory": "Reading",
+     "thresholds": [
+      3300,
+      3600,
+      3950,
+      4300,
+      4800
+     ],
+     "sort": 5
+    },
+    {
+     "id": "jadeprecise_hard/extra-controlsphere",
+     "name": "Extra Controlsphere",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      8000,
+      9000,
+      10000,
+      11000,
+      12400
+     ],
+     "sort": 6
+    },
+    {
+     "id": "jadeprecise_hard/cloverrawcontrol",
+     "name": "cloverRawControl",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      8000,
+      9000,
+      10000,
+      11000,
+      13000
+     ],
+     "sort": 7
+    },
+    {
+     "id": "jadeprecise_hard/leaptrack-goated",
+     "name": "Leaptrack Goated",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      2800,
+      3100,
+      3400,
+      3700,
+      4100
+     ],
+     "sort": 8
+    },
+    {
+     "id": "jadeprecise_hard/leapstrafes-control-wobin-expert",
+     "name": "Leapstrafes Control wobin Expert",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      3450,
+      3700,
+      3950,
+      4200,
+      4700
+     ],
+     "sort": 9
+    },
+    {
+     "id": "jadeprecise_hard/driftsphere-elite",
+     "name": "Driftsphere Elite",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      10000,
+      11100,
+      12200,
+      13300,
+      15000
+     ],
+     "sort": 10
+    },
+    {
+     "id": "jadeprecise_hard/avasive-buketrack-hard",
+     "name": "Avasive bukeTrack Hard",
+     "category": "Control",
+     "subcategory": "Control",
+     "thresholds": [
+      7500,
+      8500,
+      9500,
+      10500,
+      12000
+     ],
+     "sort": 11
+    },
+    {
+     "id": "jadeprecise_hard/smoothbot-voltaic",
+     "name": "Smoothbot Voltaic",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      3600,
+      3900,
+      4200,
+      4400,
+      4900
+     ],
+     "sort": 12
+    },
+    {
+     "id": "jadeprecise_hard/aimerz-smoothbot-hard",
+     "name": "aimerz+ Smoothbot Hard",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      4000,
+      4500,
+      5000,
+      5500,
+      5800
+     ],
+     "sort": 13
+    },
+    {
+     "id": "jadeprecise_hard/pgti-voltaic",
+     "name": "PGTI Voltaic",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      2000,
+      2300,
+      2650,
+      3000,
+      3800
+     ],
+     "sort": 14
+    },
+    {
+     "id": "jadeprecise_hard/prvl-boingsphere-hard",
+     "name": "PRVL Boingsphere Hard",
+     "category": "Smoothness",
+     "subcategory": "Smoothness",
+     "thresholds": [
+      3400,
+      3700,
+      4000,
+      4300,
+      4750
+     ],
+     "sort": 15
+    },
+    {
+     "id": "jadeprecise_hard/suavetrack-control-wobin",
+     "name": "Suavetrack Control wobin",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      2500,
+      2900,
+      3300,
+      3700,
+      4200
+     ],
+     "sort": 16
+    },
+    {
+     "id": "jadeprecise_hard/smoothsphere-glider-ow",
+     "name": "Smoothsphere Glider OW",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      3400,
+      3700,
+      4000,
+      4300,
+      4900
+     ],
+     "sort": 17
+    },
+    {
+     "id": "jadeprecise_hard/floatsphere-advanced",
+     "name": "Floatsphere Advanced",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      3400,
+      3700,
+      4000,
+      4300,
+      4800
+     ],
+     "sort": 18
+    },
+    {
+     "id": "jadeprecise_hard/vt-pgt-elite-s5-bot-2-30-larger",
+     "name": "VT PGT Elite S5 Bot 2 30% Larger",
+     "category": "Stability",
+     "subcategory": "Stability",
+     "thresholds": [
+      3200,
+      3450,
+      3700,
+      3950,
+      4400
+     ],
+     "sort": 19
+    }
+   ]
+  }
+ }
+}
