@@ -1,4 +1,4 @@
-Cherry Desktop 1.0.0 (unsigned)
+Cherry Desktop 1.0.0
 
 What it does
   Your Cherry training on the desktop: sends the runs you play, shows today's plan, your history and progress,
@@ -21,8 +21,8 @@ Getting started
   3. Check the KovaaK's stats folder under Settings if it wasn't found.
 
 Updates
-  A note in the bottom left tells you when a newer version is out. Unzip it over this one; your sign-in and
-  settings stay. Nothing is downloaded or installed for you.
+  A note in the bottom left tells you when a newer version is out. Press Update now and the app downloads it,
+  checks it came from us, swaps the file and restarts; your sign-in and settings stay.
 
 Windows SmartScreen
   This beta is not code signed, so Windows may say "Windows protected your PC".
