@@ -1,0 +1,1166 @@
+{
+ "bench": "voltaic_intermediate",
+ "date": "2026-12-15",
+ "active": "2026-12-15",
+ "n": 1,
+ "kind": "C1",
+ "name": "Clicking I",
+ "plan": "vdim_intermediate",
+ "focus": {
+  "subs": [],
+  "auto": [],
+  "manual": false,
+  "locked": true,
+  "reasons": {
+   "Clicking|Dynamic": "Clicking Dynamic · Unranked, 3 tasks at Unranked, weakest level",
+   "Clicking|Static": "Clicking Static · Unranked, 2 tasks at Unranked, weakest level",
+   "Clicking|Linear": "Clicking Linear · Unranked, 2 tasks at Unranked, weakest level",
+   "Tracking|Precise": "Tracking Precise · Unranked, 2 tasks at Unranked, weakest level",
+   "Tracking|Reactive": "Tracking Reactive · Unranked, 3 tasks at Unranked, weakest level",
+   "Tracking|Control": "Tracking Control · Unranked, 2 tasks at Unranked, weakest level",
+   "Switching|Speed": "Switching Speed · Unranked, 3 tasks at Unranked, weakest level",
+   "Switching|Evasive": "Switching Evasive · Unranked, 2 tasks at Unranked, weakest level",
+   "Switching|Stability": "Switching Stability · Unranked, 2 tasks at Unranked, weakest level"
+  },
+  "rec": null
+ },
+ "adj": null,
+ "fit": {
+  "minutes": null,
+  "pace": 1,
+  "fullRuns": 80,
+  "runs": 80,
+  "steps": [],
+  "cut": 0,
+  "short": false,
+  "need": null
+ },
+ "tasks": [
+  {
+   "key": "Routine|voltaic_intermediate/x-rawmousecontrol-reload",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-rawmousecontrol-reload",
+   "scenario": "RawMouseControl Reload",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": [
+    {
+     "id": 7,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797347042000,
+     "played_at": 1797347042000
+    }
+   ]
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-horizontal-small",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w2ts-horizontal-small",
+   "scenario": "VT 1w2ts Horizontal Small",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-vertical-small",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w2ts-vertical-small",
+   "scenario": "VT 1w2ts Vertical Small",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-1w2ts-perfected",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-1w2ts-perfected",
+   "scenario": "1w2ts Perfected",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-reflex-flick-fair",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-reflex-flick-fair",
+   "scenario": "Reflex Flick - Fair",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-quadpulse-intermediate",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-quadpulse-intermediate",
+   "scenario": "VT Quadpulse Intermediate",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+   "scenario": "VT 1w3ts Intermediate S5 Pokeball Small",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+   "scenario": "VT 1w3ts Intermediate S5 Clusters",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+   "scenario": "VT 1w3ts Intermediate S5 Speed",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+   "scenario": "VT 1w3ts Intermediate S5 Hard",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/vt-1w3ts-intermediate-s5",
+   "scenario": "VT 1w3ts Intermediate S5",
+   "runs": 4,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 0,
+    "name": "Clicking"
+   },
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+   "scenario": "Pokeball Frenzy Auto Wide Wall 4 Targets Small",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 1,
+    "name": "Switching"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-horizontal-wide-small",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-1w2ts-horizontal-wide-small",
+   "scenario": "VT 1w2ts Horizontal Wide Small",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 2,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-1w2ts-pasu-perfected-goated",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-1w2ts-pasu-perfected-goated",
+   "scenario": "1w2ts Pasu Perfected Goated",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 2,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-aimerz-week-5-static-switching",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-aimerz-week-5-static-switching",
+   "scenario": "Aimerz+ Week #5 - Static Switching",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 3,
+    "name": "Switching"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-widepulse-intermediate",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-widepulse-intermediate",
+   "scenario": "VT Widepulse Intermediate",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+   "scenario": "VT ww5t Intermediate S5 Pokeball Small",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+   "scenario": "VT ww5t Intermediate S5 Clusters",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+   "scenario": "VT ww5t Intermediate S5 Speed",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+   "scenario": "VT ww5t Intermediate S5 Hard",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-ww5t-intermediate-s5",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/vt-ww5t-intermediate-s5",
+   "scenario": "VT ww5t Intermediate S5",
+   "runs": 4,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": true,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floatswitch-intermediate",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-floatswitch-intermediate",
+   "scenario": "Floatswitch Intermediate",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floating-heads-timing-intermediate-3-click",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-floating-heads-timing-intermediate-3-click",
+   "scenario": "Floating Heads Timing Intermediate 3-Click",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floating-heads-timing-intermediate",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-floating-heads-timing-intermediate",
+   "scenario": "Floating Heads Timing Intermediate",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 4,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-skyshot-valorant-intermediate",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-skyshot-valorant-intermediate",
+   "scenario": "VT Skyshot Valorant Intermediate",
+   "runs": 2,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 5,
+    "name": "Switching"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+   "scenario": "VT Floatpoke Intermediate S5",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 6,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+   "scenario": "VT Floating Heads Intermediate S5 3 Targets",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 6,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+   "scenario": "VT Floating Heads Intermediate S5 Clusters",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 6,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+   "scenario": "VT Floating Heads Intermediate S5 Hard",
+   "runs": 3,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 6,
+    "name": "Clicking"
+   },
+   "ranked": false,
+   "logged": []
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "block": "Routine",
+   "scenario_id": "voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "scenario": "VT Floating Heads Intermediate S5",
+   "runs": 4,
+   "optional": false,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": false,
+   "stage": {
+    "i": 6,
+    "name": "Clicking"
+   },
+   "ranked": true,
+   "logged": [
+    {
+     "id": 3,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797346642000,
+     "played_at": 1797346642000
+    }
+   ]
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-pgt-intermediate-s5",
+   "block": "Kept",
+   "scenario_id": "voltaic_intermediate/vt-pgt-intermediate-s5",
+   "scenario": "VT PGT Intermediate S5",
+   "runs": 1,
+   "optional": true,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": true,
+   "stage": null,
+   "ranked": true,
+   "logged": [
+    {
+     "id": 1,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797346442000,
+     "played_at": 1797346442000
+    }
+   ]
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-avasivets-intermediate-s5",
+   "block": "Kept",
+   "scenario_id": "voltaic_intermediate/vt-avasivets-intermediate-s5",
+   "scenario": "VT AvasiveTS Intermediate S5",
+   "runs": 1,
+   "optional": true,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": true,
+   "stage": null,
+   "ranked": true,
+   "logged": [
+    {
+     "id": 2,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797346542000,
+     "played_at": 1797346542000
+    }
+   ]
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-pasu-intermediate-s5",
+   "block": "Kept",
+   "scenario_id": "voltaic_intermediate/vt-pasu-intermediate-s5",
+   "scenario": "VT Pasu Intermediate S5",
+   "runs": 1,
+   "optional": true,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": true,
+   "stage": null,
+   "ranked": true,
+   "logged": [
+    {
+     "id": 4,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797346742000,
+     "played_at": 1797346742000
+    }
+   ]
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-popcorn-intermediate-s5",
+   "block": "Kept",
+   "scenario_id": "voltaic_intermediate/vt-popcorn-intermediate-s5",
+   "scenario": "VT Popcorn Intermediate S5",
+   "runs": 1,
+   "optional": true,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": true,
+   "stage": null,
+   "ranked": true,
+   "logged": [
+    {
+     "id": 5,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797346842000,
+     "played_at": 1797346842000
+    }
+   ]
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-domiclick-intermediate-s5",
+   "block": "Kept",
+   "scenario_id": "voltaic_intermediate/vt-domiclick-intermediate-s5",
+   "scenario": "VT domiClick Intermediate S5",
+   "runs": 1,
+   "optional": true,
+   "group": null,
+   "notes": [],
+   "cut": false,
+   "stale": false,
+   "plateau": false,
+   "sens": null,
+   "done": true,
+   "stage": null,
+   "ranked": true,
+   "logged": [
+    {
+     "id": 6,
+     "run_no": 1,
+     "score": 800,
+     "ts": 1797346942000,
+     "played_at": 1797346942000
+    }
+   ]
+  }
+ ],
+ "order": [
+  {
+   "key": "Routine|voltaic_intermediate/x-rawmousecontrol-reload",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-rawmousecontrol-reload",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-horizontal-small",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-horizontal-small",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-vertical-small",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-vertical-small",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-1w2ts-perfected",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-1w2ts-perfected",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-reflex-flick-fair",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-reflex-flick-fair",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-quadpulse-intermediate",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-quadpulse-intermediate",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-quadpulse-intermediate",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-pokeball-small",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-clusters",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-speed",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w3ts-intermediate-s5-hard",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+   "run_no": 4
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-pokeball-frenzy-auto-wide-wall-4-targets-small",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-horizontal-wide-small",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-1w2ts-horizontal-wide-small",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-1w2ts-pasu-perfected-goated",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-1w2ts-pasu-perfected-goated",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-aimerz-week-5-static-switching",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-aimerz-week-5-static-switching",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-widepulse-intermediate",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-widepulse-intermediate",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-widepulse-intermediate",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-pokeball-small",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-clusters",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-speed",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-ww5t-intermediate-s5-hard",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-ww5t-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-ww5t-intermediate-s5",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-ww5t-intermediate-s5",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-ww5t-intermediate-s5",
+   "run_no": 4
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floatswitch-intermediate",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floatswitch-intermediate",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floating-heads-timing-intermediate-3-click",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floating-heads-timing-intermediate-3-click",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floating-heads-timing-intermediate",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-floating-heads-timing-intermediate",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-skyshot-valorant-intermediate",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-skyshot-valorant-intermediate",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floatpoke-intermediate-s5",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-3-targets",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-clusters",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/x-vt-floating-heads-intermediate-s5-hard",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "run_no": 2
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "run_no": 3
+  },
+  {
+   "key": "Routine|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "run_no": 4
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-pgt-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-avasivets-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-pasu-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-popcorn-intermediate-s5",
+   "run_no": 1
+  },
+  {
+   "key": "Kept|voltaic_intermediate/vt-domiclick-intermediate-s5",
+   "run_no": 1
+  }
+ ],
+ "next": {
+  "key": "Routine|voltaic_intermediate/x-rawmousecontrol-reload",
+  "run_no": 2
+ },
+ "done": 0,
+ "total": 30,
+ "frac": 0,
+ "rev": 22
+}

@@ -1,0 +1,707 @@
+{
+ "user": {
+  "username": "sampleplayer",
+  "display_name": ""
+ },
+ "bench": {
+  "key": "voltaic_intermediate",
+  "label": "Intermediate",
+  "title": "Voltaic Intermediate",
+  "family": "voltaic",
+  "plan": "cherry",
+  "benches": [
+   "voltaic_intermediate"
+  ]
+ },
+ "scenarios": [
+  "VT Pasu Intermediate S5",
+  "VT Popcorn Intermediate S5",
+  "VT domiClick Intermediate S5",
+  "VT 1w3ts Intermediate S5",
+  "VT ww5t Intermediate S5",
+  "VT Frogtagon Intermediate S5",
+  "VT Floating Heads Intermediate S5",
+  "VT PGT Intermediate S5",
+  "VT Snake Track Intermediate S5",
+  "VT Aether Intermediate S5",
+  "VT Air Angelic Intermediate S5",
+  "VT Ground Intermediate S5",
+  "VT Raw Control Intermediate S5",
+  "VT Controlsphere Intermediate S5",
+  "VT DotTS Intermediate S5",
+  "VT voxTS Intermediate S5",
+  "VT EddieTS Intermediate S5",
+  "VT AvasiveTS Intermediate S5",
+  "VT FlyTS Intermediate S5",
+  "VT ControlTS Intermediate S5",
+  "VT Penta Bounce Intermediate S5"
+ ],
+ "days": {
+  "real": "2026-12-15",
+  "active": "2026-12-15",
+  "late": false,
+  "options": [
+   {
+    "date": "2026-12-15",
+    "label": "Today",
+    "kind": "Test",
+    "n": 1,
+    "done": 3,
+    "total": 32,
+    "name": "Test",
+    "plan": "cherry",
+    "next": {
+     "scenario": "VT PGT Intermediate S5",
+     "block": "Warm-up",
+     "run_no": 2,
+     "of": 2,
+     "key": "Warm-up|voltaic_intermediate/vt-pgt-intermediate-s5"
+    },
+    "open": [
+     {
+      "key": "Warm-up|voltaic_intermediate/vt-pgt-intermediate-s5",
+      "scenario": "VT PGT Intermediate S5",
+      "block": "Warm-up",
+      "runs": 2,
+      "logged": 1,
+      "optional": false
+     },
+     {
+      "key": "Warm-up|voltaic_intermediate/vt-avasivets-intermediate-s5",
+      "scenario": "VT AvasiveTS Intermediate S5",
+      "block": "Warm-up",
+      "runs": 2,
+      "logged": 1,
+      "optional": false
+     },
+     {
+      "key": "Warm-up|voltaic_intermediate/vt-pasu-intermediate-s5",
+      "scenario": "VT Pasu Intermediate S5",
+      "block": "Warm-up",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+      "scenario": "VT 1w3ts Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-ww5t-intermediate-s5",
+      "scenario": "VT ww5t Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-frogtagon-intermediate-s5",
+      "scenario": "VT Frogtagon Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+      "scenario": "VT Floating Heads Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-pgt-intermediate-s5",
+      "scenario": "VT PGT Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-snake-track-intermediate-s5",
+      "scenario": "VT Snake Track Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-aether-intermediate-s5",
+      "scenario": "VT Aether Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-air-angelic-intermediate-s5",
+      "scenario": "VT Air Angelic Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-ground-intermediate-s5",
+      "scenario": "VT Ground Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-raw-control-intermediate-s5",
+      "scenario": "VT Raw Control Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-controlsphere-intermediate-s5",
+      "scenario": "VT Controlsphere Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-dotts-intermediate-s5",
+      "scenario": "VT DotTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-voxts-intermediate-s5",
+      "scenario": "VT voxTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-eddiets-intermediate-s5",
+      "scenario": "VT EddieTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-avasivets-intermediate-s5",
+      "scenario": "VT AvasiveTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-flyts-intermediate-s5",
+      "scenario": "VT FlyTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-controlts-intermediate-s5",
+      "scenario": "VT ControlTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-penta-bounce-intermediate-s5",
+      "scenario": "VT Penta Bounce Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-aether-intermediate-s5",
+      "scenario": "VT Aether Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-air-angelic-intermediate-s5",
+      "scenario": "VT Air Angelic Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-ground-intermediate-s5",
+      "scenario": "VT Ground Intermediate S5",
+      "block": "Weakness",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-dotts-intermediate-s5",
+      "scenario": "VT DotTS Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-voxts-intermediate-s5",
+      "scenario": "VT voxTS Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-eddiets-intermediate-s5",
+      "scenario": "VT EddieTS Intermediate S5",
+      "block": "Weakness",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+      "scenario": "VT 1w3ts Intermediate S5",
+      "block": "Weakness",
+      "runs": 3,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-ww5t-intermediate-s5",
+      "scenario": "VT ww5t Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Extra|voltaic_intermediate/vt-frogtagon-intermediate-s5",
+      "scenario": "VT Frogtagon Intermediate S5",
+      "block": "Extra",
+      "runs": 2,
+      "logged": 0,
+      "optional": true
+     },
+     {
+      "key": "Extra|voltaic_intermediate/vt-snake-track-intermediate-s5",
+      "scenario": "VT Snake Track Intermediate S5",
+      "block": "Extra",
+      "runs": 2,
+      "logged": 0,
+      "optional": true
+     },
+     {
+      "key": "Extra|voltaic_intermediate/vt-raw-control-intermediate-s5",
+      "scenario": "VT Raw Control Intermediate S5",
+      "block": "Extra",
+      "runs": 2,
+      "logged": 0,
+      "optional": true
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "label": "Yesterday",
+    "kind": "Test",
+    "n": 1,
+    "done": 0,
+    "total": 33,
+    "name": "Test",
+    "plan": "cherry",
+    "next": {
+     "scenario": "VT PGT Intermediate S5",
+     "block": "Warm-up",
+     "run_no": 1,
+     "of": 2,
+     "key": "Warm-up|voltaic_intermediate/vt-pgt-intermediate-s5"
+    },
+    "open": [
+     {
+      "key": "Warm-up|voltaic_intermediate/vt-pgt-intermediate-s5",
+      "scenario": "VT PGT Intermediate S5",
+      "block": "Warm-up",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Warm-up|voltaic_intermediate/vt-avasivets-intermediate-s5",
+      "scenario": "VT AvasiveTS Intermediate S5",
+      "block": "Warm-up",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Warm-up|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+      "scenario": "VT Floating Heads Intermediate S5",
+      "block": "Warm-up",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-pasu-intermediate-s5",
+      "scenario": "VT Pasu Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-popcorn-intermediate-s5",
+      "scenario": "VT Popcorn Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-domiclick-intermediate-s5",
+      "scenario": "VT domiClick Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+      "scenario": "VT 1w3ts Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-ww5t-intermediate-s5",
+      "scenario": "VT ww5t Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-frogtagon-intermediate-s5",
+      "scenario": "VT Frogtagon Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-floating-heads-intermediate-s5",
+      "scenario": "VT Floating Heads Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-pgt-intermediate-s5",
+      "scenario": "VT PGT Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-snake-track-intermediate-s5",
+      "scenario": "VT Snake Track Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-aether-intermediate-s5",
+      "scenario": "VT Aether Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-air-angelic-intermediate-s5",
+      "scenario": "VT Air Angelic Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-ground-intermediate-s5",
+      "scenario": "VT Ground Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-raw-control-intermediate-s5",
+      "scenario": "VT Raw Control Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-controlsphere-intermediate-s5",
+      "scenario": "VT Controlsphere Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-dotts-intermediate-s5",
+      "scenario": "VT DotTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-voxts-intermediate-s5",
+      "scenario": "VT voxTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-eddiets-intermediate-s5",
+      "scenario": "VT EddieTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-avasivets-intermediate-s5",
+      "scenario": "VT AvasiveTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-flyts-intermediate-s5",
+      "scenario": "VT FlyTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-controlts-intermediate-s5",
+      "scenario": "VT ControlTS Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Test|voltaic_intermediate/vt-penta-bounce-intermediate-s5",
+      "scenario": "VT Penta Bounce Intermediate S5",
+      "block": "Test",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-pasu-intermediate-s5",
+      "scenario": "VT Pasu Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-popcorn-intermediate-s5",
+      "scenario": "VT Popcorn Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-domiclick-intermediate-s5",
+      "scenario": "VT domiClick Intermediate S5",
+      "block": "Weakness",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-aether-intermediate-s5",
+      "scenario": "VT Aether Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-air-angelic-intermediate-s5",
+      "scenario": "VT Air Angelic Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-ground-intermediate-s5",
+      "scenario": "VT Ground Intermediate S5",
+      "block": "Weakness",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-dotts-intermediate-s5",
+      "scenario": "VT DotTS Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-voxts-intermediate-s5",
+      "scenario": "VT voxTS Intermediate S5",
+      "block": "Weakness",
+      "runs": 2,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Weakness|voltaic_intermediate/vt-eddiets-intermediate-s5",
+      "scenario": "VT EddieTS Intermediate S5",
+      "block": "Weakness",
+      "runs": 1,
+      "logged": 0,
+      "optional": false
+     },
+     {
+      "key": "Extra|voltaic_intermediate/vt-1w3ts-intermediate-s5",
+      "scenario": "VT 1w3ts Intermediate S5",
+      "block": "Extra",
+      "runs": 2,
+      "logged": 0,
+      "optional": true
+     },
+     {
+      "key": "Extra|voltaic_intermediate/vt-ww5t-intermediate-s5",
+      "scenario": "VT ww5t Intermediate S5",
+      "block": "Extra",
+      "runs": 2,
+      "logged": 0,
+      "optional": true
+     },
+     {
+      "key": "Extra|voltaic_intermediate/vt-frogtagon-intermediate-s5",
+      "scenario": "VT Frogtagon Intermediate S5",
+      "block": "Extra",
+      "runs": 2,
+      "logged": 0,
+      "optional": true
+     }
+    ]
+   }
+  ]
+ },
+ "sent": [
+  {
+   "ext_id": "VT domiClick Intermediate S5|2026.12.15-15.02.22",
+   "bench": "voltaic_intermediate",
+   "date": "2026-12-15",
+   "scenario_id": "voltaic_intermediate/vt-domiclick-intermediate-s5",
+   "block": "Test",
+   "run_no": 1,
+   "score": 800,
+   "played_at": 1797346942000,
+   "scenario": "VT domiClick Intermediate S5"
+  },
+  {
+   "ext_id": "VT Popcorn Intermediate S5|2026.12.15-15.00.42",
+   "bench": "voltaic_intermediate",
+   "date": "2026-12-15",
+   "scenario_id": "voltaic_intermediate/vt-popcorn-intermediate-s5",
+   "block": "Test",
+   "run_no": 1,
+   "score": 800,
+   "played_at": 1797346842000,
+   "scenario": "VT Popcorn Intermediate S5"
+  },
+  {
+   "ext_id": "VT Pasu Intermediate S5|2026.12.15-14.59.02",
+   "bench": "voltaic_intermediate",
+   "date": "2026-12-15",
+   "scenario_id": "voltaic_intermediate/vt-pasu-intermediate-s5",
+   "block": "Test",
+   "run_no": 1,
+   "score": 800,
+   "played_at": 1797346742000,
+   "scenario": "VT Pasu Intermediate S5"
+  },
+  {
+   "ext_id": "VT Floating Heads Intermediate S5|2026.12.15-14.57.22",
+   "bench": "voltaic_intermediate",
+   "date": "2026-12-15",
+   "scenario_id": "voltaic_intermediate/vt-floating-heads-intermediate-s5",
+   "block": "Warm-up",
+   "run_no": 1,
+   "score": 800,
+   "played_at": 1797346642000,
+   "scenario": "VT Floating Heads Intermediate S5"
+  },
+  {
+   "ext_id": "VT AvasiveTS Intermediate S5|2026.12.15-14.55.42",
+   "bench": "voltaic_intermediate",
+   "date": "2026-12-15",
+   "scenario_id": "voltaic_intermediate/vt-avasivets-intermediate-s5",
+   "block": "Warm-up",
+   "run_no": 1,
+   "score": 800,
+   "played_at": 1797346542000,
+   "scenario": "VT AvasiveTS Intermediate S5"
+  },
+  {
+   "ext_id": "VT PGT Intermediate S5|2026.12.15-14.54.02",
+   "bench": "voltaic_intermediate",
+   "date": "2026-12-15",
+   "scenario_id": "voltaic_intermediate/vt-pgt-intermediate-s5",
+   "block": "Warm-up",
+   "run_no": 1,
+   "score": 800,
+   "played_at": 1797346442000,
+   "scenario": "VT PGT Intermediate S5"
+  }
+ ],
+ "min_version": "0.1.0",
+ "limits": {
+  "requests_per_minute": 120,
+  "runs_per_minute": 20,
+  "runs_per_day": 600,
+  "bad_keys_per_minute": 20,
+  "min_gap_seconds": 20,
+  "max_age_hours": 36,
+  "max_future_minutes": 10,
+  "body_bytes": 2048
+ }
+}

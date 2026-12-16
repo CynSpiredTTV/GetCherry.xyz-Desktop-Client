@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>History</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#ff8d9e;text-decoration:none}a:hover{color:#ffb3bf}
+button{font:inherit;cursor:pointer}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{padding:11px 12px;border-bottom:1px solid #342c33;text-align:left}
+.t tbody tr:last-child td{border-bottom:0}
+</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;align-items:stretch;min-height:960px;background:#151115;color:#f3ede9;font:14px/1.45 'IBM Plex Sans',sans-serif">
+
+<nav aria-label="Main" style="flex:1 0 212px;max-width:100%;box-sizing:border-box;padding:18px 12px;background:#0f0c0f;border-right:1px solid #342c33;display:flex;flex-direction:column;gap:4px">
+  <div style="display:flex;align-items:center;gap:10px;padding:0 8px 18px">
+    <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><path d="M34 8c8 1 14 6 18 14-7-1-13-3-17-8-1-2-1-4-1-6z" fill="#3fae6a"/><path d="M33 9C31 22 27 33 20 42M33 9c3 12 7 22 14 31" fill="none" stroke="#3a7a52" stroke-width="2.4" stroke-linecap="round"/><circle cx="19" cy="46" r="12" fill="#e0314b"/><circle cx="46" cy="44" r="12" fill="#c4213a"/></svg>
+    <span style="font:700 20px 'Bricolage Grotesque',sans-serif">Cherry</span>
+  </div>
+  <a href="Main.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Today</a>
+  <a href="Progress.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Progress</a>
+  <a href="Scenario.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Scenarios</a>
+  <a href="History.dc.html" aria-current="page" style="display:block;padding:11px 12px;border-radius:9px;background:#262026;color:#f3ede9;font-weight:500">History</a>
+  <a href="Import.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Import old runs</a>
+  <a href="Settings.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Settings</a>
+  <div style="margin-top:auto;padding:12px;border:1px solid #342c33;border-radius:12px;display:flex;flex-direction:column;gap:4px">
+    <div style="display:flex;align-items:center;gap:8px;font-weight:500"><span style="width:9px;height:9px;border-radius:50%;background:#79d391"></span>Watching KovaaK's</div>
+    <div style="font-size:12px;color:#a2979c">Synced just now</div>
+    <div style="font-size:12px;color:#a2979c">@player · Viscose Medium</div>
+  </div>
+</nav>
+
+<main style="flex:999 1 720px;min-width:0;box-sizing:border-box;padding:26px 28px;display:flex;flex-direction:column;gap:16px">
+  <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px">
+    <div><h1 style="margin:0;font:700 30px/1.15 'Bricolage Grotesque',sans-serif">History</h1><div style="color:#c4b9ba">1,284 runs</div></div>
+    <button style="min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#e0314b;color:#fff;font-weight:600">Add a run</button>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <label style="display:flex;flex-direction:column;gap:3px;flex:1 1 220px;font-size:12px;color:#a2979c">Scenario<input type="search" placeholder="All scenarios" style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font:14px 'IBM Plex Sans',sans-serif"></label>
+    <label style="display:flex;flex-direction:column;gap:3px;font-size:12px;color:#a2979c">Difficulty<select style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font:14px 'IBM Plex Sans',sans-serif"><option>Medium</option><option>Easier</option><option>Hard</option><option>All</option></select></label>
+    <label style="display:flex;flex-direction:column;gap:3px;font-size:12px;color:#a2979c">From<input type="date" value="2026-11-10" style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font:14px 'IBM Plex Sans',sans-serif"></label>
+    <label style="display:flex;flex-direction:column;gap:3px;font-size:12px;color:#a2979c">To<input type="date" value="2026-12-10" style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font:14px 'IBM Plex Sans',sans-serif"></label>
+  </div>
+  <div style="overflow-x:auto;background:#1c171c;border:1px solid #342c33;border-radius:12px">
+    <table class="t" style="width:100%;min-width:720px">
+      <thead><tr style="color:#a2979c;font-size:12px"><th scope="col" style="width:14%">When</th><th scope="col" style="width:27%">Scenario</th><th scope="col" style="width:14%">Block</th><th scope="col" style="width:11%">Score</th><th scope="col" style="width:10%">Accuracy</th><th scope="col" style="width:8%">From</th><th scope="col" style="width:16%">Actions</th></tr></thead>
+      <tbody>
+        <tr><td>10 Dec 19:42</td><td>Smoothsphere Viscose</td><td>Focus three 1</td><td><b>10,180</b></td><td>57.4%</td><td>App</td><td><button aria-label="Edit Smoothsphere run at 19:42" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Edit</button> <button aria-label="Delete Smoothsphere run at 19:42" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#f07d5e">Delete</button></td></tr>
+        <tr><td>10 Dec 19:39</td><td>Whisphere Viscose</td><td>Focus three 2</td><td><b style="color:#d9a441">15,120 PB</b></td><td>61.0%</td><td>App</td><td><button aria-label="Edit Whisphere run at 19:39" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Edit</button> <button aria-label="Delete Whisphere run at 19:39" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#f07d5e">Delete</button></td></tr>
+        <tr><td>10 Dec 19:36</td><td>Whisphere Viscose</td><td>Focus three 1</td><td><b>14,610</b></td><td>59.2%</td><td>App</td><td><button aria-label="Edit Whisphere run at 19:36" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Edit</button> <button aria-label="Delete Whisphere run at 19:36" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#f07d5e">Delete</button></td></tr>
+        <tr><td>9 Dec 21:05</td><td>VT Controlsphere Viscose</td><td>Practice</td><td><b>2,540</b></td><td>48.8%</td><td>Website</td><td><button aria-label="Edit Controlsphere run" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Edit</button> <button aria-label="Delete Controlsphere run" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#f07d5e">Delete</button></td></tr>
+        <tr><td>9 Dec 20:58</td><td>SmoothBot Perfected</td><td>Main 3</td><td><b>4,310</b></td><td>52.1%</td><td>App</td><td><button aria-label="Edit SmoothBot run" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Edit</button> <button aria-label="Delete SmoothBot run" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#f07d5e">Delete</button></td></tr>
+        <tr><td>9 Dec 20:51</td><td>Air Angelic 4 Voltaic Easy 90%</td><td>Main 2</td><td><b>3,020</b></td><td><span style="color:#a2979c">none</span></td><td>Website</td><td><button aria-label="Edit Air Angelic run" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Edit</button> <button aria-label="Delete Air Angelic run" style="min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#f07d5e">Delete</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;justify-content:space-between;color:#a2979c"><span>Edits and deletes show up on the website too.</span><button style="min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Load older runs</button></div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

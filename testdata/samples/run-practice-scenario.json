@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "dup": false,
+ "bench": "voltaic_intermediate",
+ "date": "2026-12-15",
+ "block": "Routine",
+ "scenario_id": "voltaic_intermediate/x-rawmousecontrol-reload",
+ "scenario": "RawMouseControl Reload",
+ "score": 800,
+ "run_no": 1,
+ "of": 2,
+ "label": "Routine 1/2",
+ "practice": false,
+ "done": 0,
+ "total": 30,
+ "ext_id": "RawMouseControl Reload|2026.12.15-15.04.02"
+}

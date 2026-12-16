@@ -1,0 +1,3031 @@
+{
+ "bench": "voltaic_advanced",
+ "plans": [
+  {
+   "key": "vdim_advanced",
+   "label": "VDIM Advanced",
+   "note": "For players from Master Complete up to Nova.",
+   "routines": [
+    {
+     "key": "C1",
+     "name": "Clicking I",
+     "color": "#c79be8",
+     "minutes": 80,
+     "code": "KovaaKsWipingDynamicLoot",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-rawmousecontrol-reload-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-horizontal-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-vertical-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-1w2ts-perfected",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-reflex-flick-fair-precise",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-quadpulse-advanced",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-pokeball",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-1w2ts-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-pokeball-frenzy-auto-wide-wall-4-targets-30-smaller",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-horizontal-wide-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-1w2ts-pasu-perfected-goated-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-aimerz-week-5-static-switching-30-smaller",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-widepulse-advanced",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-pokeball",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-ww5t-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-floatswitch-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-floating-heads-timing-advanced-2-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-floating-heads-timing-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-skyshot-valorant-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-floatpoke-advanced-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-floating-heads-advanced-s5-3-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-floating-heads-advanced-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-floating-heads-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-floating-heads-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "C2",
+     "name": "Clicking II",
+     "color": "#b184d6",
+     "minutes": 75,
+     "code": "KovaaKsZoningEasyDrop",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-tamspeed-2bpes-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-cat-purrclick-hard",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-psalmts-angelic-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-toonsclick-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-remclick-fs",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-pasuts-advanced-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pasu-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pasu-advanced-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pasu-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-pasu-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-leapcorn-pure",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-bounceshot-advanced-20-smaller",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-curveshot-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-poptrack-advanced-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popswitch-advanced-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popcorn-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popcorn-advanced-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popcorn-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-popcorn-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-vpp-adjustswitch",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-cg-adjust-click-micro-2t-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-dev1t-static-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-star-clicking-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogswitch-advanced-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogtagon-advanced-s5-2-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogtagon-advanced-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogtagon-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-frogtagon-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T1",
+     "name": "Tracking I",
+     "color": "#6fd0b0",
+     "minutes": 75,
+     "code": "KovaaKsAcingEggplantBomb",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-syw-smooth-your-wrist-truly-fixed-fast",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-centering-ii-180-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-wide-angle-tracking-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-smooth-hard",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-smoothsphere-master",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-smoothbot-pauer-glider-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-snake-track-advanced-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-snake-track-advanced-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-snake-track-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-snake-track-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-smooth-your-vertical-altered-pov-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-b180ti-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-bouncesphere",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-curveswitch-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-pgt-advanced-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-advanced-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-advanced-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-advanced-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-advanced-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-pgt-advanced-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-cat-purrtrack-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-control-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-controlsphere-raim",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-cloverrawcontrol",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-silo",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-raw-control-advanced-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-raw-control-advanced-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-raw-control-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-raw-control-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T2",
+     "name": "Tracking II",
+     "color": "#57b898",
+     "minutes": 79,
+     "code": "KovaaKsAdsingEggplantSecret",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-midrange-long-strafes-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-midrange-short-strafes-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-closerange-long-strafes-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-closerange-short-strafes-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-prediction-cancelling-midrange-i-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-trackstop-master",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-mfsi-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-advanced-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-advanced-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-advanced-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-advanced-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-advanced-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-ground-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-precisesphere-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-fuglaaxyz-voltaic-no-blinks",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-controlsphere-blink-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlsphere-advanced-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlsphere-advanced-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlsphere-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-controlsphere-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-long-strafes-far-advanced-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-short-strafes-far-advanced-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-long-strafes-close-advanced-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-short-strafes-close-advanced-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-ufo-advanced-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vert-reactive-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-advanced-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-advanced-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-advanced-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-advanced-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-advanced-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-aether-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S1",
+     "name": "Switching I",
+     "color": "#7fb4e8",
+     "minutes": 77,
+     "code": "KovaaKsAdventuringEntryHipfire",
+     "stages": [
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-speedswitch-90-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-speedswitch-180-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-pokevox-advanced",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-staticswitchingvox-xxsmall",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-aimerz-week-5-static-switching-30-smaller",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-dotts",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-advanced-s5-evasive",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-advanced-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-dotts-advanced-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-waldots",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-patcircleswitch-v2-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-skyts-advanced-varied",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-skyts-advanced",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-swayts",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-static",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-regen",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-eddiets-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-popswitch-advanced",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-bouncets-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-trippez-smooth-switching",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-penta-bounce-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S2",
+     "name": "Switching II",
+     "color": "#659bd0",
+     "minutes": 72,
+     "code": "KovaaKsAfkingExtraDeathball",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-cg-adjust-switch-micro-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-angleswitch-micro-valorant-advanced",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vpp-adjustswitch",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-aimerz-cheats-hard-s1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-whispherets-advanced",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-flyts-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-flyts-advanced-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-flyts-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-flyts-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-cat-purrswitch-advanced",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-toonsts-advanced",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-fuglaaxyz-ts-advanced",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-advanced-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-smooth-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-control-advanced",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-domiswitch",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-controlswitch",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlts-advanced-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlts-advanced-s5-smooth",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlts-advanced-s5-hard",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-controlts-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vdim_elite",
+   "label": "VDIM Elite",
+   "note": "For players aspiring to get Astra or higher.",
+   "routines": [
+    {
+     "key": "C1",
+     "name": "Clicking I",
+     "color": "#c79be8",
+     "minutes": 80,
+     "code": "KovaaKsAscendingFantasticAttrition",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-rawmousecontrol-reload-lg56-aimgod",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-horizontal-extra-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-vertical-extra-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-1w2ts-perfected-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-reflex-flick-hard",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-quadpulse-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-pokeball-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-elite-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-1w2ts-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-pokeball-frenzy-auto-wide-wall-4-targets-extra-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-1w2ts-horizontal-wide-extra-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-1w2ts-pasu-perfected-goated-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-aimerz-week-5-static-switching-30-smaller",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-widepulse-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-pokeball-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-elite-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ww5t-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-ww5t-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-floatswitch-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-floating-heads-timing-elite-2-click",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-floating-heads-timing-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-skyshot-valorant-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-floatpoke-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-floating-heads-elite-s5-3-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-floating-heads-elite-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-floating-heads-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-floating-heads-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "C2",
+     "name": "Clicking II",
+     "color": "#b184d6",
+     "minutes": 75,
+     "code": "KovaaKsBackflippingFantasticQuest",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-tamspeed-2bpes-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-cat-purrclick-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-psalmts-angelic-click-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-toonsclick-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-remclick-fxs",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-pasuts-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pasu-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pasu-elite-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pasu-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-pasu-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-leapcorn-pure-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-bounceshot-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-curveshot-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-poptrack-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popswitch-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popcorn-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popcorn-elite-s5-multi",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-popcorn-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-popcorn-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-vpp-adjustswitch-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-cg-adjust-click-micro-2t-extra-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-dev1t-static-click-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-star-clicking-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogswitch-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogtagon-elite-s5-2-targets",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogtagon-elite-s5-clusters",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-frogtagon-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-frogtagon-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T1",
+     "name": "Tracking I",
+     "color": "#6fd0b0",
+     "minutes": 75,
+     "code": "KovaaKsBaitingFarGhostpeeker",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-syw-smooth-your-wrist-truly-fixed-fast-thin",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-centering-ii-180-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-wide-angle-tracking-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-smooth-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-smoothsphere-grandmaster",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-smoothbot-pauer-glider-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-snake-track-elite-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-snake-track-elite-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-snake-track-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-snake-track-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-smooth-your-vertical-altered-pov-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-b180ti-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-bouncesphere-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-curveswitch-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-pgt-elite-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-elite-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-elite-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-elite-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-elite-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-pgt-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-pgt-advanced-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-cat-purrtrack-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-control-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-extra-controlsphere",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-cloverrawcontrol",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-silo-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-raw-control-elite-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-raw-control-elite-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-raw-control-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-raw-control-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "T2",
+     "name": "Tracking II",
+     "color": "#57b898",
+     "minutes": 79,
+     "code": "KovaaKsBindingFastClient",
+     "stages": [
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-midrange-long-strafes-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-midrange-short-strafes-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-closerange-long-strafes-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-closerange-short-strafes-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-prediction-cancelling-midrange-i-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-trackstop-grandmaster",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-mfsi-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-elite-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-elite-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-elite-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-elite-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-elite-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-ground-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-ground-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-precisesphere-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-fuglaaxyz-voltaic-no-blinks-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-controlsphere-blink-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlsphere-elite-s5-precision-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlsphere-elite-s5-reactive-focus",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlsphere-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-controlsphere-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-long-strafes-far-elite-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-short-strafes-far-elite-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-long-strafes-close-elite-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-short-strafes-close-elite-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-air-ufo-elite-v2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vert-reactive-lg56",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-elite-s5-precision-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-elite-s5-bot-1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-elite-s5-bot-2",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-elite-s5-bot-3",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-elite-s5-reactive-focus",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-aether-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-aether-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S1",
+     "name": "Switching I",
+     "color": "#7fb4e8",
+     "minutes": 77,
+     "code": "KovaaKsBlinkingFedAds",
+     "stages": [
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-speedswitch-90-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-speedswitch-180-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-pokevox-elite",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-staticswitchingvox-xxsmall-10-smaller",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-aimerz-week-5-static-switching-30-smaller",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-dotts-small",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-elite-s5-evasive",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-advanced-s5-regen-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-dotts-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-dotts-advanced-s5",
+         "runs": 4
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-waldots-elite",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-patcircleswitch-v2-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-skyts-elite-varied",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-skyts-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-swayts-elite",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-elite-s5-static",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-regen-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-eddiets-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-eddiets-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-popswitch-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-bouncets-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Tracking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-trippez-smooth-switching-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-penta-bounce-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-penta-bounce-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-penta-bounce-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "S2",
+     "name": "Switching II",
+     "color": "#659bd0",
+     "minutes": 72,
+     "code": "KovaaKsBloomingFedPick",
+     "stages": [
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-cg-adjust-switch-micro-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vt-angleswitch-micro-valorant-elite",
+         "runs": 2
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-vpp-adjustswitch-elite",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-aimerz-cheats-hard-s1",
+         "runs": 2
+        },
+        {
+         "id": "voltaic_advanced/x-whispherets-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-flyts-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-flyts-advanced-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-flyts-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-flyts-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-cat-purrswitch-elite",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-toonsts-elite",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-fuglaaxyz-ts-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-advanced-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-driftts-advanced-s5",
+         "runs": 4
+        },
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-smooth-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-tamtargetswitch-control-elite",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Clicking",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-domiswitch-hard",
+         "runs": 3
+        }
+       ]
+      },
+      {
+       "name": "Switching",
+       "rows": [
+        {
+         "id": "voltaic_advanced/x-controlswitch-elite",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlts-elite-s5-speed",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlts-advanced-s5-smooth-small",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/x-vt-controlts-elite-s5",
+         "runs": 3
+        },
+        {
+         "id": "voltaic_advanced/vt-controlts-advanced-s5",
+         "runs": 4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "id": "voltaic_advanced/x-rawmousecontrol-reload-lg56",
+   "name": "RawMouseControl Reload LG56"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-horizontal-small",
+   "name": "VT 1w2ts Horizontal Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-vertical-small",
+   "name": "VT 1w2ts Vertical Small"
+  },
+  {
+   "id": "voltaic_advanced/x-1w2ts-perfected",
+   "name": "1w2ts Perfected"
+  },
+  {
+   "id": "voltaic_advanced/x-reflex-flick-fair-precise",
+   "name": "Reflex Flick - Fair - Precise"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-quadpulse-advanced",
+   "name": "VT Quadpulse Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-pokeball",
+   "name": "VT 1w2ts Advanced S5 Pokeball"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-clusters",
+   "name": "VT 1w2ts Advanced S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-speed",
+   "name": "VT 1w2ts Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-hard",
+   "name": "VT 1w2ts Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-pokeball-frenzy-auto-wide-wall-4-targets-30-smaller",
+   "name": "Pokeball Frenzy Auto Wide Wall 4 Targets 30% Smaller"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-horizontal-wide-small",
+   "name": "VT 1w2ts Horizontal Wide Small"
+  },
+  {
+   "id": "voltaic_advanced/x-1w2ts-pasu-perfected-goated-advanced",
+   "name": "1w2ts Pasu Perfected Goated Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-aimerz-week-5-static-switching-30-smaller",
+   "name": "Aimerz+ Week #5 - Static Switching 30% smaller"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-widepulse-advanced",
+   "name": "VT Widepulse Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-pokeball",
+   "name": "VT ww5t Advanced S5 Pokeball"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-clusters",
+   "name": "VT ww5t Advanced S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-speed",
+   "name": "VT ww5t Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-hard",
+   "name": "VT ww5t Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-floatswitch-advanced",
+   "name": "Floatswitch Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-floating-heads-timing-advanced-2-click",
+   "name": "Floating Heads Timing Advanced 2-Click"
+  },
+  {
+   "id": "voltaic_advanced/x-floating-heads-timing-advanced",
+   "name": "Floating Heads Timing Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-skyshot-valorant-advanced",
+   "name": "VT Skyshot Valorant Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floatpoke-advanced-s5",
+   "name": "VT Floatpoke Advanced S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floating-heads-advanced-s5-3-targets",
+   "name": "VT Floating Heads Advanced S5 3 Targets"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floating-heads-advanced-s5-clusters",
+   "name": "VT Floating Heads Advanced S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floating-heads-advanced-s5-hard",
+   "name": "VT Floating Heads Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-tamspeed-2bpes-lg56",
+   "name": "Tamspeed 2bpes LG56"
+  },
+  {
+   "id": "voltaic_advanced/x-cat-purrclick-hard",
+   "name": "cAt purrClick Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-psalmts-angelic-click",
+   "name": "psalmTS angelic click"
+  },
+  {
+   "id": "voltaic_advanced/x-toonsclick-advanced",
+   "name": "ToonsClick Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-remclick-fs",
+   "name": "remClick - FS"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasuts-advanced-s5",
+   "name": "VT PasuTS Advanced S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasu-advanced-s5-speed",
+   "name": "VT Pasu Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasu-advanced-s5-multi",
+   "name": "VT Pasu Advanced S5 Multi"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasu-advanced-s5-hard",
+   "name": "VT Pasu Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-leapcorn-pure",
+   "name": "Leapcorn Pure"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-bounceshot-advanced-20-smaller",
+   "name": "VT Bounceshot Advanced 20% smaller"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-curveshot-advanced",
+   "name": "VT Curveshot Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-poptrack-advanced-s5",
+   "name": "VT Poptrack Advanced S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popswitch-advanced-s5",
+   "name": "VT Popswitch Advanced S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popcorn-advanced-s5-speed",
+   "name": "VT Popcorn Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popcorn-advanced-s5-multi",
+   "name": "VT Popcorn Advanced S5 Multi"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popcorn-advanced-s5-hard",
+   "name": "VT Popcorn Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-vpp-adjustswitch",
+   "name": "VPP AdjustSwitch"
+  },
+  {
+   "id": "voltaic_advanced/x-cg-adjust-click-micro-2t-small",
+   "name": "CG Adjust Click Micro 2T Small"
+  },
+  {
+   "id": "voltaic_advanced/x-dev1t-static-click",
+   "name": "dev1T Static Click"
+  },
+  {
+   "id": "voltaic_advanced/x-star-clicking-advanced",
+   "name": "Star Clicking Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogswitch-advanced-s5",
+   "name": "VT Frogswitch Advanced S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogtagon-advanced-s5-2-targets",
+   "name": "VT Frogtagon Advanced S5 2 Targets"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogtagon-advanced-s5-clusters",
+   "name": "VT Frogtagon Advanced S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogtagon-advanced-s5-hard",
+   "name": "VT Frogtagon Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-syw-smooth-your-wrist-truly-fixed-fast",
+   "name": "SYW (Smooth Your Wrist) Truly FIXED Fast"
+  },
+  {
+   "id": "voltaic_advanced/x-centering-ii-180-advanced",
+   "name": "Centering II 180 Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-wide-angle-tracking-advanced",
+   "name": "VT Wide Angle Tracking Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-tamtargetswitch-smooth-hard",
+   "name": "tamTargetSwitch Smooth Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-smoothsphere-master",
+   "name": "Smoothsphere Master"
+  },
+  {
+   "id": "voltaic_advanced/x-smoothbot-pauer-glider-advanced",
+   "name": "Smoothbot Pauer Glider Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-snake-track-advanced-s5-precision-focus",
+   "name": "VT Snake Track Advanced S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-snake-track-advanced-s5-reactive-focus",
+   "name": "VT Snake Track Advanced S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-snake-track-advanced-s5-hard",
+   "name": "VT Snake Track Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-smooth-your-vertical-altered-pov-v2",
+   "name": "Smooth Your Vertical Altered POV v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-b180ti-advanced",
+   "name": "VT B180TI Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-bouncesphere",
+   "name": "BounceSphere"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-curveswitch-advanced",
+   "name": "VT Curveswitch Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-advanced-s5-precision-focus",
+   "name": "VT PGT Advanced S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-advanced-s5-bot-1",
+   "name": "VT PGT Advanced S5 Bot 1"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-advanced-s5-bot-2",
+   "name": "VT PGT Advanced S5 Bot 2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-advanced-s5-bot-3",
+   "name": "VT PGT Advanced S5 Bot 3"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-advanced-s5-reactive-focus",
+   "name": "VT PGT Advanced S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-advanced-s5-hard",
+   "name": "VT PGT Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-cat-purrtrack-advanced",
+   "name": "cAt purrTrack Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-tamtargetswitch-control-advanced",
+   "name": "tamTargetSwitch Control Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-controlsphere-raim",
+   "name": "Controlsphere rAim"
+  },
+  {
+   "id": "voltaic_advanced/x-cloverrawcontrol",
+   "name": "cloverRawControl"
+  },
+  {
+   "id": "voltaic_advanced/x-silo",
+   "name": "Silo"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-raw-control-advanced-s5-precision-focus",
+   "name": "VT Raw Control Advanced S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-raw-control-advanced-s5-reactive-focus",
+   "name": "VT Raw Control Advanced S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-raw-control-advanced-s5-hard",
+   "name": "VT Raw Control Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-midrange-long-strafes-advanced",
+   "name": "VT Midrange Long Strafes Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-midrange-short-strafes-advanced",
+   "name": "VT Midrange Short Strafes Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-closerange-long-strafes-advanced",
+   "name": "VT Closerange Long Strafes Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-closerange-short-strafes-advanced",
+   "name": "VT Closerange Short Strafes Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-prediction-cancelling-midrange-i-advanced",
+   "name": "Prediction Cancelling - Midrange I Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-trackstop-master",
+   "name": "Trackstop Master"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-mfsi-advanced",
+   "name": "VT MFSI Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-advanced-s5-precision-focus",
+   "name": "VT Ground Advanced S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-advanced-s5-bot-1",
+   "name": "VT Ground Advanced S5 Bot 1"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-advanced-s5-bot-2",
+   "name": "VT Ground Advanced S5 Bot 2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-advanced-s5-bot-3",
+   "name": "VT Ground Advanced S5 Bot 3"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-advanced-s5-reactive-focus",
+   "name": "VT Ground Advanced S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-advanced-s5-hard",
+   "name": "VT Ground Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-precisesphere-advanced",
+   "name": "PreciseSphere Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-fuglaaxyz-voltaic-no-blinks",
+   "name": "FuglaaXYZ Voltaic No Blinks"
+  },
+  {
+   "id": "voltaic_advanced/x-controlsphere-blink-advanced",
+   "name": "Controlsphere Blink Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlsphere-advanced-s5-precision-focus",
+   "name": "VT Controlsphere Advanced S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlsphere-advanced-s5-reactive-focus",
+   "name": "VT Controlsphere Advanced S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlsphere-advanced-s5-hard",
+   "name": "VT Controlsphere Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-long-strafes-far-advanced-v2",
+   "name": "VT Air Long Strafes Far Advanced v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-short-strafes-far-advanced-v2",
+   "name": "VT Air Short Strafes Far Advanced v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-long-strafes-close-advanced-v2",
+   "name": "VT Air Long Strafes Close Advanced v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-short-strafes-close-advanced-v2",
+   "name": "VT Air Short Strafes Close Advanced v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-ufo-advanced-v2",
+   "name": "VT Air UFO Advanced v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vert-reactive-lg56",
+   "name": "Vert Reactive LG56"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-advanced-s5-precision-focus",
+   "name": "VT Aether Advanced S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-advanced-s5-bot-1",
+   "name": "VT Aether Advanced S5 bot 1"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-advanced-s5-bot-2",
+   "name": "VT Aether Advanced S5 bot 2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-advanced-s5-bot-3",
+   "name": "VT Aether Advanced S5 bot 3"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-advanced-s5-reactive-focus",
+   "name": "VT Aether Advanced S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-advanced-s5-hard",
+   "name": "VT Aether Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-speedswitch-90-advanced",
+   "name": "VT Speedswitch 90 Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-speedswitch-180-advanced",
+   "name": "VT Speedswitch 180 Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-pokevox-advanced",
+   "name": "Pokevox Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-staticswitchingvox-xxsmall",
+   "name": "StaticSwitchingVox xxSmall"
+  },
+  {
+   "id": "voltaic_advanced/x-dotts",
+   "name": "DotTS"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-advanced-s5-speed",
+   "name": "VT DotTS Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-advanced-s5-evasive",
+   "name": "VT DotTS Advanced S5 Evasive"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-advanced-s5-regen",
+   "name": "VT DotTS Advanced S5 Regen"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-advanced-s5-hard",
+   "name": "VT DotTS Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-waldots",
+   "name": "waldoTS"
+  },
+  {
+   "id": "voltaic_advanced/x-patcircleswitch-v2-advanced",
+   "name": "patCircleSwitch V2 Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-skyts-advanced-varied",
+   "name": "VT skyTS Advanced Varied"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-skyts-advanced",
+   "name": "VT skyTS Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-swayts",
+   "name": "swayTS"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-speed",
+   "name": "VT EddieTS Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-static",
+   "name": "VT EddieTS Advanced S5 Static"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-regen",
+   "name": "VT EddieTS Advanced S5 Regen"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-hard",
+   "name": "VT EddieTS Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-popswitch-advanced",
+   "name": "Popswitch Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-bouncets-advanced",
+   "name": "VT bounceTS Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-trippez-smooth-switching",
+   "name": "Trippez Smooth Switching"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-speed",
+   "name": "VT Penta Bounce Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-smooth",
+   "name": "VT Penta Bounce Advanced S5 Smooth"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-hard",
+   "name": "VT Penta Bounce Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-cg-adjust-switch-micro-advanced",
+   "name": "CG Adjust Switch Micro Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-angleswitch-micro-valorant-advanced",
+   "name": "VT Angleswitch Micro Valorant Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-aimerz-cheats-hard-s1",
+   "name": "Aimerz+ cheaTS Hard S1"
+  },
+  {
+   "id": "voltaic_advanced/x-whispherets-advanced",
+   "name": "WhisphereTS Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-flyts-advanced-s5-speed",
+   "name": "VT FlyTS Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-flyts-advanced-s5-smooth",
+   "name": "VT FlyTS Advanced S5 Smooth"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-flyts-advanced-s5-hard",
+   "name": "VT FlyTS Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-cat-purrswitch-advanced",
+   "name": "cAt purrSwitch Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-toonsts-advanced",
+   "name": "ToonsTS Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-fuglaaxyz-ts-advanced",
+   "name": "FuglaaXYZ TS Advanced"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-advanced-s5-speed",
+   "name": "VT DriftTS Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-advanced-s5-smooth",
+   "name": "VT DriftTS Advanced S5 Smooth"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-advanced-s5-hard",
+   "name": "VT DriftTS Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-advanced-s5",
+   "name": "VT DriftTS Advanced S5"
+  },
+  {
+   "id": "voltaic_advanced/x-domiswitch",
+   "name": "domiSwitch"
+  },
+  {
+   "id": "voltaic_advanced/x-controlswitch",
+   "name": "Controlswitch"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlts-advanced-s5-speed",
+   "name": "VT ControlTS Advanced S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlts-advanced-s5-smooth",
+   "name": "VT ControlTS Advanced S5 Smooth"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlts-advanced-s5-hard",
+   "name": "VT ControlTS Advanced S5 Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-rawmousecontrol-reload-lg56-aimgod",
+   "name": "RawMouseControl Reload LG56 AIMGOD"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-horizontal-extra-small",
+   "name": "VT 1w2ts Horizontal Extra Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-vertical-extra-small",
+   "name": "VT 1w2ts Vertical Extra Small"
+  },
+  {
+   "id": "voltaic_advanced/x-1w2ts-perfected-small",
+   "name": "1w2ts Perfected Small"
+  },
+  {
+   "id": "voltaic_advanced/x-reflex-flick-hard",
+   "name": "Reflex Flick - Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-quadpulse-elite",
+   "name": "VT Quadpulse Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-advanced-s5-pokeball-small",
+   "name": "VT 1w2ts Advanced S5 Pokeball Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-elite-s5-clusters",
+   "name": "VT 1w2ts Elite S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-elite-s5-speed",
+   "name": "VT 1w2ts Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-elite-s5",
+   "name": "VT 1w2ts Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-pokeball-frenzy-auto-wide-wall-4-targets-extra-small",
+   "name": "Pokeball Frenzy Auto Wide Wall 4 Targets Extra Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-1w2ts-horizontal-wide-extra-small",
+   "name": "VT 1w2ts Horizontal Wide Extra Small"
+  },
+  {
+   "id": "voltaic_advanced/x-1w2ts-pasu-perfected-goated-elite",
+   "name": "1w2ts Pasu Perfected Goated Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-widepulse-elite",
+   "name": "VT Widepulse Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-advanced-s5-pokeball-small",
+   "name": "VT ww5t Advanced S5 Pokeball Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-elite-s5-clusters",
+   "name": "VT ww5t Elite S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-elite-s5-speed",
+   "name": "VT ww5t Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ww5t-elite-s5",
+   "name": "VT ww5t Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-floatswitch-elite",
+   "name": "Floatswitch Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-floating-heads-timing-elite-2-click",
+   "name": "Floating Heads Timing Elite 2-Click"
+  },
+  {
+   "id": "voltaic_advanced/x-floating-heads-timing-elite",
+   "name": "Floating Heads Timing Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-skyshot-valorant-elite",
+   "name": "VT Skyshot Valorant Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floatpoke-elite-s5",
+   "name": "VT Floatpoke Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floating-heads-elite-s5-3-targets",
+   "name": "VT Floating Heads Elite S5 3 Targets"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floating-heads-elite-s5-clusters",
+   "name": "VT Floating Heads Elite S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-floating-heads-elite-s5",
+   "name": "VT Floating Heads Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-cat-purrclick-elite",
+   "name": "cAt purrClick Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-psalmts-angelic-click-small",
+   "name": "psalmTS angelic click small"
+  },
+  {
+   "id": "voltaic_advanced/x-toonsclick-elite",
+   "name": "ToonsClick Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-remclick-fxs",
+   "name": "remClick - FXS"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasuts-elite-s5",
+   "name": "VT PasuTS Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasu-elite-s5-speed",
+   "name": "VT Pasu Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasu-elite-s5-multi",
+   "name": "VT Pasu Elite S5 Multi"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pasu-elite-s5",
+   "name": "VT Pasu Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-leapcorn-pure-lg56",
+   "name": "Leapcorn Pure LG56"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-bounceshot-elite",
+   "name": "VT Bounceshot Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-curveshot-elite",
+   "name": "VT Curveshot Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-poptrack-elite-s5",
+   "name": "VT Poptrack Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popswitch-elite-s5",
+   "name": "VT Popswitch Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popcorn-elite-s5-speed",
+   "name": "VT Popcorn Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popcorn-elite-s5-multi",
+   "name": "VT Popcorn Elite S5 Multi"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-popcorn-elite-s5",
+   "name": "VT Popcorn Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vpp-adjustswitch-elite",
+   "name": "VPP AdjustSwitch Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-cg-adjust-click-micro-2t-extra-small",
+   "name": "CG Adjust Click Micro 2T Extra Small"
+  },
+  {
+   "id": "voltaic_advanced/x-dev1t-static-click-small",
+   "name": "dev1T Static Click Small"
+  },
+  {
+   "id": "voltaic_advanced/x-star-clicking-elite",
+   "name": "Star Clicking Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogswitch-elite-s5",
+   "name": "VT Frogswitch Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogtagon-elite-s5-2-targets",
+   "name": "VT Frogtagon Elite S5 2 Targets"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogtagon-elite-s5-clusters",
+   "name": "VT Frogtagon Elite S5 Clusters"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-frogtagon-elite-s5",
+   "name": "VT Frogtagon Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-syw-smooth-your-wrist-truly-fixed-fast-thin",
+   "name": "SYW (Smooth Your Wrist) Truly FIXED Fast Thin"
+  },
+  {
+   "id": "voltaic_advanced/x-centering-ii-180-elite",
+   "name": "Centering II 180 Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-wide-angle-tracking-elite",
+   "name": "VT Wide Angle Tracking Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-tamtargetswitch-smooth-elite",
+   "name": "tamTargetSwitch Smooth Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-smoothsphere-grandmaster",
+   "name": "Smoothsphere Grandmaster"
+  },
+  {
+   "id": "voltaic_advanced/x-smoothbot-pauer-glider-elite",
+   "name": "Smoothbot Pauer Glider Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-snake-track-elite-s5-precision-focus",
+   "name": "VT Snake Track Elite S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-snake-track-elite-s5-reactive-focus",
+   "name": "VT Snake Track Elite S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-snake-track-elite-s5",
+   "name": "VT Snake Track Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-smooth-your-vertical-altered-pov-elite",
+   "name": "Smooth Your Vertical Altered POV Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-b180ti-elite",
+   "name": "VT B180TI Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-bouncesphere-elite",
+   "name": "BounceSphere Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-curveswitch-elite",
+   "name": "VT Curveswitch Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-elite-s5-precision-focus",
+   "name": "VT PGT Elite S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-elite-s5-bot-1",
+   "name": "VT PGT Elite S5 Bot 1"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-elite-s5-bot-2",
+   "name": "VT PGT Elite S5 Bot 2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-elite-s5-bot-3",
+   "name": "VT PGT Elite S5 Bot 3"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-elite-s5-reactive-focus",
+   "name": "VT PGT Elite S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-pgt-elite-s5",
+   "name": "VT PGT Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-cat-purrtrack-elite",
+   "name": "cAt purrTrack Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-tamtargetswitch-control-elite",
+   "name": "tamTargetSwitch Control Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-extra-controlsphere",
+   "name": "Extra Controlsphere"
+  },
+  {
+   "id": "voltaic_advanced/x-silo-elite",
+   "name": "Silo Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-raw-control-elite-s5-precision-focus",
+   "name": "VT Raw Control Elite S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-raw-control-elite-s5-reactive-focus",
+   "name": "VT Raw Control Elite S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-raw-control-elite-s5",
+   "name": "VT Raw Control Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-midrange-long-strafes-elite",
+   "name": "VT Midrange Long Strafes Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-midrange-short-strafes-elite",
+   "name": "VT Midrange Short Strafes Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-closerange-long-strafes-elite",
+   "name": "VT Closerange Long Strafes Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-closerange-short-strafes-elite",
+   "name": "VT Closerange Short Strafes Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-prediction-cancelling-midrange-i-elite",
+   "name": "Prediction Cancelling - Midrange I Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-trackstop-grandmaster",
+   "name": "Trackstop Grandmaster"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-mfsi-elite",
+   "name": "VT MFSI Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-elite-s5-precision-focus",
+   "name": "VT Ground Elite S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-elite-s5-bot-1",
+   "name": "VT Ground Elite S5 Bot 1"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-elite-s5-bot-2",
+   "name": "VT Ground Elite S5 Bot 2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-elite-s5-bot-3",
+   "name": "VT Ground Elite S5 Bot 3"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-elite-s5-reactive-focus",
+   "name": "VT Ground Elite S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-ground-elite-s5",
+   "name": "VT Ground Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-precisesphere-elite",
+   "name": "PreciseSphere Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-fuglaaxyz-voltaic-no-blinks-small",
+   "name": "FuglaaXYZ Voltaic No Blinks small"
+  },
+  {
+   "id": "voltaic_advanced/x-controlsphere-blink-elite",
+   "name": "Controlsphere Blink Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlsphere-elite-s5-precision-focus",
+   "name": "VT Controlsphere Elite S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlsphere-elite-s5-reactive-focus",
+   "name": "VT Controlsphere Elite S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlsphere-elite-s5",
+   "name": "VT Controlsphere Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-long-strafes-far-elite-v2",
+   "name": "VT Air Long Strafes Far Elite v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-short-strafes-far-elite-v2",
+   "name": "VT Air Short Strafes Far Elite v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-long-strafes-close-elite-v2",
+   "name": "VT Air Long Strafes Close Elite v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-short-strafes-close-elite-v2",
+   "name": "VT Air Short Strafes Close Elite v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-air-ufo-elite-v2",
+   "name": "VT Air UFO Elite v2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-elite-s5-precision-focus",
+   "name": "VT Aether Elite S5 Precision Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-elite-s5-bot-1",
+   "name": "VT Aether Elite S5 Bot 1"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-elite-s5-bot-2",
+   "name": "VT Aether Elite S5 Bot 2"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-elite-s5-bot-3",
+   "name": "VT Aether Elite S5 Bot 3"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-elite-s5-reactive-focus",
+   "name": "VT Aether Elite S5 Reactive Focus"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-aether-elite-s5",
+   "name": "VT Aether Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-speedswitch-90-elite",
+   "name": "VT Speedswitch 90 Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-speedswitch-180-elite",
+   "name": "VT Speedswitch 180 Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-pokevox-elite",
+   "name": "Pokevox Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-staticswitchingvox-xxsmall-10-smaller",
+   "name": "StaticSwitchingVox xxSmall 10% Smaller"
+  },
+  {
+   "id": "voltaic_advanced/x-dotts-small",
+   "name": "DotTS Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-elite-s5-speed",
+   "name": "VT DotTS Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-elite-s5-evasive",
+   "name": "VT DotTS Elite S5 Evasive"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-advanced-s5-regen-small",
+   "name": "VT DotTS Advanced S5 Regen Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-dotts-elite-s5",
+   "name": "VT DotTS Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-waldots-elite",
+   "name": "waldoTS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-patcircleswitch-v2-elite",
+   "name": "patCircleSwitch V2 Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-skyts-elite-varied",
+   "name": "VT skyTS Elite Varied"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-skyts-elite",
+   "name": "VT skyTS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-swayts-elite",
+   "name": "swayTS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-elite-s5-speed",
+   "name": "VT EddieTS Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-elite-s5-static",
+   "name": "VT EddieTS Elite S5 Static"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-advanced-s5-regen-small",
+   "name": "VT EddieTS Advanced S5 Regen Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-eddiets-elite-s5",
+   "name": "VT EddieTS Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-popswitch-elite",
+   "name": "Popswitch Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-bouncets-elite",
+   "name": "VT bounceTS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-trippez-smooth-switching-elite",
+   "name": "Trippez Smooth Switching Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-penta-bounce-elite-s5-speed",
+   "name": "VT Penta Bounce Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-penta-bounce-advanced-s5-smooth-small",
+   "name": "VT Penta Bounce Advanced S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-penta-bounce-elite-s5",
+   "name": "VT Penta Bounce Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-cg-adjust-switch-micro-elite",
+   "name": "CG Adjust Switch Micro Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-angleswitch-micro-valorant-elite",
+   "name": "VT Angleswitch Micro Valorant Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-whispherets-elite",
+   "name": "WhisphereTS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-flyts-elite-s5-speed",
+   "name": "VT FlyTS Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-flyts-advanced-s5-smooth-small",
+   "name": "VT FlyTS Advanced S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-flyts-elite-s5",
+   "name": "VT FlyTS Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-cat-purrswitch-elite",
+   "name": "cAt purrSwitch Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-toonsts-elite",
+   "name": "ToonsTS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-fuglaaxyz-ts-elite",
+   "name": "FuglaaXYZ TS Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-elite-s5-speed",
+   "name": "VT DriftTS Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-advanced-s5-smooth-small",
+   "name": "VT DriftTS Advanced S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-driftts-elite-s5",
+   "name": "VT DriftTS Elite S5"
+  },
+  {
+   "id": "voltaic_advanced/x-domiswitch-hard",
+   "name": "domiSwitch Hard"
+  },
+  {
+   "id": "voltaic_advanced/x-controlswitch-elite",
+   "name": "Controlswitch Elite"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlts-elite-s5-speed",
+   "name": "VT ControlTS Elite S5 Speed"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlts-advanced-s5-smooth-small",
+   "name": "VT ControlTS Advanced S5 Smooth Small"
+  },
+  {
+   "id": "voltaic_advanced/x-vt-controlts-elite-s5",
+   "name": "VT ControlTS Elite S5"
+  }
+ ]
+}

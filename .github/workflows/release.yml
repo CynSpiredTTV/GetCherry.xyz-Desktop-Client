@@ -1,0 +1,72 @@
+name: Release
+
+# Publishing a tag like v1.0.0 builds Cherry Desktop, signs the zip and puts it on the release.
+# The app reads its own version number to find the download, so the tag must match the version in main.go.
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.26'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install wails
+        run: go install github.com/wailsapp/wails/v2/cmd/wails@latest
+
+      - name: Version from the tag
+        id: v
+        shell: bash
+        run: echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Build the app
+        shell: bash
+        run: |
+          wails build -skipbindings -platform windows/amd64 \
+            -ldflags "-X main.version=${{ steps.v.outputs.version }} -X cherry-desktop/internal/update.Signer=TCrPTQB0cVgXYfjymkXmq+p0GhmoUlUXKVrMaAOZUfo="
+
+      - name: Build the updater helper
+        shell: bash
+        run: |
+          go build -ldflags "-H windowsgui" -o "build/bin/CherryUpdater.exe" ./cmd/updater
+
+      - name: Zip it
+        shell: bash
+        run: |
+          cd build/bin
+          cp ../../release/README.txt .
+          7z a CherryDesktop-windows-amd64.zip CherryDesktop.exe CherryUpdater.exe README.txt
+
+      - name: Sign it
+        shell: bash
+        env:
+          RELEASE_KEY: ${{ secrets.RELEASE_KEY }}
+        run: |
+          printf '%s' "$RELEASE_KEY" > release.key
+          go run ./cmd/signrelease -key release.key -zip build/bin/CherryDesktop-windows-amd64.zip
+          rm release.key
+
+      - name: Publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            build/bin/CherryDesktop-windows-amd64.zip \
+            build/bin/CherryDesktop-windows-amd64.zip.sha256 \
+            build/bin/CherryDesktop-windows-amd64.zip.sig \
+            --title "Cherry Desktop ${{ steps.v.outputs.version }}" \
+            --notes-file CHANGELOG.md

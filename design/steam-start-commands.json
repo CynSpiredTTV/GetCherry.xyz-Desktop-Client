@@ -1,0 +1,602 @@
+{
+    "easier":  {
+                   "playlist":  "steam://run/824270/?action=jump-to-playlist;sharecode=KovaaKsScreamingPulledEgg",
+                   "scenarios":  [
+                                     {
+                                         "id":  "easier/smoothsphere-viscose-easier",
+                                         "name":  "Smoothsphere Viscose Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Smoothsphere%20Viscose%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/whisphere-viscose-easier",
+                                         "name":  "Whisphere Viscose Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Whisphere%20Viscose%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/smoothbot-perfected-easier",
+                                         "name":  "SmoothBot Perfected Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=SmoothBot%20Perfected%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/leapstrafes-control-wobin-easier",
+                                         "name":  "Leapstrafes Control wobin Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Leapstrafes%20Control%20wobin%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/controlsphere-superbaim-viscose-easier",
+                                         "name":  "Controlsphere SuperbAim Viscose Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Controlsphere%20SuperbAim%20Viscose%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/vt-controlsphere-viscose-easier",
+                                         "name":  "VT Controlsphere Viscose Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Controlsphere%20Viscose%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/air-angelic-4-voltaic-easy-70",
+                                         "name":  "Air Angelic 4 Voltaic Easy 70%",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Angelic%204%20Voltaic%20Easy%2070%25;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/cloverrawcontrol-viscose-easier-50cm",
+                                         "name":  "cloverRawControl Viscose Easier 50cm",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=cloverRawControl%20Viscose%20Easier%2050cm;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/flower-easier-50cm",
+                                         "name":  "Flower Easier 50cm",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Flower%20Easier%2050cm;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/pgti-voltaic-easy-smoother",
+                                         "name":  "PGTI Voltaic Easy Smoother",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=PGTI%20Voltaic%20Easy%20Smoother;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/air-celestial-no-ufo-easier",
+                                         "name":  "Air CELESTIAL No UFO Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20CELESTIAL%20No%20UFO%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/rawcontrolsphere-easier",
+                                         "name":  "RawControlSphere Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=RawControlSphere%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/ground-plaza-sparky-v3-easy",
+                                         "name":  "Ground Plaza Sparky v3 Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Ground%20Plaza%20Sparky%20v3%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/air-spectral-easy-85",
+                                         "name":  "Air Spectral Easy 85%",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Spectral%20Easy%2085%25;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/vt-aether-bot-1-easier",
+                                         "name":  "VT Aether Bot 1 Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Aether%20Bot%201%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/plink-palace-easy-less-blinks",
+                                         "name":  "Plink Palace Easy Less Blinks",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Plink%20Palace%20Easy%20Less%20Blinks;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/air-pure-easier-no-ufo",
+                                         "name":  "Air Pure Easier No UFO",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Pure%20Easier%20No%20UFO;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/air-voltaic-invincible-4-easier",
+                                         "name":  "Air Voltaic Invincible 4 Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Voltaic%20Invincible%204%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/ww5t-voltaic-slightly-larger",
+                                         "name":  "ww5t Voltaic Slightly Larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=ww5t%20Voltaic%20Slightly%20Larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/voxtargetswitch-2-large",
+                                         "name":  "voxTargetSwitch 2 Large",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=voxTargetSwitch%202%20Large;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/aimerz-static-switching-6-bot-slightly-larger",
+                                         "name":  "aimerz+ Static Switching 6 Bot Slightly Larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=aimerz%2B%20Static%20Switching%206%20Bot%20Slightly%20Larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/1w6ts-reload-v2-20-bigger",
+                                         "name":  "1w6ts reload v2 20% bigger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=1w6ts%20reload%20v2%2020%25%20bigger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/beants-larger",
+                                         "name":  "beanTS Larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=beanTS%20Larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/staticswitchingvox",
+                                         "name":  "StaticSwitchingVox",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=StaticSwitchingVox;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/1w2ts-reload-smallflicks-larger",
+                                         "name":  "1w2ts reload smallflicks larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=1w2ts%20reload%20smallflicks%20larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/eth-pasu-micro-easier",
+                                         "name":  "eth Pasu Micro Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=eth%20Pasu%20Micro%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/waldots-novice",
+                                         "name":  "waldoTS Novice",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=waldoTS%20Novice;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/kints-voltaic-easy-85",
+                                         "name":  "kinTS Voltaic Easy 85%",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=kinTS%20Voltaic%20Easy%2085%25;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/domiswitch-easier",
+                                         "name":  "domiSwitch Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=domiSwitch%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/b180t-voltaic-easy-slower",
+                                         "name":  "B180T Voltaic Easy Slower",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=B180T%20Voltaic%20Easy%20Slower;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/pasu-voltaic-reload-easier",
+                                         "name":  "Pasu Voltaic Reload Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Pasu%20Voltaic%20Reload%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/vt-bounceshot-viscose-easier",
+                                         "name":  "VT Bounceshot Viscose Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Bounceshot%20Viscose%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/catclick-easier",
+                                         "name":  "CatClick Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=CatClick%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/1w3ts-pasu-perfected-micro-goated-larger-80",
+                                         "name":  "1w3ts Pasu Perfected Micro Goated Larger 80%",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=1w3ts%20Pasu%20Perfected%20Micro%20Goated%20Larger%2080%25;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/popcorn-mv-easier",
+                                         "name":  "Popcorn MV Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Popcorn%20MV%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/skyclick-goated-easier",
+                                         "name":  "skyClick Goated Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=skyClick%20Goated%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/voxts-click-easier",
+                                         "name":  "VoxTS Click Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VoxTS%20Click%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/vt-floating-heads-viscose-easier",
+                                         "name":  "VT Floating Heads Viscose Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Floating%20Heads%20Viscose%20Easier;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "easier/psalmts-viscose-click-easier",
+                                         "name":  "psalmTS Viscose Click Easier",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=psalmTS%20Viscose%20Click%20Easier;mode=challenge"
+                                     }
+                                 ]
+               },
+    "medium":  {
+                   "playlist":  "steam://run/824270/?action=jump-to-playlist;sharecode=KovaaKsPeakingNarrowImpact",
+                   "scenarios":  [
+                                     {
+                                         "id":  "medium/smoothsphere-viscose",
+                                         "name":  "Smoothsphere Viscose",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Smoothsphere%20Viscose;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/whisphere-viscose",
+                                         "name":  "Whisphere Viscose",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Whisphere%20Viscose;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/smoothbot-perfected",
+                                         "name":  "SmoothBot Perfected",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=SmoothBot%20Perfected;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/leapstrafes-control-wobin",
+                                         "name":  "Leapstrafes Control wobin",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Leapstrafes%20Control%20wobin;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/controlsphere-superbaim-viscose",
+                                         "name":  "Controlsphere SuperbAim Viscose",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Controlsphere%20SuperbAim%20Viscose;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/vt-controlsphere-viscose",
+                                         "name":  "VT Controlsphere Viscose",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Controlsphere%20Viscose;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/air-angelic-4-voltaic-easy-90",
+                                         "name":  "Air Angelic 4 Voltaic Easy 90%",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Angelic%204%20Voltaic%20Easy%2090%25;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/cloverrawcontrol-viscose-50cm",
+                                         "name":  "cloverRawControl Viscose 50cm",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=cloverRawControl%20Viscose%2050cm;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/flower-50cm",
+                                         "name":  "Flower 50cm",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Flower%2050cm;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/vt-preciseorb-intermediate-15-slower",
+                                         "name":  "VT PreciseOrb Intermediate 15% Slower",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20PreciseOrb%20Intermediate%2015%25%20Slower;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/air-celestial-no-ufo-medium",
+                                         "name":  "Air CELESTIAL No UFO Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20CELESTIAL%20No%20UFO%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/rawcontrolsphere",
+                                         "name":  "RawControlSphere",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=RawControlSphere;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/ground-plaza-sparky-v3",
+                                         "name":  "Ground Plaza Sparky V3",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Ground%20Plaza%20Sparky%20V3;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/air-spectral-easy",
+                                         "name":  "Air Spectral Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Spectral%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/vt-aether-novice-s5-hard-bot-1-90",
+                                         "name":  "VT Aether Novice S5 Hard Bot 1 90%",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Aether%20Novice%20S5%20Hard%20Bot%201%2090%25;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/plink-palace-easy",
+                                         "name":  "Plink Palace Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Plink%20Palace%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/air-pure-medium",
+                                         "name":  "Air Pure Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Pure%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/air-voltaic-invincible-4-medium",
+                                         "name":  "Air Voltaic Invincible 4 Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Voltaic%20Invincible%204%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/ww4t-voltaic",
+                                         "name":  "ww4t Voltaic",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=ww4t%20Voltaic;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/voxtargetswitch-2",
+                                         "name":  "voxTargetSwitch 2",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=voxTargetSwitch%202;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/aimerz-static-switching-5-bot-slightly-larger",
+                                         "name":  "aimerz+ Static Switching 5 Bot Slightly Larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=aimerz%2B%20Static%20Switching%205%20Bot%20Slightly%20Larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/1w6ts-reload-v2",
+                                         "name":  "1w6ts reload v2",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=1w6ts%20reload%20v2;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/beants",
+                                         "name":  "beanTS",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=beanTS;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/staticswitchingvox-small",
+                                         "name":  "StaticSwitchingVox Small",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=StaticSwitchingVox%20Small;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/1w2ts-reload-smallflicks-slightly-larger",
+                                         "name":  "1w2ts reload smallflicks slightly larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=1w2ts%20reload%20smallflicks%20slightly%20larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/eth-pasu-micro-medium",
+                                         "name":  "eth Pasu Micro Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=eth%20Pasu%20Micro%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/waldots-intermediate",
+                                         "name":  "waldoTS Intermediate",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=waldoTS%20Intermediate;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/kints-voltaic-easy",
+                                         "name":  "kinTS Voltaic Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=kinTS%20Voltaic%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/domiswitch-easy",
+                                         "name":  "domiSwitch Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=domiSwitch%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/b180t-voltaic-easy",
+                                         "name":  "B180T Voltaic Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=B180T%20Voltaic%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/pasu-voltaic-reload-easy",
+                                         "name":  "Pasu Voltaic Reload Easy",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Pasu%20Voltaic%20Reload%20Easy;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/vt-bounceshot-viscose-medium",
+                                         "name":  "VT Bounceshot Viscose Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Bounceshot%20Viscose%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/catclick-medium",
+                                         "name":  "CatClick Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=CatClick%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/1w3ts-pasu-perfected-micro-goated-larger",
+                                         "name":  "1w3ts Pasu Perfected Micro Goated Larger",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=1w3ts%20Pasu%20Perfected%20Micro%20Goated%20Larger;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/popcorn-mv-medium",
+                                         "name":  "Popcorn MV Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=Popcorn%20MV%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/skyclick-goated-medium",
+                                         "name":  "skyClick Goated Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=skyClick%20Goated%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/voxts-click-medium",
+                                         "name":  "VoxTS Click Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VoxTS%20Click%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/vt-floating-heads-viscose-medium",
+                                         "name":  "VT Floating Heads Viscose Medium",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Floating%20Heads%20Viscose%20Medium;mode=challenge"
+                                     },
+                                     {
+                                         "id":  "medium/psalmts-viscose-click",
+                                         "name":  "psalmTS Viscose Click",
+                                         "command":  "steam://run/824270/?action=jump-to-scenario;name=psalmTS%20Viscose%20Click;mode=challenge"
+                                     }
+                                 ]
+               },
+    "hard":  {
+                 "playlist":  "steam://run/824270/?action=jump-to-playlist;sharecode=KovaaKsPlunderingOlivegreenClutch",
+                 "scenarios":  [
+                                   {
+                                       "id":  "hard/smoothsphere-viscose-hard",
+                                       "name":  "Smoothsphere Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Smoothsphere%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/whisphere-viscose-hard",
+                                       "name":  "Whisphere Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Whisphere%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/smoothbot-perfected-hard",
+                                       "name":  "SmoothBot Perfected Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=SmoothBot%20Perfected%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/leapstrafes-control-wobin-hard",
+                                       "name":  "Leapstrafes Control wobin Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Leapstrafes%20Control%20wobin%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/controlsphere-superbaim-viscose-hard",
+                                       "name":  "Controlsphere SuperbAim Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Controlsphere%20SuperbAim%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/vt-controlsphere-viscose-hard",
+                                       "name":  "VT Controlsphere Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Controlsphere%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/air-angelic-4-voltaic-90",
+                                       "name":  "Air Angelic 4 Voltaic 90%",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Angelic%204%20Voltaic%2090%25;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/cloverrawcontrol-viscose-hard-50cm",
+                                       "name":  "cloverRawControl Viscose Hard 50cm",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=cloverRawControl%20Viscose%20Hard%2050cm;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/flower-hard-50cm",
+                                       "name":  "Flower Hard 50cm",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Flower%20Hard%2050cm;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/pgti-voltaic-slower-80",
+                                       "name":  "PGTI Voltaic Slower - 80%",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=PGTI%20Voltaic%20Slower%20-%2080%25;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/air-celestial-harder",
+                                       "name":  "Air CELESTIAL Harder",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20CELESTIAL%20Harder;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/rawcontrolsphere-hard",
+                                       "name":  "RawControlSphere Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=RawControlSphere%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/ground-plaza-sparky-v3-viscose-hard",
+                                       "name":  "Ground Plaza Sparky V3 Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Ground%20Plaza%20Sparky%20V3%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/air-spectral",
+                                       "name":  "Air Spectral",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Spectral;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/vt-aether-intermediate-s5-hard-bot-1",
+                                       "name":  "VT Aether Intermediate S5 Hard Bot 1",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Aether%20Intermediate%20S5%20Hard%20Bot%201;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/plink-palace",
+                                       "name":  "Plink Palace",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Plink%20Palace;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/air-pure-hard",
+                                       "name":  "Air Pure Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Pure%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/air-voltaic-invincible-4-slightly-slower",
+                                       "name":  "Air Voltaic Invincible 4 Slightly Slower",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Air%20Voltaic%20Invincible%204%20Slightly%20Slower;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/ww3t-voltaic",
+                                       "name":  "ww3t Voltaic",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=ww3t%20Voltaic;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/voxtargetswitch-2-10-smaller",
+                                       "name":  "voxTargetSwitch 2 10% Smaller",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=voxTargetSwitch%202%2010%25%20Smaller;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/aimerz-static-switching-5-bot",
+                                       "name":  "aimerz+ Static Switching 5 Bot",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=aimerz%2B%20Static%20Switching%205%20Bot;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/1w5ts-reload",
+                                       "name":  "1w5ts reload",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=1w5ts%20reload;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/beants-200",
+                                       "name":  "beanTS 200%",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=beanTS%20200%25;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/staticswitchingvox-xsmall",
+                                       "name":  "StaticSwitchingVox xSmall",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=StaticSwitchingVox%20xSmall;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/1w2ts-reload-smallflicks",
+                                       "name":  "1w2ts reload smallflicks",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=1w2ts%20reload%20smallflicks;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/eth-pasu-micro-hard",
+                                       "name":  "eth Pasu Micro Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=eth%20Pasu%20Micro%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/waldots",
+                                       "name":  "waldoTS",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=waldoTS;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/kints-voltaic",
+                                       "name":  "kinTS Voltaic",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=kinTS%20Voltaic;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/domiswitch",
+                                       "name":  "domiSwitch",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=domiSwitch;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/b180t-voltaic",
+                                       "name":  "B180T Voltaic",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=B180T%20Voltaic;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/pasu-voltaic-reload",
+                                       "name":  "Pasu Voltaic Reload",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Pasu%20Voltaic%20Reload;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/vt-bounceshot-viscose-hard",
+                                       "name":  "VT Bounceshot Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Bounceshot%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/catclick",
+                                       "name":  "CatClick",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=CatClick;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/1w3ts-pasu-perfected-micro-goated",
+                                       "name":  "1w3ts Pasu Perfected Micro Goated",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=1w3ts%20Pasu%20Perfected%20Micro%20Goated;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/popcorn-mv-hard",
+                                       "name":  "Popcorn MV Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=Popcorn%20MV%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/skyclick-goated-hard",
+                                       "name":  "skyClick Goated Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=skyClick%20Goated%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/voxts-click-medium-10-smaller",
+                                       "name":  "VoxTS Click Medium 10% Smaller",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=VoxTS%20Click%20Medium%2010%25%20Smaller;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/vt-floating-heads-viscose-hard",
+                                       "name":  "VT Floating Heads Viscose Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=VT%20Floating%20Heads%20Viscose%20Hard;mode=challenge"
+                                   },
+                                   {
+                                       "id":  "hard/psalmts-viscose-click-hard",
+                                       "name":  "psalmTS Viscose Click Hard",
+                                       "command":  "steam://run/824270/?action=jump-to-scenario;name=psalmTS%20Viscose%20Click%20Hard;mode=challenge"
+                                   }
+                               ]
+             }
+}

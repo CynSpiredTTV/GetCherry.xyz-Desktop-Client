@@ -1,0 +1,24 @@
+build/bin/
+frontend/node_modules/
+frontend/dist/
+frontend/package.json.md5
+*.log
+
+# Never commit keys or test accounts
+.devkey
+.devaccount
+release.key
+*.key
+*.pub
+
+# The local update test's fake release and test copy
+tools/.update-test/
+
+# Real KovaaK's stats files hold your sensitivity, DPI and resolution
+testdata/kovaak/
+
+.claude/
+export/
+
+# The brief and the site's files for the multi-benchmark job; the app copies from them
+Desktop-Client-Multibench/

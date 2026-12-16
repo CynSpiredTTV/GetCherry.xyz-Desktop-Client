@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Connect your account</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#ff8d9e;text-decoration:none}a:hover{color:#ffb3bf}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="display:flex;align-items:center;justify-content:center;min-height:960px;padding:32px 20px;box-sizing:border-box;background:#151115;color:#f3ede9;font:14px/1.45 'IBM Plex Sans',sans-serif">
+<main style="width:100%;max-width:480px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center">
+  <svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><path d="M34 8c8 1 14 6 18 14-7-1-13-3-17-8-1-2-1-4-1-6z" fill="#3fae6a"/><path d="M33 9C31 22 27 33 20 42M33 9c3 12 7 22 14 31" fill="none" stroke="#3a7a52" stroke-width="2.4" stroke-linecap="round"/><circle cx="19" cy="46" r="12" fill="#e0314b"/><circle cx="46" cy="44" r="12" fill="#c4213a"/></svg>
+  <h1 style="margin:0;font:700 30px/1.15 'Bricolage Grotesque',sans-serif">Connect Cherry Desktop</h1>
+  <p style="margin:0;color:#c4b9ba">Approve this code on getcherry.xyz. There is nothing to type or paste.</p>
+  <div aria-label="Your code" style="padding:18px 30px;border-radius:14px;background:#1c171c;border:1px solid #4a3f48;font:700 38px 'Bricolage Grotesque',sans-serif;letter-spacing:3px">XVYB-4PFD</div>
+  <a href="Main.dc.html" style="display:block;width:100%;box-sizing:border-box;padding:14px;border-radius:999px;background:#e0314b;color:#fff;font-weight:600">Open getcherry.xyz to approve</a>
+  <div role="status" style="display:flex;align-items:center;gap:8px;color:#d9a441"><span style="width:9px;height:9px;border-radius:50%;background:#d9a441"></span>Waiting for you to approve. The code lasts 10 minutes.</div>
+  <section style="width:100%;box-sizing:border-box;text-align:left;padding:16px 18px;border-radius:12px;background:#1c171c;border:1px solid #342c33">
+    <h2 style="margin:0 0 6px;font-size:14px">Cherry Desktop will ask to</h2>
+    <ul style="margin:0;padding-left:18px;color:#c4b9ba">
+      <li>send the runs you play</li>
+      <li>show your plan, history and progress</li>
+      <li>edit your runs and plan</li>
+      <li>read and write your private notes</li>
+      <li>change your profile and difficulty</li>
+    </ul>
+  </section>
+  <div style="color:#a2979c">No account yet? You can sign up on the same page.</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

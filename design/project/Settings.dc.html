@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Settings</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#ff8d9e;text-decoration:none}a:hover{color:#ffb3bf}
+button,input,select{font:inherit}
+button{cursor:pointer}
+</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;align-items:stretch;min-height:960px;background:#151115;color:#f3ede9;font:14px/1.45 'IBM Plex Sans',sans-serif">
+
+<nav aria-label="Main" style="flex:1 0 212px;max-width:100%;box-sizing:border-box;padding:18px 12px;background:#0f0c0f;border-right:1px solid #342c33;display:flex;flex-direction:column;gap:4px">
+  <div style="display:flex;align-items:center;gap:10px;padding:0 8px 18px">
+    <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><path d="M34 8c8 1 14 6 18 14-7-1-13-3-17-8-1-2-1-4-1-6z" fill="#3fae6a"/><path d="M33 9C31 22 27 33 20 42M33 9c3 12 7 22 14 31" fill="none" stroke="#3a7a52" stroke-width="2.4" stroke-linecap="round"/><circle cx="19" cy="46" r="12" fill="#e0314b"/><circle cx="46" cy="44" r="12" fill="#c4213a"/></svg>
+    <span style="font:700 20px 'Bricolage Grotesque',sans-serif">Cherry</span>
+  </div>
+  <a href="Main.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Today</a>
+  <a href="Progress.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Progress</a>
+  <a href="Scenario.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Scenarios</a>
+  <a href="History.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">History</a>
+  <a href="Import.dc.html" style="display:block;padding:11px 12px;border-radius:9px;color:#c4b9ba">Import old runs</a>
+  <a href="Settings.dc.html" aria-current="page" style="display:block;padding:11px 12px;border-radius:9px;background:#262026;color:#f3ede9;font-weight:500">Settings</a>
+  <div style="margin-top:auto;padding:12px;border:1px solid #342c33;border-radius:12px;display:flex;flex-direction:column;gap:4px">
+    <div style="display:flex;align-items:center;gap:8px;font-weight:500"><span style="width:9px;height:9px;border-radius:50%;background:#79d391"></span>Watching KovaaK's</div>
+    <div style="font-size:12px;color:#a2979c">Synced just now</div>
+    <div style="font-size:12px;color:#a2979c">@player · Viscose Medium</div>
+  </div>
+</nav>
+
+<main style="flex:999 1 720px;min-width:0;box-sizing:border-box;padding:26px 28px;display:flex;flex-direction:column;gap:18px">
+  <h1 style="margin:0;font:700 30px/1.15 'Bricolage Grotesque',sans-serif">Settings</h1>
+  <div style="display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start">
+    <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:18px">
+      <section style="padding:18px;border-radius:12px;background:#1c171c;border:1px solid #342c33;display:flex;flex-direction:column;gap:10px">
+        <h2 style="margin:0;font-size:15px">Profile</h2>
+        <label style="display:flex;flex-direction:column;gap:3px;font-size:12px;color:#a2979c">Display name<input value="Player" style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font-size:14px"></label>
+        <label style="display:flex;flex-direction:column;gap:3px;font-size:12px;color:#a2979c">Sensitivity (cm/360)<input value="38" style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font-size:14px"></label>
+        <label style="display:flex;flex-direction:column;gap:3px;font-size:12px;color:#a2979c">Difficulty you train on<select style="min-height:40px;padding:0 10px;background:#0f0c0f;color:#f3ede9;border:1px solid #4a3f48;border-radius:8px;font-size:14px"><option>Medium</option><option>Easier</option><option>Hard</option></select></label>
+      </section>
+      <section style="padding:18px;border-radius:12px;background:#1c171c;border:1px solid #342c33">
+        <h2 style="margin:0 0 4px;font-size:15px">What others see on your profile</h2>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" checked style="width:18px;height:18px;accent-color:#e0314b">Daily progress</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" style="width:18px;height:18px;accent-color:#e0314b">Every run</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" style="width:18px;height:18px;accent-color:#e0314b">Today's plan</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" style="width:18px;height:18px;accent-color:#e0314b">Targets</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" style="width:18px;height:18px;accent-color:#e0314b">Focus</label>
+      </section>
+    </div>
+    <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:18px">
+      <section style="padding:18px;border-radius:12px;background:#1c171c;border:1px solid #342c33;display:flex;flex-direction:column;gap:8px">
+        <h2 style="margin:0;font-size:15px">KovaaK's and sending</h2>
+        <div style="font-size:12px;color:#a2979c">Stats folder · found automatically</div>
+        <div style="overflow-wrap:anywhere;color:#c4b9ba">C:\Program Files (x86)\Steam\steamapps\common\FPSAimTrainer\FPSAimTrainer\stats</div>
+        <div><button style="min-height:40px;padding:0 16px;border:0;border-radius:999px;background:#262026;color:#f3ede9">Browse</button></div>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="radio" name="mode" checked style="width:18px;height:18px;accent-color:#e0314b">Send runs automatically</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="radio" name="mode" style="width:18px;height:18px;accent-color:#e0314b">Only when I press Ctrl+Alt+C</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" checked style="width:18px;height:18px;accent-color:#e0314b">Send accuracy and other run stats</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" checked style="width:18px;height:18px;accent-color:#e0314b">Sounds and notifications</label>
+        <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" style="width:18px;height:18px;accent-color:#e0314b">Start with Windows</label>
+      </section>
+      <section style="padding:18px;border-radius:12px;background:#1c171c;border:1px solid #342c33;display:flex;flex-direction:column;gap:8px">
+        <h2 style="margin:0;font-size:15px">This device</h2>
+        <div style="color:#c4b9ba">Connected as @player. It can send runs, read and edit your training, notes and profile.</div>
+        <div><a href="SignIn.dc.html" style="display:inline-block;padding:10px 18px;border-radius:999px;background:#262026;color:#f07d5e">Disconnect</a></div>
+        <div style="font-size:12px;color:#a2979c">Version 0.1.0 · Server getcherry.xyz</div>
+      </section>
+    </div>
+  </div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

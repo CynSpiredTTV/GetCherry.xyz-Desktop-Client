@@ -1,0 +1,22 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-12-10T09:00:00Z" },
+  "title": "Cherry Desktop mockups",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 1280, "h": 960, "title": "Today", "expand": "fill", "is_interactive": true },
+    "Progress.dc.html": { "x": 1360, "y": 0, "w": 1280, "h": 960, "title": "Progress", "expand": "fill", "is_interactive": true },
+    "Scenario.dc.html": { "x": 2720, "y": 0, "w": 1280, "h": 960, "title": "Scenarios", "expand": "fill", "is_interactive": true },
+    "History.dc.html": { "x": 0, "y": 1080, "w": 1280, "h": 960, "title": "History", "expand": "fill", "is_interactive": true },
+    "Import.dc.html": { "x": 1360, "y": 1080, "w": 1280, "h": 960, "title": "Import old runs", "expand": "fill", "is_interactive": true },
+    "Settings.dc.html": { "x": 2720, "y": 1080, "w": 1280, "h": 960, "title": "Settings", "expand": "fill", "is_interactive": true },
+    "SignIn.dc.html": { "x": 0, "y": 2160, "w": 1280, "h": 960, "title": "First run: connect", "expand": "fill", "is_interactive": true }
+  },
+  "order": ["Main.dc.html", "Progress.dc.html", "Scenario.dc.html", "History.dc.html", "Import.dc.html", "Settings.dc.html", "SignIn.dc.html"],
+  "notes": {
+    "heading": { "x": 0, "y": -280, "text": "Cherry Desktop: main screens", "kind": "title1", "maxW": 1280 },
+    "sample": { "x": -360, "y": 0, "text": "All scores, ranks and counts here are sample data, not anyone's real account.", "w": 300 }
+  },
+  "designSystems": []
+}
