@@ -69,4 +69,4 @@ jobs:
             build/bin/CherryDesktop-windows-amd64.zip.sha256 \
             build/bin/CherryDesktop-windows-amd64.zip.sig \
             --title "Cherry Desktop ${{ steps.v.outputs.version }}" \
-            --notes-file CHANGELOG.md
+            --generate-notes
