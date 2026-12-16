@@ -36,7 +36,7 @@ jobs:
         shell: bash
         run: |
           wails build -skipbindings -platform windows/amd64 \
-            -ldflags "-X main.version=${{ steps.v.outputs.version }} -X cherry-desktop/internal/update.Signer=TCrPTQB0cVgXYfjymkXmq+p0GhmoUlUXKVrMaAOZUfo="
+            -ldflags "-X main.version=${{ steps.v.outputs.version }} -X cherry-desktop/internal/update.Signer=YOYsSy9bTVRKcCeC5zRGJ5fLIz0rh428AW894M2SOBc="
 
       - name: Build the updater helper
         shell: bash
